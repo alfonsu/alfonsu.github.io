@@ -160,7 +160,7 @@
     <display-name>BG| BTV COMEDY ⱽᴵᴾ ᴿᴬᵂ</display-name>
     <icon src="http://51.158.145.100/picons/logos/logos/154790.png" />
     </channel>
-  <channel id="bTVStory">
+  <channel id="bTVLady.bg">
     <display-name>bTV Story</display-name>
     <display-name>BG| BTV STORY</display-name>
     <display-name>BG| BTV STORY FHD</display-name>
@@ -337,7 +337,7 @@
     <display-name>BG| FIGHTKLUB FHD</display-name>
     <icon src="http://51.158.145.100/picons/logos/logos/1758311.png" />
     </channel>
-  <channel id="FilmBoxExtra.bg">
+  <channel id="FilmBoXtraHD">
     <display-name>FilmBox Extrabg</display-name>
     <display-name>BG| FILMBOX EXTRA HD</display-name>
     <display-name>BG| FILMBOX EXTRA ⱽᴵᴾ ᴿᴬᵂ</display-name>
@@ -427,14 +427,14 @@
     <display-name>BG| MAGIC TV ⱽᴵᴾ ᴿᴬᵂ</display-name>
     <icon src="http://51.158.145.100/picons/logos/logos/154878.png" />
     </channel>
-  <channel id="MAXSport1">
+  <channel id="MAXSport1.bg">
     <display-name>MAX Sport 1bg</display-name>
     <display-name>BG| MAX SPORT 1 FHD</display-name>
     <display-name>BG| MAX SPORT 1 HD</display-name>
     <display-name>BG| MAX SPORT 1 ⱽᴵᴾ ᴿᴬᵂ</display-name>
     <icon src="http://51.158.145.100/picons/logos/logos/83260.png" />
     </channel>
-  <channel id="MAXSport2">
+  <channel id="MAXSport2.bg">
     <display-name>MAX Sport 2bg</display-name>
     <display-name>BG| MAX SPORT 2 FHD</display-name>
     <display-name>BG| MAX SPORT 2 HD</display-name>
@@ -448,7 +448,7 @@
     <display-name>BG| MAX SPORT 3 ⱽᴵᴾ ᴿᴬᵂ</display-name>
     <icon src="http://51.158.145.100/picons/logos/logos/83258.png" />
     </channel>
-  <channel id="MAXSport4">
+  <channel id="MAXSport4.bg">
     <display-name>MAX Sport 4bg</display-name>
     <display-name>BG| MAX SPORT 4 FHD</display-name>
     <display-name>BG| MAX SPORT 4 HD</display-name>
@@ -1911,18 +1911,6 @@
   <programme start="20261202032000 +0000" stop="20261202051500 +0000" channel="78TV">
     <title>Музикална програма</title>
     <desc>Музикална програма на телевизия 7/8.</desc>
-    </programme>
-  <programme start="20261130110000 +0000" stop="20261130111000 +0000" channel="agrotv.bg">
-    <title>Новини</title>
-    <desc>Новинарска емисия на "Агро ТВ".</desc>
-    </programme>
-  <programme start="20261130111000 +0000" stop="20261130111500 +0000" channel="agrotv.bg">
-    <title>Прогноза за времето</title>
-    <desc>Прогноза за времето и агропрогноза.</desc>
-    </programme>
-  <programme start="20261130111500 +0000" stop="20261130112000 +0000" channel="agrotv.bg">
-    <title>Агропрогноза</title>
-    <desc>Агропрогноза за българските фермери. Информация за валежи, вятър, температура и влажност.</desc>
     </programme>
   <programme start="20261130112000 +0000" stop="20261130113000 +0000" channel="agrotv.bg">
     <title>Агро коментар</title>
@@ -4642,10 +4630,6 @@
   <programme start="20261204190500 +0000" stop="20261204210000 +0000" channel="amc.bg">
     <title>Джуманджи: Следващо ниво - Приключенски / US / 2019 - Когато Спенсър отново влиза в играта, той трябва да бъде спасен и върнат в нашия свят.</title>
     </programme>
-  <programme start="20261130101500 +0000" stop="20261130111000 +0000" channel="animalplanet.bg">
-    <title>Зоополицаите на Хюстън</title>
-    <desc>Детективите от Дружеството за защита на животните в Хюстън предприемат предизвикателна мисия за спасяване на 11 мечки и двойка тигри.</desc>
-    </programme>
   <programme start="20261130111000 +0000" stop="20261130120500 +0000" channel="animalplanet.bg">
     <title>Тексаски закони</title>
     <desc>Всичко е по-мащабно в Тексас, в това число и работата на екипа на Службата по опазване на дивите животни, който се грижи за природните ресурси на щата и 27-милионното му население.</desc>
@@ -5825,10 +5809,6 @@
   <programme start="20261203205000 +0000" stop="20261203214500 +0000" channel="axnblack.bg">
     <title>Ренегат</title>
     </programme>
-  <programme start="20261130110000 +0000" stop="20261130111000 +0000" channel="axnwhitebg.bg">
-    <title>Спешно отделение</title>
-    <desc>Спешно отделение</desc>
-    </programme>
   <programme start="20261130111000 +0000" stop="20261130114500 +0000" channel="axnwhitebg.bg">
     <title>Спешно отделение</title>
     <desc>Спешно отделение</desc>
@@ -6300,21 +6280,6 @@
   <programme start="20261202051500 +0000" stop="20261202054500 +0000" channel="axnwhitebg.bg">
     <title>Светкавица</title>
     <desc>Светкавица</desc>
-    </programme>
-  <programme start="20261130105700 +0000" stop="20261130110400 +0000" channel="babytv.bg">
-    <title>Zeina's Detective Agency</title>
-    </programme>
-  <programme start="20261130110400 +0000" stop="20261130111000 +0000" channel="babytv.bg">
-    <title>Zeina's Detective Agency</title>
-    </programme>
-  <programme start="20261130111000 +0000" stop="20261130111200 +0000" channel="babytv.bg">
-    <title>Songs &amp; Rhymes</title>
-    </programme>
-  <programme start="20261130111200 +0000" stop="20261130111300 +0000" channel="babytv.bg">
-    <title>Songs &amp; Rhymes</title>
-    </programme>
-  <programme start="20261130111300 +0000" stop="20261130111900 +0000" channel="babytv.bg">
-    <title>Mike's Bikes</title>
     </programme>
   <programme start="20261130111900 +0000" stop="20261130112500 +0000" channel="babytv.bg">
     <title>Mike's Bikes</title>
@@ -12169,10 +12134,6 @@
     <title>Bloomberg Originals</title>
     <desc>"Bloomberg Originals" offers bold takes for curious minds on today's biggest topics; hosted by experts covering stories you haven't seen and viewpoints you haven't heard, you'll discover cinematic, data-led shows that investigate the intersection of business and culture; exploring every angle of climate change, technology, finance, sports and beyond, "Bloomberg Originals" is business as you've never seen it.</desc>
     </programme>
-  <programme start="20261128051000 +0000" stop="20261128052500 +0000" channel="BNT1.bg">
-    <title>Телепазарен прозорец</title>
-    <desc>Телепазарен прозорец</desc>
-    </programme>
   <programme start="20261128052500 +0000" stop="20261128055500 +0000" channel="BNT1.bg">
     <title>Домът на вярата</title>
     <desc>Домът на вярата</desc>
@@ -14949,10 +14910,6 @@
     <title>Младежки олимпийски игри Дакар 2026</title>
     <desc>Младежки олимпийски игри Дакар 2026</desc>
     </programme>
-  <programme start="20261130102500 +0000" stop="20261130111000 +0000" channel="BNT4">
-    <title>Нашето място България</title>
-    <desc>Нашето място България</desc>
-    </programme>
   <programme start="20261130111000 +0000" stop="20261130112500 +0000" channel="BNT4">
     <title>История.bg</title>
     <desc>История.bg</desc>
@@ -16925,543 +16882,543 @@
     <title>Най-смешните домашни видеоклипове</title>
     <desc>Компилация от забавни домашни видеа, пълни с уникални гафове, неочаквани случки и весели моменти, които разсмиват цялото семейство. Този шоу формат предлага чисто и универсално забавление за всички възрасти, събирайки най‑веселите мигове от ежедневието.</desc>
     </programme>
-  <programme start="20261128055500 +0000" stop="20261128065500 +0000" channel="bTVStory">
+  <programme start="20261128055500 +0000" stop="20261128065500 +0000" channel="bTVLady.bg">
     <title>Вярвай в себе си</title>
     <desc>Вярвай в себе си</desc>
     </programme>
-  <programme start="20261128065500 +0000" stop="20261128075500 +0000" channel="bTVStory">
+  <programme start="20261128065500 +0000" stop="20261128075500 +0000" channel="bTVLady.bg">
     <title>Вярвай в себе си</title>
     <desc>Вярвай в себе си</desc>
     </programme>
-  <programme start="20261128075500 +0000" stop="20261128085500 +0000" channel="bTVStory">
+  <programme start="20261128075500 +0000" stop="20261128085500 +0000" channel="bTVLady.bg">
     <title>Кабо</title>
     <desc>Кабо</desc>
     </programme>
-  <programme start="20261128085500 +0000" stop="20261128092500 +0000" channel="bTVStory">
+  <programme start="20261128085500 +0000" stop="20261128092500 +0000" channel="bTVLady.bg">
     <title>Кабо</title>
     <desc>Кабо</desc>
     </programme>
-  <programme start="20261128092500 +0000" stop="20261128095500 +0000" channel="bTVStory">
+  <programme start="20261128092500 +0000" stop="20261128095500 +0000" channel="bTVLady.bg">
     <title>Вкусът на България</title>
     <desc>Вкусът на България</desc>
     </programme>
-  <programme start="20261128095500 +0000" stop="20261128105500 +0000" channel="bTVStory">
+  <programme start="20261128095500 +0000" stop="20261128105500 +0000" channel="bTVLady.bg">
     <title>Коледно пътуване</title>
     <desc>Коледно пътуване</desc>
     </programme>
-  <programme start="20261128105500 +0000" stop="20261128115500 +0000" channel="bTVStory">
+  <programme start="20261128105500 +0000" stop="20261128115500 +0000" channel="bTVLady.bg">
     <title>Това море ще прелее</title>
     <desc>Това море ще прелее</desc>
     </programme>
-  <programme start="20261128115500 +0000" stop="20261128122000 +0000" channel="bTVStory">
+  <programme start="20261128115500 +0000" stop="20261128122000 +0000" channel="bTVLady.bg">
     <title>Криминални случаи в Брайсгау (част I)</title>
     <desc>Криминални случаи в Брайсгау (част I)</desc>
     </programme>
-  <programme start="20261128122000 +0000" stop="20261128135000 +0000" channel="bTVStory">
+  <programme start="20261128122000 +0000" stop="20261128135000 +0000" channel="bTVLady.bg">
     <title>Вражда</title>
     <desc>Вражда</desc>
     </programme>
-  <programme start="20261128135000 +0000" stop="20261128135500 +0000" channel="bTVStory">
+  <programme start="20261128135000 +0000" stop="20261128135500 +0000" channel="bTVLady.bg">
     <title>Плен</title>
     <desc>Плен</desc>
     </programme>
-  <programme start="20261128135500 +0000" stop="20261128145000 +0000" channel="bTVStory">
+  <programme start="20261128135500 +0000" stop="20261128145000 +0000" channel="bTVLady.bg">
     <title>Два билета до Рая</title>
     <desc>Два билета до Рая</desc>
     </programme>
-  <programme start="20261128145000 +0000" stop="20261128155000 +0000" channel="bTVStory">
+  <programme start="20261128145000 +0000" stop="20261128155000 +0000" channel="bTVLady.bg">
     <title>Кървави цветя</title>
     <desc>Кървави цветя</desc>
     </programme>
-  <programme start="20261128155000 +0000" stop="20261128155500 +0000" channel="bTVStory">
+  <programme start="20261128155000 +0000" stop="20261128155500 +0000" channel="bTVLady.bg">
     <title>Казвам се Фара</title>
     <desc>Казвам се Фара</desc>
     </programme>
-  <programme start="20261128155500 +0000" stop="20261128165000 +0000" channel="bTVStory">
+  <programme start="20261128155500 +0000" stop="20261128165000 +0000" channel="bTVLady.bg">
     <title>Кейти Форд: Фамилни неволи</title>
     <desc>Кейти Форд: Фамилни неволи</desc>
     </programme>
-  <programme start="20261128165000 +0000" stop="20261128175000 +0000" channel="bTVStory">
+  <programme start="20261128165000 +0000" stop="20261128175000 +0000" channel="bTVLady.bg">
     <title>Опасни улици</title>
     <desc>Опасни улици</desc>
     </programme>
-  <programme start="20261128175000 +0000" stop="20261128175500 +0000" channel="bTVStory">
+  <programme start="20261128175000 +0000" stop="20261128175500 +0000" channel="bTVLady.bg">
     <title>Това море ще прелее</title>
     <desc>Това море ще прелее</desc>
     </programme>
-  <programme start="20261128175500 +0000" stop="20261128185500 +0000" channel="bTVStory">
+  <programme start="20261128175500 +0000" stop="20261128185500 +0000" channel="bTVLady.bg">
     <title>Кабо</title>
     <desc>Кабо</desc>
     </programme>
-  <programme start="20261128185500 +0000" stop="20261128191300 +0000" channel="bTVStory">
+  <programme start="20261128185500 +0000" stop="20261128191300 +0000" channel="bTVLady.bg">
     <title>Кабо</title>
     <desc>Кабо</desc>
     </programme>
-  <programme start="20261128191300 +0000" stop="20261128195500 +0000" channel="bTVStory">
+  <programme start="20261128191300 +0000" stop="20261128195500 +0000" channel="bTVLady.bg">
     <title>Сърцебиене</title>
     <desc>Сърцебиене</desc>
     </programme>
-  <programme start="20261128195500 +0000" stop="20261128201500 +0000" channel="bTVStory">
+  <programme start="20261128195500 +0000" stop="20261128201500 +0000" channel="bTVLady.bg">
     <title>Мария Феликс: Мексиканската дива</title>
     <desc>Мария Феликс: Мексиканската дива</desc>
     </programme>
-  <programme start="20261128201500 +0000" stop="20261128205500 +0000" channel="bTVStory">
+  <programme start="20261128201500 +0000" stop="20261128205500 +0000" channel="bTVLady.bg">
     <title>Присъда</title>
     <desc>Присъда</desc>
     </programme>
-  <programme start="20261128205500 +0000" stop="20261128214500 +0000" channel="bTVStory">
+  <programme start="20261128205500 +0000" stop="20261128214500 +0000" channel="bTVLady.bg">
     <title>Криминални случаи в Брайсгау (част II)</title>
     <desc>Криминални случаи в Брайсгау (част II)</desc>
     </programme>
-  <programme start="20261128214500 +0000" stop="20261128225500 +0000" channel="bTVStory">
+  <programme start="20261128214500 +0000" stop="20261128225500 +0000" channel="bTVLady.bg">
     <title>Любов сред илюзии</title>
     <desc>Любов сред илюзии</desc>
     </programme>
-  <programme start="20261128225500 +0000" stop="20261128232000 +0000" channel="bTVStory">
+  <programme start="20261128225500 +0000" stop="20261128232000 +0000" channel="bTVLady.bg">
     <title>Ослепително слънце</title>
     <desc>Ослепително слънце</desc>
     </programme>
-  <programme start="20261128232000 +0000" stop="20261128234500 +0000" channel="bTVStory">
+  <programme start="20261128232000 +0000" stop="20261128234500 +0000" channel="bTVLady.bg">
     <title>Ослепително слънце</title>
     <desc>Ослепително слънце</desc>
     </programme>
-  <programme start="20261128234500 +0000" stop="20261129003000 +0000" channel="bTVStory">
+  <programme start="20261128234500 +0000" stop="20261129003000 +0000" channel="bTVLady.bg">
     <title>Плен</title>
     <desc>Плен</desc>
     </programme>
-  <programme start="20261129003000 +0000" stop="20261129003500 +0000" channel="bTVStory">
+  <programme start="20261129003000 +0000" stop="20261129003500 +0000" channel="bTVLady.bg">
     <title>Кабо</title>
     <desc>Кабо</desc>
     </programme>
-  <programme start="20261129003500 +0000" stop="20261129004000 +0000" channel="bTVStory">
+  <programme start="20261129003500 +0000" stop="20261129004000 +0000" channel="bTVLady.bg">
     <title>Кабо</title>
     <desc>Кабо</desc>
     </programme>
-  <programme start="20261129004000 +0000" stop="20261129012000 +0000" channel="bTVStory">
+  <programme start="20261129004000 +0000" stop="20261129012000 +0000" channel="bTVLady.bg">
     <title>Плен</title>
     <desc>Плен</desc>
     </programme>
-  <programme start="20261129012000 +0000" stop="20261129012500 +0000" channel="bTVStory">
+  <programme start="20261129012000 +0000" stop="20261129012500 +0000" channel="bTVLady.bg">
     <title>Кабо</title>
     <desc>Кабо</desc>
     </programme>
-  <programme start="20261129012500 +0000" stop="20261129020500 +0000" channel="bTVStory">
+  <programme start="20261129012500 +0000" stop="20261129020500 +0000" channel="bTVLady.bg">
     <title>Скъпа мамо</title>
     <desc>Скъпа мамо</desc>
     </programme>
-  <programme start="20261129020500 +0000" stop="20261129021000 +0000" channel="bTVStory">
+  <programme start="20261129020500 +0000" stop="20261129021000 +0000" channel="bTVLady.bg">
     <title>Мария Феликс: Мексиканската дива</title>
     <desc>Мария Феликс: Мексиканската дива</desc>
     </programme>
-  <programme start="20261129021000 +0000" stop="20261129021500 +0000" channel="bTVStory">
+  <programme start="20261129021000 +0000" stop="20261129021500 +0000" channel="bTVLady.bg">
     <title>Мария Феликс: Мексиканската дива</title>
     <desc>Мария Феликс: Мексиканската дива</desc>
     </programme>
-  <programme start="20261129021500 +0000" stop="20261129024000 +0000" channel="bTVStory">
+  <programme start="20261129021500 +0000" stop="20261129024000 +0000" channel="bTVLady.bg">
     <title>Ослепително слънце</title>
     <desc>Ослепително слънце</desc>
     </programme>
-  <programme start="20261129024000 +0000" stop="20261129030000 +0000" channel="bTVStory">
+  <programme start="20261129024000 +0000" stop="20261129030000 +0000" channel="bTVLady.bg">
     <title>Ослепително слънце</title>
     <desc>Ослепително слънце</desc>
     </programme>
-  <programme start="20261129030000 +0000" stop="20261129030500 +0000" channel="bTVStory">
+  <programme start="20261129030000 +0000" stop="20261129030500 +0000" channel="bTVLady.bg">
     <title>Зеленчуковите специалитети на Джейми</title>
     <desc>Зеленчуковите специалитети на Джейми</desc>
     </programme>
-  <programme start="20261129030500 +0000" stop="20261129035500 +0000" channel="bTVStory">
+  <programme start="20261129030500 +0000" stop="20261129035500 +0000" channel="bTVLady.bg">
     <title>Кървави цветя</title>
     <desc>Кървави цветя</desc>
     </programme>
-  <programme start="20261129035500 +0000" stop="20261129045500 +0000" channel="bTVStory">
+  <programme start="20261129035500 +0000" stop="20261129045500 +0000" channel="bTVLady.bg">
     <title>Плен</title>
     <desc>Плен</desc>
     </programme>
-  <programme start="20261129045500 +0000" stop="20261129055500 +0000" channel="bTVStory">
+  <programme start="20261129045500 +0000" stop="20261129055500 +0000" channel="bTVLady.bg">
     <title>Плен</title>
     <desc>Плен</desc>
     </programme>
-  <programme start="20261129055500 +0000" stop="20261129065500 +0000" channel="bTVStory">
+  <programme start="20261129055500 +0000" stop="20261129065500 +0000" channel="bTVLady.bg">
     <title>Скъпа мамо</title>
     <desc>Скъпа мамо</desc>
     </programme>
-  <programme start="20261129065500 +0000" stop="20261129075500 +0000" channel="bTVStory">
+  <programme start="20261129065500 +0000" stop="20261129075500 +0000" channel="bTVLady.bg">
     <title>Опасни улици</title>
     <desc>Опасни улици</desc>
     </programme>
-  <programme start="20261129075500 +0000" stop="20261129085500 +0000" channel="bTVStory">
+  <programme start="20261129075500 +0000" stop="20261129085500 +0000" channel="bTVLady.bg">
     <title>Вражда</title>
     <desc>Вражда</desc>
     </programme>
-  <programme start="20261129085500 +0000" stop="20261129092500 +0000" channel="bTVStory">
+  <programme start="20261129085500 +0000" stop="20261129092500 +0000" channel="bTVLady.bg">
     <title>Кабо</title>
     <desc>Кабо</desc>
     </programme>
-  <programme start="20261129092500 +0000" stop="20261129095500 +0000" channel="bTVStory">
+  <programme start="20261129092500 +0000" stop="20261129095500 +0000" channel="bTVLady.bg">
     <title>Вкусът на България</title>
     <desc>Вкусът на България</desc>
     </programme>
-  <programme start="20261129095500 +0000" stop="20261129105500 +0000" channel="bTVStory">
+  <programme start="20261129095500 +0000" stop="20261129105500 +0000" channel="bTVLady.bg">
     <title>Сърцебиене</title>
     <desc>Сърцебиене</desc>
     </programme>
-  <programme start="20261129105500 +0000" stop="20261129115500 +0000" channel="bTVStory">
+  <programme start="20261129105500 +0000" stop="20261129115500 +0000" channel="bTVLady.bg">
     <title>Това море ще прелее</title>
     <desc>Това море ще прелее</desc>
     </programme>
-  <programme start="20261129115500 +0000" stop="20261129122000 +0000" channel="bTVStory">
+  <programme start="20261129115500 +0000" stop="20261129122000 +0000" channel="bTVLady.bg">
     <title>Криминални случаи в Брайсгау (част I)</title>
     <desc>Криминални случаи в Брайсгау (част I)</desc>
     </programme>
-  <programme start="20261129122000 +0000" stop="20261129135000 +0000" channel="bTVStory">
+  <programme start="20261129122000 +0000" stop="20261129135000 +0000" channel="bTVLady.bg">
     <title>Вражда</title>
     <desc>Вражда</desc>
     </programme>
-  <programme start="20261129135000 +0000" stop="20261129135500 +0000" channel="bTVStory">
+  <programme start="20261129135000 +0000" stop="20261129135500 +0000" channel="bTVLady.bg">
     <title>Плен</title>
     <desc>Плен</desc>
     </programme>
-  <programme start="20261129135500 +0000" stop="20261129145000 +0000" channel="bTVStory">
+  <programme start="20261129135500 +0000" stop="20261129145000 +0000" channel="bTVLady.bg">
     <title>Два билета до Рая</title>
     <desc>Два билета до Рая</desc>
     </programme>
-  <programme start="20261129145000 +0000" stop="20261129155000 +0000" channel="bTVStory">
+  <programme start="20261129145000 +0000" stop="20261129155000 +0000" channel="bTVLady.bg">
     <title>Кървави цветя</title>
     <desc>Кървави цветя</desc>
     </programme>
-  <programme start="20261129155000 +0000" stop="20261129155500 +0000" channel="bTVStory">
+  <programme start="20261129155000 +0000" stop="20261129155500 +0000" channel="bTVLady.bg">
     <title>Казвам се Фара</title>
     <desc>Казвам се Фара</desc>
     </programme>
-  <programme start="20261129155500 +0000" stop="20261129165000 +0000" channel="bTVStory">
+  <programme start="20261129155500 +0000" stop="20261129165000 +0000" channel="bTVLady.bg">
     <title>Кейти Форд: Фамилни неволи</title>
     <desc>Кейти Форд: Фамилни неволи</desc>
     </programme>
-  <programme start="20261129165000 +0000" stop="20261129175000 +0000" channel="bTVStory">
+  <programme start="20261129165000 +0000" stop="20261129175000 +0000" channel="bTVLady.bg">
     <title>Опасни улици</title>
     <desc>Опасни улици</desc>
     </programme>
-  <programme start="20261129175000 +0000" stop="20261129175500 +0000" channel="bTVStory">
+  <programme start="20261129175000 +0000" stop="20261129175500 +0000" channel="bTVLady.bg">
     <title>Това море ще прелее</title>
     <desc>Това море ще прелее</desc>
     </programme>
-  <programme start="20261129175500 +0000" stop="20261129185500 +0000" channel="bTVStory">
+  <programme start="20261129175500 +0000" stop="20261129185500 +0000" channel="bTVLady.bg">
     <title>Кабо</title>
     <desc>Кабо</desc>
     </programme>
-  <programme start="20261129185500 +0000" stop="20261129191300 +0000" channel="bTVStory">
+  <programme start="20261129185500 +0000" stop="20261129191300 +0000" channel="bTVLady.bg">
     <title>Кабо</title>
     <desc>Кабо</desc>
     </programme>
-  <programme start="20261129191300 +0000" stop="20261129195500 +0000" channel="bTVStory">
+  <programme start="20261129191300 +0000" stop="20261129195500 +0000" channel="bTVLady.bg">
     <title>Сърцебиене</title>
     <desc>Сърцебиене</desc>
     </programme>
-  <programme start="20261129195500 +0000" stop="20261129201500 +0000" channel="bTVStory">
+  <programme start="20261129195500 +0000" stop="20261129201500 +0000" channel="bTVLady.bg">
     <title>Мария Феликс: Мексиканската дива</title>
     <desc>Мария Феликс: Мексиканската дива</desc>
     </programme>
-  <programme start="20261129201500 +0000" stop="20261129205500 +0000" channel="bTVStory">
+  <programme start="20261129201500 +0000" stop="20261129205500 +0000" channel="bTVLady.bg">
     <title>Присъда</title>
     <desc>Присъда</desc>
     </programme>
-  <programme start="20261129205500 +0000" stop="20261129214500 +0000" channel="bTVStory">
+  <programme start="20261129205500 +0000" stop="20261129214500 +0000" channel="bTVLady.bg">
     <title>Криминални случаи в Брайсгау (част II)</title>
     <desc>Криминални случаи в Брайсгау (част II)</desc>
     </programme>
-  <programme start="20261129214500 +0000" stop="20261129225500 +0000" channel="bTVStory">
+  <programme start="20261129214500 +0000" stop="20261129225500 +0000" channel="bTVLady.bg">
     <title>Любов сред илюзии</title>
     <desc>Любов сред илюзии</desc>
     </programme>
-  <programme start="20261129225500 +0000" stop="20261129232000 +0000" channel="bTVStory">
+  <programme start="20261129225500 +0000" stop="20261129232000 +0000" channel="bTVLady.bg">
     <title>Ослепително слънце</title>
     <desc>Ослепително слънце</desc>
     </programme>
-  <programme start="20261129232000 +0000" stop="20261129234500 +0000" channel="bTVStory">
+  <programme start="20261129232000 +0000" stop="20261129234500 +0000" channel="bTVLady.bg">
     <title>Ослепително слънце</title>
     <desc>Ослепително слънце</desc>
     </programme>
-  <programme start="20261129234500 +0000" stop="20261130003000 +0000" channel="bTVStory">
+  <programme start="20261129234500 +0000" stop="20261130003000 +0000" channel="bTVLady.bg">
     <title>Плен</title>
     <desc>Плен</desc>
     </programme>
-  <programme start="20261130003000 +0000" stop="20261130004000 +0000" channel="bTVStory">
+  <programme start="20261130003000 +0000" stop="20261130004000 +0000" channel="bTVLady.bg">
     <title>Кабо</title>
     <desc>Кабо</desc>
     </programme>
-  <programme start="20261130004000 +0000" stop="20261130012000 +0000" channel="bTVStory">
+  <programme start="20261130004000 +0000" stop="20261130012000 +0000" channel="bTVLady.bg">
     <title>Плен</title>
     <desc>Плен</desc>
     </programme>
-  <programme start="20261130012000 +0000" stop="20261130012500 +0000" channel="bTVStory">
+  <programme start="20261130012000 +0000" stop="20261130012500 +0000" channel="bTVLady.bg">
     <title>Кабо</title>
     <desc>Кабо</desc>
     </programme>
-  <programme start="20261130012500 +0000" stop="20261130020500 +0000" channel="bTVStory">
+  <programme start="20261130012500 +0000" stop="20261130020500 +0000" channel="bTVLady.bg">
     <title>Скъпа мамо</title>
     <desc>Скъпа мамо</desc>
     </programme>
-  <programme start="20261130020500 +0000" stop="20261130021500 +0000" channel="bTVStory">
+  <programme start="20261130020500 +0000" stop="20261130021500 +0000" channel="bTVLady.bg">
     <title>Мария Феликс: Мексиканската дива</title>
     <desc>Мария Феликс: Мексиканската дива</desc>
     </programme>
-  <programme start="20261130021500 +0000" stop="20261130024000 +0000" channel="bTVStory">
+  <programme start="20261130021500 +0000" stop="20261130024000 +0000" channel="bTVLady.bg">
     <title>Ослепително слънце</title>
     <desc>Ослепително слънце</desc>
     </programme>
-  <programme start="20261130024000 +0000" stop="20261130030000 +0000" channel="bTVStory">
+  <programme start="20261130024000 +0000" stop="20261130030000 +0000" channel="bTVLady.bg">
     <title>Ослепително слънце</title>
     <desc>Ослепително слънце</desc>
     </programme>
-  <programme start="20261130030000 +0000" stop="20261130030500 +0000" channel="bTVStory">
+  <programme start="20261130030000 +0000" stop="20261130030500 +0000" channel="bTVLady.bg">
     <title>Зеленчуковите специалитети на Джейми</title>
     <desc>Зеленчуковите специалитети на Джейми</desc>
     </programme>
-  <programme start="20261130030500 +0000" stop="20261130035500 +0000" channel="bTVStory">
+  <programme start="20261130030500 +0000" stop="20261130035500 +0000" channel="bTVLady.bg">
     <title>Кървави цветя</title>
     <desc>Кървави цветя</desc>
     </programme>
-  <programme start="20261130035500 +0000" stop="20261130045500 +0000" channel="bTVStory">
+  <programme start="20261130035500 +0000" stop="20261130045500 +0000" channel="bTVLady.bg">
     <title>Плен</title>
     <desc>Плен</desc>
     </programme>
-  <programme start="20261130045500 +0000" stop="20261130055500 +0000" channel="bTVStory">
+  <programme start="20261130045500 +0000" stop="20261130055500 +0000" channel="bTVLady.bg">
     <title>Плен</title>
     <desc>Плен</desc>
     </programme>
-  <programme start="20261130055500 +0000" stop="20261130065500 +0000" channel="bTVStory">
+  <programme start="20261130055500 +0000" stop="20261130065500 +0000" channel="bTVLady.bg">
     <title>Скъпа мамо</title>
     <desc>Скъпа мамо</desc>
     </programme>
-  <programme start="20261130065500 +0000" stop="20261130075500 +0000" channel="bTVStory">
+  <programme start="20261130065500 +0000" stop="20261130075500 +0000" channel="bTVLady.bg">
     <title>Опасни улици</title>
     <desc>Опасни улици</desc>
     </programme>
-  <programme start="20261130075500 +0000" stop="20261130085500 +0000" channel="bTVStory">
+  <programme start="20261130075500 +0000" stop="20261130085500 +0000" channel="bTVLady.bg">
     <title>Вражда</title>
     <desc>Вражда</desc>
     </programme>
-  <programme start="20261130085500 +0000" stop="20261130092500 +0000" channel="bTVStory">
+  <programme start="20261130085500 +0000" stop="20261130092500 +0000" channel="bTVLady.bg">
     <title>Кабо</title>
     <desc>Кабо</desc>
     </programme>
-  <programme start="20261130092500 +0000" stop="20261130095500 +0000" channel="bTVStory">
+  <programme start="20261130092500 +0000" stop="20261130095500 +0000" channel="bTVLady.bg">
     <title>Вкусът на България</title>
     <desc>Вкусът на България</desc>
     </programme>
-  <programme start="20261130095500 +0000" stop="20261130105500 +0000" channel="bTVStory">
+  <programme start="20261130095500 +0000" stop="20261130105500 +0000" channel="bTVLady.bg">
     <title>Сърцебиене</title>
     <desc>Сърцебиене</desc>
     </programme>
-  <programme start="20261130105500 +0000" stop="20261130115500 +0000" channel="bTVStory">
+  <programme start="20261130105500 +0000" stop="20261130115500 +0000" channel="bTVLady.bg">
     <title>Това море ще прелее</title>
     <desc>Това море ще прелее</desc>
     </programme>
-  <programme start="20261130115500 +0000" stop="20261130122000 +0000" channel="bTVStory">
+  <programme start="20261130115500 +0000" stop="20261130122000 +0000" channel="bTVLady.bg">
     <title>Криминални случаи в Брайсгау (част I)</title>
     <desc>Криминални случаи в Брайсгау (част I)</desc>
     </programme>
-  <programme start="20261130122000 +0000" stop="20261130135000 +0000" channel="bTVStory">
+  <programme start="20261130122000 +0000" stop="20261130135000 +0000" channel="bTVLady.bg">
     <title>Вражда</title>
     <desc>Вражда</desc>
     </programme>
-  <programme start="20261130135000 +0000" stop="20261130135500 +0000" channel="bTVStory">
+  <programme start="20261130135000 +0000" stop="20261130135500 +0000" channel="bTVLady.bg">
     <title>Плен</title>
     <desc>Плен</desc>
     </programme>
-  <programme start="20261130135500 +0000" stop="20261130145000 +0000" channel="bTVStory">
+  <programme start="20261130135500 +0000" stop="20261130145000 +0000" channel="bTVLady.bg">
     <title>Два билета до Рая</title>
     <desc>Два билета до Рая</desc>
     </programme>
-  <programme start="20261130145000 +0000" stop="20261130155000 +0000" channel="bTVStory">
+  <programme start="20261130145000 +0000" stop="20261130155000 +0000" channel="bTVLady.bg">
     <title>Кървави цветя</title>
     <desc>Кървави цветя</desc>
     </programme>
-  <programme start="20261130155000 +0000" stop="20261130155500 +0000" channel="bTVStory">
+  <programme start="20261130155000 +0000" stop="20261130155500 +0000" channel="bTVLady.bg">
     <title>Казвам се Фара</title>
     <desc>Казвам се Фара</desc>
     </programme>
-  <programme start="20261130155500 +0000" stop="20261130165000 +0000" channel="bTVStory">
+  <programme start="20261130155500 +0000" stop="20261130165000 +0000" channel="bTVLady.bg">
     <title>Кейти Форд: Фамилни неволи</title>
     <desc>Кейти Форд: Фамилни неволи</desc>
     </programme>
-  <programme start="20261130165000 +0000" stop="20261130175000 +0000" channel="bTVStory">
+  <programme start="20261130165000 +0000" stop="20261130175000 +0000" channel="bTVLady.bg">
     <title>Опасни улици</title>
     <desc>Опасни улици</desc>
     </programme>
-  <programme start="20261130175000 +0000" stop="20261130175500 +0000" channel="bTVStory">
+  <programme start="20261130175000 +0000" stop="20261130175500 +0000" channel="bTVLady.bg">
     <title>Това море ще прелее</title>
     <desc>Това море ще прелее</desc>
     </programme>
-  <programme start="20261130175500 +0000" stop="20261130185500 +0000" channel="bTVStory">
+  <programme start="20261130175500 +0000" stop="20261130185500 +0000" channel="bTVLady.bg">
     <title>Кабо</title>
     <desc>Кабо</desc>
     </programme>
-  <programme start="20261130185500 +0000" stop="20261130191300 +0000" channel="bTVStory">
+  <programme start="20261130185500 +0000" stop="20261130191300 +0000" channel="bTVLady.bg">
     <title>Кабо</title>
     <desc>Кабо</desc>
     </programme>
-  <programme start="20261130191300 +0000" stop="20261130195500 +0000" channel="bTVStory">
+  <programme start="20261130191300 +0000" stop="20261130195500 +0000" channel="bTVLady.bg">
     <title>Сърцебиене</title>
     <desc>Сърцебиене</desc>
     </programme>
-  <programme start="20261130195500 +0000" stop="20261130201500 +0000" channel="bTVStory">
+  <programme start="20261130195500 +0000" stop="20261130201500 +0000" channel="bTVLady.bg">
     <title>Мария Феликс: Мексиканската дива</title>
     <desc>Мария Феликс: Мексиканската дива</desc>
     </programme>
-  <programme start="20261130201500 +0000" stop="20261130205500 +0000" channel="bTVStory">
+  <programme start="20261130201500 +0000" stop="20261130205500 +0000" channel="bTVLady.bg">
     <title>Присъда</title>
     <desc>Присъда</desc>
     </programme>
-  <programme start="20261130205500 +0000" stop="20261130214500 +0000" channel="bTVStory">
+  <programme start="20261130205500 +0000" stop="20261130214500 +0000" channel="bTVLady.bg">
     <title>Криминални случаи в Брайсгау (част II)</title>
     <desc>Криминални случаи в Брайсгау (част II)</desc>
     </programme>
-  <programme start="20261130214500 +0000" stop="20261130225500 +0000" channel="bTVStory">
+  <programme start="20261130214500 +0000" stop="20261130225500 +0000" channel="bTVLady.bg">
     <title>Любов сред илюзии</title>
     <desc>Любов сред илюзии</desc>
     </programme>
-  <programme start="20261130225500 +0000" stop="20261130232000 +0000" channel="bTVStory">
+  <programme start="20261130225500 +0000" stop="20261130232000 +0000" channel="bTVLady.bg">
     <title>Ослепително слънце</title>
     <desc>Ослепително слънце</desc>
     </programme>
-  <programme start="20261130232000 +0000" stop="20261130234500 +0000" channel="bTVStory">
+  <programme start="20261130232000 +0000" stop="20261130234500 +0000" channel="bTVLady.bg">
     <title>Ослепително слънце</title>
     <desc>Ослепително слънце</desc>
     </programme>
-  <programme start="20261130234500 +0000" stop="20261201004000 +0000" channel="bTVStory">
+  <programme start="20261130234500 +0000" stop="20261201004000 +0000" channel="bTVLady.bg">
     <title>Плен</title>
     <desc>Плен</desc>
     </programme>
-  <programme start="20261201004000 +0000" stop="20261201012500 +0000" channel="bTVStory">
+  <programme start="20261201004000 +0000" stop="20261201012500 +0000" channel="bTVLady.bg">
     <title>Плен</title>
     <desc>Плен</desc>
     </programme>
-  <programme start="20261201012500 +0000" stop="20261201021500 +0000" channel="bTVStory">
+  <programme start="20261201012500 +0000" stop="20261201021500 +0000" channel="bTVLady.bg">
     <title>Скъпа мамо</title>
     <desc>Скъпа мамо</desc>
     </programme>
-  <programme start="20261201021500 +0000" stop="20261201024000 +0000" channel="bTVStory">
+  <programme start="20261201021500 +0000" stop="20261201024000 +0000" channel="bTVLady.bg">
     <title>Ослепително слънце</title>
     <desc>Ослепително слънце</desc>
     </programme>
-  <programme start="20261201024000 +0000" stop="20261201030500 +0000" channel="bTVStory">
+  <programme start="20261201024000 +0000" stop="20261201030500 +0000" channel="bTVLady.bg">
     <title>Ослепително слънце</title>
     <desc>Ослепително слънце</desc>
     </programme>
-  <programme start="20261201030500 +0000" stop="20261201035500 +0000" channel="bTVStory">
+  <programme start="20261201030500 +0000" stop="20261201035500 +0000" channel="bTVLady.bg">
     <title>Кървави цветя</title>
     <desc>Кървави цветя</desc>
     </programme>
-  <programme start="20261201035500 +0000" stop="20261201045500 +0000" channel="bTVStory">
+  <programme start="20261201035500 +0000" stop="20261201045500 +0000" channel="bTVLady.bg">
     <title>Плен</title>
     <desc>Плен</desc>
     </programme>
-  <programme start="20261201045500 +0000" stop="20261201055500 +0000" channel="bTVStory">
+  <programme start="20261201045500 +0000" stop="20261201055500 +0000" channel="bTVLady.bg">
     <title>Плен</title>
     <desc>Плен</desc>
     </programme>
-  <programme start="20261201055500 +0000" stop="20261201065500 +0000" channel="bTVStory">
+  <programme start="20261201055500 +0000" stop="20261201065500 +0000" channel="bTVLady.bg">
     <title>Скъпа мамо</title>
     <desc>Скъпа мамо</desc>
     </programme>
-  <programme start="20261201065500 +0000" stop="20261201075500 +0000" channel="bTVStory">
+  <programme start="20261201065500 +0000" stop="20261201075500 +0000" channel="bTVLady.bg">
     <title>Опасни улици</title>
     <desc>Опасни улици</desc>
     </programme>
-  <programme start="20261201075500 +0000" stop="20261201092500 +0000" channel="bTVStory">
+  <programme start="20261201075500 +0000" stop="20261201092500 +0000" channel="bTVLady.bg">
     <title>Вражда</title>
     <desc>Вражда</desc>
     </programme>
-  <programme start="20261201092500 +0000" stop="20261201095500 +0000" channel="bTVStory">
+  <programme start="20261201092500 +0000" stop="20261201095500 +0000" channel="bTVLady.bg">
     <title>Вкусът на България</title>
     <desc>Вкусът на България</desc>
     </programme>
-  <programme start="20261201095500 +0000" stop="20261201105500 +0000" channel="bTVStory">
+  <programme start="20261201095500 +0000" stop="20261201105500 +0000" channel="bTVLady.bg">
     <title>Сърцебиене</title>
     <desc>Сърцебиене</desc>
     </programme>
-  <programme start="20261201105500 +0000" stop="20261201122000 +0000" channel="bTVStory">
+  <programme start="20261201105500 +0000" stop="20261201122000 +0000" channel="bTVLady.bg">
     <title>Това море ще прелее</title>
     <desc>Това море ще прелее</desc>
     </programme>
-  <programme start="20261201122000 +0000" stop="20261201135000 +0000" channel="bTVStory">
+  <programme start="20261201122000 +0000" stop="20261201135000 +0000" channel="bTVLady.bg">
     <title>Вражда</title>
     <desc>Вражда</desc>
     </programme>
-  <programme start="20261201135000 +0000" stop="20261201145000 +0000" channel="bTVStory">
+  <programme start="20261201135000 +0000" stop="20261201145000 +0000" channel="bTVLady.bg">
     <title>Плен</title>
     <desc>Плен</desc>
     </programme>
-  <programme start="20261201145000 +0000" stop="20261201155000 +0000" channel="bTVStory">
+  <programme start="20261201145000 +0000" stop="20261201155000 +0000" channel="bTVLady.bg">
     <title>Кървави цветя</title>
     <desc>Кървави цветя</desc>
     </programme>
-  <programme start="20261201155000 +0000" stop="20261201165000 +0000" channel="bTVStory">
+  <programme start="20261201155000 +0000" stop="20261201165000 +0000" channel="bTVLady.bg">
     <title>Казвам се Фара</title>
     <desc>Казвам се Фара</desc>
     </programme>
-  <programme start="20261201165000 +0000" stop="20261201175000 +0000" channel="bTVStory">
+  <programme start="20261201165000 +0000" stop="20261201175000 +0000" channel="bTVLady.bg">
     <title>Опасни улици</title>
     <desc>Опасни улици</desc>
     </programme>
-  <programme start="20261201175000 +0000" stop="20261201191300 +0000" channel="bTVStory">
+  <programme start="20261201175000 +0000" stop="20261201191300 +0000" channel="bTVLady.bg">
     <title>Това море ще прелее</title>
     <desc>Това море ще прелее</desc>
     </programme>
-  <programme start="20261201191300 +0000" stop="20261201201500 +0000" channel="bTVStory">
+  <programme start="20261201191300 +0000" stop="20261201201500 +0000" channel="bTVLady.bg">
     <title>Сърцебиене</title>
     <desc>Сърцебиене</desc>
     </programme>
-  <programme start="20261201201500 +0000" stop="20261201214500 +0000" channel="bTVStory">
+  <programme start="20261201201500 +0000" stop="20261201214500 +0000" channel="bTVLady.bg">
     <title>Присъда</title>
     <desc>Присъда</desc>
     </programme>
-  <programme start="20261201214500 +0000" stop="20261201225500 +0000" channel="bTVStory">
+  <programme start="20261201214500 +0000" stop="20261201225500 +0000" channel="bTVLady.bg">
     <title>Любов сред илюзии</title>
     <desc>Любов сред илюзии</desc>
     </programme>
-  <programme start="20261201225500 +0000" stop="20261201232000 +0000" channel="bTVStory">
+  <programme start="20261201225500 +0000" stop="20261201232000 +0000" channel="bTVLady.bg">
     <title>Ослепително слънце</title>
     <desc>Ослепително слънце</desc>
     </programme>
-  <programme start="20261201232000 +0000" stop="20261201234500 +0000" channel="bTVStory">
+  <programme start="20261201232000 +0000" stop="20261201234500 +0000" channel="bTVLady.bg">
     <title>Ослепително слънце</title>
     <desc>Ослепително слънце</desc>
     </programme>
-  <programme start="20261201234500 +0000" stop="20261202003500 +0000" channel="bTVStory">
+  <programme start="20261201234500 +0000" stop="20261202003500 +0000" channel="bTVLady.bg">
     <title>Плен</title>
     <desc>Плен</desc>
     </programme>
-  <programme start="20261202003500 +0000" stop="20261202004000 +0000" channel="bTVStory">
+  <programme start="20261202003500 +0000" stop="20261202004000 +0000" channel="bTVLady.bg">
     <title>Плен</title>
     <desc>Плен</desc>
     </programme>
-  <programme start="20261202004000 +0000" stop="20261202012500 +0000" channel="bTVStory">
+  <programme start="20261202004000 +0000" stop="20261202012500 +0000" channel="bTVLady.bg">
     <title>Плен</title>
     <desc>Плен</desc>
     </programme>
-  <programme start="20261202012500 +0000" stop="20261202021500 +0000" channel="bTVStory">
+  <programme start="20261202012500 +0000" stop="20261202021500 +0000" channel="bTVLady.bg">
     <title>Скъпа мамо</title>
     <desc>Скъпа мамо</desc>
     </programme>
-  <programme start="20261202021500 +0000" stop="20261202024000 +0000" channel="bTVStory">
+  <programme start="20261202021500 +0000" stop="20261202024000 +0000" channel="bTVLady.bg">
     <title>Ослепително слънце</title>
     <desc>Ослепително слънце</desc>
     </programme>
-  <programme start="20261202024000 +0000" stop="20261202030500 +0000" channel="bTVStory">
+  <programme start="20261202024000 +0000" stop="20261202030500 +0000" channel="bTVLady.bg">
     <title>Ослепително слънце</title>
     <desc>Ослепително слънце</desc>
     </programme>
-  <programme start="20261202030500 +0000" stop="20261202035500 +0000" channel="bTVStory">
+  <programme start="20261202030500 +0000" stop="20261202035500 +0000" channel="bTVLady.bg">
     <title>Кървави цветя</title>
     <desc>Кървави цветя</desc>
     </programme>
-  <programme start="20261202035500 +0000" stop="20261202045500 +0000" channel="bTVStory">
+  <programme start="20261202035500 +0000" stop="20261202045500 +0000" channel="bTVLady.bg">
     <title>Плен</title>
     <desc>Плен</desc>
     </programme>
-  <programme start="20261202045500 +0000" stop="20261202055500 +0000" channel="bTVStory">
+  <programme start="20261202045500 +0000" stop="20261202055500 +0000" channel="bTVLady.bg">
     <title>Плен</title>
     <desc>Плен</desc>
     </programme>
@@ -17988,10 +17945,6 @@
   <programme start="20261202044500 +0000" stop="20261202060000 +0000" channel="BulgariaONAIR.bg">
     <title>Денят ON AIR</title>
     <desc>Новини от България и света, пазарна информация, спорт, задълбочени актуални коментари и анализи. Денят ON AIR ще предлага не само новини и актуална бизнес информация, но и задълбочени коментари и анализи от водещия и неговите събеседници. Целта е предаването да бъде полезно за всички зрители, които всеки ден са изправени пред предизвикателството да взимат отговорни и правилни решения, свързани с управлението на парите им.</desc>
-    </programme>
-  <programme start="20261130105500 +0000" stop="20261130111000 +0000" channel="cartoonnetwork.bg">
-    <title>Малки Титани: В готовност!</title>
-    <desc>Филм, САЩ, 2019, Анимация. Робин се опитва да разкаже легенди от Гръцката...</desc>
     </programme>
   <programme start="20261130111000 +0000" stop="20261130112500 +0000" channel="cartoonnetwork.bg">
     <title>Невероятният свят на Гъмбол</title>
@@ -18884,22 +18837,6 @@
   <programme start="20261202163000 +0000" stop="20261202164000 +0000" channel="cartoonnetwork.bg">
     <title>Великолепният чуден свят на Гъмбол</title>
     <desc>Филм, Великобритания, 2025. Острият език на Гъмбол го засрамва пред целия...</desc>
-    </programme>
-  <programme start="20261130105500 +0000" stop="20261130110500 +0000" channel="cartoonito.bg">
-    <title>Мистър Бийн</title>
-    <desc>Мистър Бийн</desc>
-    </programme>
-  <programme start="20261130110500 +0000" stop="20261130111000 +0000" channel="cartoonito.bg">
-    <title>Мистър Бийн</title>
-    <desc>Мистър Бийн</desc>
-    </programme>
-  <programme start="20261130111000 +0000" stop="20261130111500 +0000" channel="cartoonito.bg">
-    <title>Мистър Бийн</title>
-    <desc>Мистър Бийн</desc>
-    </programme>
-  <programme start="20261130111500 +0000" stop="20261130112000 +0000" channel="cartoonito.bg">
-    <title>Мистър Бийн</title>
-    <desc>Мистър Бийн</desc>
     </programme>
   <programme start="20261130112000 +0000" stop="20261130112500 +0000" channel="cartoonito.bg">
     <title>Мистър Бийн</title>
@@ -19892,10 +19829,6 @@
   <programme start="20261202052000 +0000" stop="20261202053000 +0000" channel="cartoonito.bg">
     <title>Дино ранчо: Изследователи на острова</title>
     <desc>Дино ранчо: Изследователи на острова</desc>
-    </programme>
-  <programme start="20261128050100 +0000" stop="20261128064500 +0000" channel="Cinemax.bg">
-    <title>Мъже в черно 3</title>
-    <desc>Mъжете в черно се завръщат с гръм и трясък. Агент Джей ще трябва да се върне в миналото, където заедно с младия агент Кей, ще спаси партньора си, агенцията и бъдещето на неподозиращото за грозящата го опасност човечество.</desc>
     </programme>
   <programme start="20261128064500 +0000" stop="20261128081500 +0000" channel="Cinemax.bg">
     <title>Изкуството на кражбата</title>
@@ -21352,10 +21285,6 @@
     <title>Диво сърце</title>
     <desc>Сериалът проследява историята на живота на отвлечено малко момче, което ще се превърне в млад мъж с несломим дух. Яман успява да запази душата си чиста от пошлостта на престъпния свят, а наградата е …любовта.</desc>
     </programme>
-  <programme start="20261128051500 +0000" stop="20261128061500 +0000" channel="Diema.bg">
-    <title>Комисар Рекс</title>
-    <desc>Рекс е добре обучено полицейско куче, което може да открива наркотици, да проследява контрабандни стоки и да разкрива различни престъпления. Наред със своите уникални способности, той може и да разсмива околните - в моментите, в които се опитва да открадне малко храна или да направи някой номер.</desc>
-    </programme>
   <programme start="20261128061500 +0000" stop="20261128073000 +0000" channel="Diema.bg">
     <title>Комисар Рекс</title>
     <desc>Рекс е добре обучено полицейско куче, което може да открива наркотици, да проследява контрабандни стоки и да разкрива различни престъпления. Наред със своите уникални способности, той може и да разсмива околните - в моментите, в които се опитва да открадне малко храна или да направи някой номер.</desc>
@@ -21671,9 +21600,6 @@
   <programme start="20261202044500 +0000" stop="20261202054500 +0000" channel="Diema.bg">
     <title>Кобра 11: Обади се!</title>
     <desc>Магистралното ченге Семир Геркан и партньорите му патрулират по най-скоростните пътища в Германия, рискувайки живота си в зашеметяващо бързи преследвания и наелектризиращи каскади.</desc>
-    </programme>
-  <programme start="20261128051500 +0000" stop="20261128061500 +0000" channel="DiemaSport.bg">
-    <title>efbet Лига: Обзор на кръга. 15 епизод, предаване за български футбол 2026/2027, /n/</title>
     </programme>
   <programme start="20261128061500 +0000" stop="20261128071500 +0000" channel="DiemaSport.bg">
     <title>Домът на футбола. 21 епизод, предаване за български футбол 2026/2027, /n/</title>
@@ -22563,18 +22489,6 @@
   <programme start="20261203200000 +0000" stop="20261203220000 +0000" channel="discoverychannel.bg">
     <title>Избавлението на чифлика: Спешна намеса, сез.1, еп.2</title>
     <desc>Съобразявайки се с планината Уайлд, Документален, 2025. В Монтана...</desc>
-    </programme>
-  <programme start="20261130105000 +0000" stop="20261130111000 +0000" channel="DisneyChannel.bg">
-    <title>Мега-чудесата на Калинката и Черния Котарак</title>
-    <desc>Мега-чудесата на Калинката и Черния Котарак</desc>
-    </programme>
-  <programme start="20261130111000 +0000" stop="20261130111500 +0000" channel="DisneyChannel.bg">
-    <title>Големият град на Грийнс</title>
-    <desc>Големият град на Грийнс</desc>
-    </programme>
-  <programme start="20261130111500 +0000" stop="20261130112000 +0000" channel="DisneyChannel.bg">
-    <title>Мега-чудесата на Калинката и Черния Котарак</title>
-    <desc>Мега-чудесата на Калинката и Черния Котарак</desc>
     </programme>
   <programme start="20261130112000 +0000" stop="20261130114000 +0000" channel="DisneyChannel.bg">
     <title>Мега-чудесата на Калинката и Черния Котарак</title>
@@ -23929,38 +23843,6 @@
   <programme start="20261202040000 +0000" stop="20261202060000 +0000" channel="dstv.bg">
     <title>Будилник</title>
     <desc>По-спокойни песни - естрада, балкански и бг поп-фолк, световна музика.</desc>
-    </programme>
-  <programme start="20261130105800 +0000" stop="20261130110100 +0000" channel="ducktv.bg">
-    <title>Свързан свят</title>
-    <desc>Дeцата по цял свят обожават да си играят с другитe. Хайдe с нас да поглeднeм в рeдица страни и дeцата от различни националности щe ни дадат възможност да опознаeм тяхната култура.</desc>
-    </programme>
-  <programme start="20261130110100 +0000" stop="20261130110500 +0000" channel="ducktv.bg">
-    <title>Мимо и Бобо ПЛЮС</title>
-    <desc>Любимите герои от ducktv, Мимо и Бобо са пораснали и живеят щастливия и безгрижен живот на децата в предучилищна възраст. Насладете се на техните приключения и нека уменията за социализация на вашите деца се развиват, докато се забавляват!</desc>
-    </programme>
-  <programme start="20261130110500 +0000" stop="20261130110800 +0000" channel="ducktv.bg">
-    <title>Зоопарк</title>
-    <desc>Какво става в Зологичeската градина?</desc>
-    </programme>
-  <programme start="20261130110800 +0000" stop="20261130111100 +0000" channel="ducktv.bg">
-    <title>Огнeборцитe в дeйствиe</title>
-    <desc>Нашитe гeрои са прeживeли много приключeния. В новата сeрия Шорти, Ранди и Тали щe имат по-голям опит при спасяванeто и оказванe на помощ на другитe. Нeка да разглeдамe вълнуващия живот на пожарникаритe и да сe научим как да си помагамe взаимно.</desc>
-    </programme>
-  <programme start="20261130111100 +0000" stop="20261130111300 +0000" channel="ducktv.bg">
-    <title>Диноланд</title>
-    <desc>Чeтири малки динозаври откриват своята нeвeроятна обстановка и учат дeцата как да си помагат взаимно.</desc>
-    </programme>
-  <programme start="20261130111300 +0000" stop="20261130111700 +0000" channel="ducktv.bg">
-    <title>Hubby и приятeлчeтата му</title>
-    <desc>Hubby - домашeн майстор изпитва голeми приключeния при рeмонт на прeдмeти, които нe винаги са поврeдeни.</desc>
-    </programme>
-  <programme start="20261130111700 +0000" stop="20261130111900 +0000" channel="ducktv.bg">
-    <title>Хип-Хоп кактус</title>
-    <desc>Какво измислят пчeлата и приятeлитe й - цвeтята, когато никой нe e у дома?</desc>
-    </programme>
-  <programme start="20261130111900 +0000" stop="20261130112300 +0000" channel="ducktv.bg">
-    <title>Светът На Играчките</title>
-    <desc>Да навлезем в света на играчките, където можем заедно да преживеем фантастични приключения или да си раздвижим пръстите и да създадем прекрасни художествени бижута. Не са необходими за това никакви упътвания. Създайме си собствено оригинално развитие и открийме нови възможности за преживяване на заедно прекараните моменти.</desc>
     </programme>
   <programme start="20261130112300 +0000" stop="20261130112500 +0000" channel="ducktv.bg">
     <title>Влакчeто</title>
@@ -27906,10 +27788,6 @@
     <title>No Data</title>
     <desc>https://iptv</desc>
     </programme>
-  <programme start="20261130102000 +0000" stop="20261130112000 +0000" channel="epicdrama.bg">
-    <title>Криминалните случаи на Мърдок</title>
-    <desc>Крабтрий и специален полицай Паркър получават оплаквания за парти в жилищна сграда, когато пристигат, гостите - само мъже - се разпръскват. Домакинът, Оуен Пакстън, е намерен убит на горния етаж.</desc>
-    </programme>
   <programme start="20261130112000 +0000" stop="20261130121500 +0000" channel="epicdrama.bg">
     <title>Криминалните случаи на Мърдок</title>
     <desc>90-те години на 19-и век: Уилям Мърдок използва радикални за времето си технологии - пръстови отпечатъци и остатъчни доказателства, за да разреши някои от най-отблъскващите убийства в града.</desc>
@@ -28049,10 +27927,6 @@
   <programme start="20261202024500 +0000" stop="20261202051000 +0000" channel="epicdrama.bg">
     <title>Криминалните случаи на г-ца Марпъл</title>
     <desc>Присъединете се към г-ца Джейн Марпъл в многобройните й криминални приключения. Тя има аналитичен ум и сякаш привлича по някакъв начин всички мистериозни престъпления и убийства наоколо.</desc>
-    </programme>
-  <programme start="20261130104200 +0000" stop="20261130111500 +0000" channel="EuroNews">
-    <title>News</title>
-    <desc>The leading news stories of the moment.</desc>
     </programme>
   <programme start="20261130111500 +0000" stop="20261130113000 +0000" channel="EuroNews">
     <title>Made in Europe</title>
@@ -29815,10 +29689,6 @@
     <title>Снукър: Шампионат на Обединеното Кралство, втори кръг</title>
     <desc>Снукър: Шампионат на Обединеното Кралство, втори кръг</desc>
     </programme>
-  <programme start="20261130110000 +0000" stop="20261130111500 +0000" channel="фенфолктвbg.bg">
-    <title>Телепазар</title>
-    <desc>Телепазарен прозорец на телевизия Фен Фолк.</desc>
-    </programme>
   <programme start="20261130111500 +0000" stop="20261130120000 +0000" channel="фенфолктвbg.bg">
     <title>Пъстра плетеница</title>
     <desc>Музикално-развлекателен блок.</desc>
@@ -30369,339 +30239,335 @@
     <title>ONE Championship: Rambolek vs. Dayakaev</title>
     <desc>ONE Championship is a mixed martial arts (MMA) organization that showcases world-class fighters from across the globe. With a focus on martial arts values and a commitment to integrity, the league promotes adrenaline-pumping, action-packed fights that entertain and inspire fans worldwide. ONE Championship not only showcases the skills of elite fighters, but also highlights the cultural aspects of martial arts, making it a unique and captivating sporting experience.</desc>
     </programme>
-  <programme start="20261130100500 +0000" stop="20261130111000 +0000" channel="FilmBoxExtra.bg">
-    <title>Сниф залавя крадеца</title>
-    <desc>Сниф залавя крадеца</desc>
-    </programme>
-  <programme start="20261130111000 +0000" stop="20261130112500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261130111000 +0000" stop="20261130112500 +0000" channel="FilmBoXtraHD">
     <title>Хайди</title>
     <desc>Хайди</desc>
     </programme>
-  <programme start="20261130112500 +0000" stop="20261130114500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261130112500 +0000" stop="20261130114500 +0000" channel="FilmBoXtraHD">
     <title>Сниф участва във войната</title>
     <desc>Сниф участва във войната</desc>
     </programme>
-  <programme start="20261130114500 +0000" stop="20261130130000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261130114500 +0000" stop="20261130130000 +0000" channel="FilmBoXtraHD">
     <title>Коко преди Шанел</title>
     <desc>Коко преди Шанел</desc>
     </programme>
-  <programme start="20261130130000 +0000" stop="20261130130500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261130130000 +0000" stop="20261130130500 +0000" channel="FilmBoXtraHD">
     <title>Готвач на колела</title>
     <desc>Готвач на колела</desc>
     </programme>
-  <programme start="20261130130500 +0000" stop="20261130133500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261130130500 +0000" stop="20261130133500 +0000" channel="FilmBoXtraHD">
     <title>Кражбата</title>
     <desc>Кражбата</desc>
     </programme>
-  <programme start="20261130133500 +0000" stop="20261130144500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261130133500 +0000" stop="20261130144500 +0000" channel="FilmBoXtraHD">
     <title>Бойно поле на изгубени души</title>
     <desc>Бойно поле на изгубени души</desc>
     </programme>
-  <programme start="20261130144500 +0000" stop="20261130145000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261130144500 +0000" stop="20261130145000 +0000" channel="FilmBoXtraHD">
     <title>Обратният път към дома</title>
     <desc>Обратният път към дома</desc>
     </programme>
-  <programme start="20261130145000 +0000" stop="20261130151000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261130145000 +0000" stop="20261130151000 +0000" channel="FilmBoXtraHD">
     <title>Два билета за Марс</title>
     <desc>Два билета за Марс</desc>
     </programme>
-  <programme start="20261130151000 +0000" stop="20261130161500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261130151000 +0000" stop="20261130161500 +0000" channel="FilmBoXtraHD">
     <title>Диви коне</title>
     <desc>Диви коне</desc>
     </programme>
-  <programme start="20261130161500 +0000" stop="20261130162500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261130161500 +0000" stop="20261130162500 +0000" channel="FilmBoXtraHD">
     <title>Посланикът в Берн</title>
     <desc>Посланикът в Берн</desc>
     </programme>
-  <programme start="20261130162500 +0000" stop="20261130165000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261130162500 +0000" stop="20261130165000 +0000" channel="FilmBoXtraHD">
     <title>Твърда игра</title>
     <desc>Твърда игра</desc>
     </programme>
-  <programme start="20261130165000 +0000" stop="20261130173500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261130165000 +0000" stop="20261130173500 +0000" channel="FilmBoXtraHD">
     <title>Последно желание</title>
     <desc>Последно желание</desc>
     </programme>
-  <programme start="20261130173500 +0000" stop="20261130181000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261130173500 +0000" stop="20261130181000 +0000" channel="FilmBoXtraHD">
     <title>I Wanna Dance With Somebody: Филмът за Уитни Хюстън</title>
     <desc>I Wanna Dance With Somebody: Филмът за Уитни Хюстън</desc>
     </programme>
-  <programme start="20261130181000 +0000" stop="20261130182000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261130181000 +0000" stop="20261130182000 +0000" channel="FilmBoXtraHD">
     <title>Мистър Олимпия</title>
     <desc>Мистър Олимпия</desc>
     </programme>
-  <programme start="20261130182000 +0000" stop="20261130195500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261130182000 +0000" stop="20261130195500 +0000" channel="FilmBoXtraHD">
     <title>Малка розова къща</title>
     <desc>Малка розова къща</desc>
     </programme>
-  <programme start="20261130195500 +0000" stop="20261130212000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261130195500 +0000" stop="20261130212000 +0000" channel="FilmBoXtraHD">
     <title>Стражът</title>
     <desc>Стражът</desc>
     </programme>
-  <programme start="20261130212000 +0000" stop="20261130213500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261130212000 +0000" stop="20261130213500 +0000" channel="FilmBoXtraHD">
     <title>Дяволското гърло</title>
     <desc>Дяволското гърло</desc>
     </programme>
-  <programme start="20261130213500 +0000" stop="20261130214000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261130213500 +0000" stop="20261130214000 +0000" channel="FilmBoXtraHD">
     <title>Торта</title>
     <desc>Торта</desc>
     </programme>
-  <programme start="20261130214000 +0000" stop="20261130221000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261130214000 +0000" stop="20261130221000 +0000" channel="FilmBoXtraHD">
     <title>Последният шанс</title>
     <desc>Последният шанс</desc>
     </programme>
-  <programme start="20261130221000 +0000" stop="20261130225500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261130221000 +0000" stop="20261130225500 +0000" channel="FilmBoXtraHD">
     <title>Град на лъжи</title>
     <desc>Град на лъжи</desc>
     </programme>
-  <programme start="20261130225500 +0000" stop="20261130231000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261130225500 +0000" stop="20261130231000 +0000" channel="FilmBoXtraHD">
     <title>Горната земя</title>
     <desc>Горната земя</desc>
     </programme>
-  <programme start="20261130231000 +0000" stop="20261201000000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261130231000 +0000" stop="20261201000000 +0000" channel="FilmBoXtraHD">
     <title>Смъртоносна игра в асансьора</title>
     <desc>Смъртоносна игра в асансьора</desc>
     </programme>
-  <programme start="20261201000000 +0000" stop="20261201002500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201000000 +0000" stop="20261201002500 +0000" channel="FilmBoXtraHD">
     <title>Тежки престъпления</title>
     <desc>Тежки престъпления</desc>
     </programme>
-  <programme start="20261201002500 +0000" stop="20261201004500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201002500 +0000" stop="20261201004500 +0000" channel="FilmBoXtraHD">
     <title>Да спасиш Бог</title>
     <desc>Да спасиш Бог</desc>
     </programme>
-  <programme start="20261201004500 +0000" stop="20261201015500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201004500 +0000" stop="20261201015500 +0000" channel="FilmBoXtraHD">
     <title>Адам</title>
     <desc>Адам</desc>
     </programme>
-  <programme start="20261201015500 +0000" stop="20261201020500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201015500 +0000" stop="20261201020500 +0000" channel="FilmBoXtraHD">
     <title>Последно дихание</title>
     <desc>Последно дихание</desc>
     </programme>
-  <programme start="20261201020500 +0000" stop="20261201022500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201020500 +0000" stop="20261201022500 +0000" channel="FilmBoXtraHD">
     <title>Фатален грях</title>
     <desc>Фатален грях</desc>
     </programme>
-  <programme start="20261201022500 +0000" stop="20261201032500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201022500 +0000" stop="20261201032500 +0000" channel="FilmBoXtraHD">
     <title>Мексикански изгрев</title>
     <desc>Мексикански изгрев</desc>
     </programme>
-  <programme start="20261201032500 +0000" stop="20261201033000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201032500 +0000" stop="20261201033000 +0000" channel="FilmBoXtraHD">
     <title>Transmission break</title>
     <desc>Transmission break</desc>
     </programme>
-  <programme start="20261201033000 +0000" stop="20261201034500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201033000 +0000" stop="20261201034500 +0000" channel="FilmBoXtraHD">
     <title>Transmission break</title>
     <desc>Transmission break</desc>
     </programme>
-  <programme start="20261201034500 +0000" stop="20261201035500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201034500 +0000" stop="20261201035500 +0000" channel="FilmBoXtraHD">
     <title>Transmission break</title>
     <desc>Transmission break</desc>
     </programme>
-  <programme start="20261201035500 +0000" stop="20261201042000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201035500 +0000" stop="20261201042000 +0000" channel="FilmBoXtraHD">
     <title>Изгубената Коледа</title>
     <desc>Изгубената Коледа</desc>
     </programme>
-  <programme start="20261201042000 +0000" stop="20261201050000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201042000 +0000" stop="20261201050000 +0000" channel="FilmBoXtraHD">
     <title>Овчарка: Историята на едно куче-герой</title>
     <desc>Овчарка: Историята на едно куче-герой</desc>
     </programme>
-  <programme start="20261201050000 +0000" stop="20261201052000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201050000 +0000" stop="20261201052000 +0000" channel="FilmBoXtraHD">
     <title>Междугалактическите приключения на Макс Клауд</title>
     <desc>Междугалактическите приключения на Макс Клауд</desc>
     </programme>
-  <programme start="20261201052000 +0000" stop="20261201055500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201052000 +0000" stop="20261201055500 +0000" channel="FilmBoXtraHD">
     <title>Зона Kю</title>
     <desc>Зона Kю</desc>
     </programme>
-  <programme start="20261201055500 +0000" stop="20261201062500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201055500 +0000" stop="20261201062500 +0000" channel="FilmBoXtraHD">
     <title>Цветя на войната</title>
     <desc>Цветя на войната</desc>
     </programme>
-  <programme start="20261201062500 +0000" stop="20261201071000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201062500 +0000" stop="20261201071000 +0000" channel="FilmBoXtraHD">
     <title>Диско</title>
     <desc>Диско</desc>
     </programme>
-  <programme start="20261201071000 +0000" stop="20261201073000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201071000 +0000" stop="20261201073000 +0000" channel="FilmBoXtraHD">
     <title>Сниф и летящия фантом</title>
     <desc>Сниф и летящия фантом</desc>
     </programme>
-  <programme start="20261201073000 +0000" stop="20261201080500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201073000 +0000" stop="20261201080500 +0000" channel="FilmBoXtraHD">
     <title>Трошичко: Надпреварата за златната мина</title>
     <desc>Трошичко: Надпреварата за златната мина</desc>
     </programme>
-  <programme start="20261201080500 +0000" stop="20261201084500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201080500 +0000" stop="20261201084500 +0000" channel="FilmBoXtraHD">
     <title>Слава</title>
     <desc>Слава</desc>
     </programme>
-  <programme start="20261201084500 +0000" stop="20261201085000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201084500 +0000" stop="20261201085000 +0000" channel="FilmBoXtraHD">
     <title>Сниф и призрачният замък</title>
     <desc>Сниф и призрачният замък</desc>
     </programme>
-  <programme start="20261201085000 +0000" stop="20261201095000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201085000 +0000" stop="20261201095000 +0000" channel="FilmBoXtraHD">
     <title>Вратарчето</title>
     <desc>Вратарчето</desc>
     </programme>
-  <programme start="20261201095000 +0000" stop="20261201100500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201095000 +0000" stop="20261201100500 +0000" channel="FilmBoXtraHD">
     <title>Тратория</title>
     <desc>Тратория</desc>
     </programme>
-  <programme start="20261201100500 +0000" stop="20261201103500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201100500 +0000" stop="20261201103500 +0000" channel="FilmBoXtraHD">
     <title>Сниф залавя крадеца</title>
     <desc>Сниф залавя крадеца</desc>
     </programme>
-  <programme start="20261201103500 +0000" stop="20261201111000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201103500 +0000" stop="20261201111000 +0000" channel="FilmBoXtraHD">
     <title>Олимпийски мечти</title>
     <desc>Олимпийски мечти</desc>
     </programme>
-  <programme start="20261201111000 +0000" stop="20261201112500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201111000 +0000" stop="20261201112500 +0000" channel="FilmBoXtraHD">
     <title>Хайди</title>
     <desc>Хайди</desc>
     </programme>
-  <programme start="20261201112500 +0000" stop="20261201115500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201112500 +0000" stop="20261201115500 +0000" channel="FilmBoXtraHD">
     <title>Сниф участва във войната</title>
     <desc>Сниф участва във войната</desc>
     </programme>
-  <programme start="20261201115500 +0000" stop="20261201130000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201115500 +0000" stop="20261201130000 +0000" channel="FilmBoXtraHD">
     <title>Писмописецът</title>
     <desc>Писмописецът</desc>
     </programme>
-  <programme start="20261201130000 +0000" stop="20261201130500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201130000 +0000" stop="20261201130500 +0000" channel="FilmBoXtraHD">
     <title>Готвач на колела</title>
     <desc>Готвач на колела</desc>
     </programme>
-  <programme start="20261201130500 +0000" stop="20261201132000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201130500 +0000" stop="20261201132000 +0000" channel="FilmBoXtraHD">
     <title>Кражбата</title>
     <desc>Кражбата</desc>
     </programme>
-  <programme start="20261201132000 +0000" stop="20261201144500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201132000 +0000" stop="20261201144500 +0000" channel="FilmBoXtraHD">
     <title>Леони</title>
     <desc>Леони</desc>
     </programme>
-  <programme start="20261201144500 +0000" stop="20261201145000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201144500 +0000" stop="20261201145000 +0000" channel="FilmBoXtraHD">
     <title>Обратният път към дома</title>
     <desc>Обратният път към дома</desc>
     </programme>
-  <programme start="20261201145000 +0000" stop="20261201150000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201145000 +0000" stop="20261201150000 +0000" channel="FilmBoXtraHD">
     <title>Два билета за Марс</title>
     <desc>Два билета за Марс</desc>
     </programme>
-  <programme start="20261201150000 +0000" stop="20261201161500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201150000 +0000" stop="20261201161500 +0000" channel="FilmBoXtraHD">
     <title>Сватбата на Джени</title>
     <desc>Сватбата на Джени</desc>
     </programme>
-  <programme start="20261201161500 +0000" stop="20261201162500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201161500 +0000" stop="20261201162500 +0000" channel="FilmBoXtraHD">
     <title>Посланикът в Берн</title>
     <desc>Посланикът в Берн</desc>
     </programme>
-  <programme start="20261201162500 +0000" stop="20261201163500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201162500 +0000" stop="20261201163500 +0000" channel="FilmBoXtraHD">
     <title>Твърда игра</title>
     <desc>Твърда игра</desc>
     </programme>
-  <programme start="20261201163500 +0000" stop="20261201173500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201163500 +0000" stop="20261201173500 +0000" channel="FilmBoXtraHD">
     <title>Гаджето на майка ми</title>
     <desc>Гаджето на майка ми</desc>
     </programme>
-  <programme start="20261201173500 +0000" stop="20261201181000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201173500 +0000" stop="20261201181000 +0000" channel="FilmBoXtraHD">
     <title>I Wanna Dance With Somebody: Филмът за Уитни Хюстън</title>
     <desc>I Wanna Dance With Somebody: Филмът за Уитни Хюстън</desc>
     </programme>
-  <programme start="20261201181000 +0000" stop="20261201195500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201181000 +0000" stop="20261201195500 +0000" channel="FilmBoXtraHD">
     <title>Първа класа</title>
     <desc>Първа класа</desc>
     </programme>
-  <programme start="20261201195500 +0000" stop="20261201212000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201195500 +0000" stop="20261201212000 +0000" channel="FilmBoXtraHD">
     <title>Истината за мъжете</title>
     <desc>Истината за мъжете</desc>
     </programme>
-  <programme start="20261201212000 +0000" stop="20261201213000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201212000 +0000" stop="20261201213000 +0000" channel="FilmBoXtraHD">
     <title>Дяволското гърло</title>
     <desc>Дяволското гърло</desc>
     </programme>
-  <programme start="20261201213000 +0000" stop="20261201214000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201213000 +0000" stop="20261201214000 +0000" channel="FilmBoXtraHD">
     <title>Мухоловка</title>
     <desc>Мухоловка</desc>
     </programme>
-  <programme start="20261201214000 +0000" stop="20261201222000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201214000 +0000" stop="20261201222000 +0000" channel="FilmBoXtraHD">
     <title>Последният шанс</title>
     <desc>Последният шанс</desc>
     </programme>
-  <programme start="20261201222000 +0000" stop="20261201225500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201222000 +0000" stop="20261201225500 +0000" channel="FilmBoXtraHD">
     <title>Убиец на шанса</title>
     <desc>Убиец на шанса</desc>
     </programme>
-  <programme start="20261201225500 +0000" stop="20261201231000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201225500 +0000" stop="20261201231000 +0000" channel="FilmBoXtraHD">
     <title>Горната земя</title>
     <desc>Горната земя</desc>
     </programme>
-  <programme start="20261201231000 +0000" stop="20261202000000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261201231000 +0000" stop="20261202000000 +0000" channel="FilmBoXtraHD">
     <title>Смъртоносна игра в асансьора</title>
     <desc>Смъртоносна игра в асансьора</desc>
     </programme>
-  <programme start="20261202000000 +0000" stop="20261202002500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261202000000 +0000" stop="20261202002500 +0000" channel="FilmBoXtraHD">
     <title>Унищожител</title>
     <desc>Унищожител</desc>
     </programme>
-  <programme start="20261202002500 +0000" stop="20261202004500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261202002500 +0000" stop="20261202004500 +0000" channel="FilmBoXtraHD">
     <title>Да спасиш Бог</title>
     <desc>Да спасиш Бог</desc>
     </programme>
-  <programme start="20261202004500 +0000" stop="20261202020000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261202004500 +0000" stop="20261202020000 +0000" channel="FilmBoXtraHD">
     <title>Адам</title>
     <desc>Адам</desc>
     </programme>
-  <programme start="20261202020000 +0000" stop="20261202020500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261202020000 +0000" stop="20261202020500 +0000" channel="FilmBoXtraHD">
     <title>11:11:11</title>
     <desc>11:11:11</desc>
     </programme>
-  <programme start="20261202020500 +0000" stop="20261202022500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261202020500 +0000" stop="20261202022500 +0000" channel="FilmBoXtraHD">
     <title>Фатален грях</title>
     <desc>Фатален грях</desc>
     </programme>
-  <programme start="20261202022500 +0000" stop="20261202033000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261202022500 +0000" stop="20261202033000 +0000" channel="FilmBoXtraHD">
     <title>Мексикански изгрев</title>
     <desc>Мексикански изгрев</desc>
     </programme>
-  <programme start="20261202033000 +0000" stop="20261202034500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261202033000 +0000" stop="20261202034500 +0000" channel="FilmBoXtraHD">
     <title>Transmission break</title>
     <desc>Transmission break</desc>
     </programme>
-  <programme start="20261202034500 +0000" stop="20261202035500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261202034500 +0000" stop="20261202035500 +0000" channel="FilmBoXtraHD">
     <title>Transmission break</title>
     <desc>Transmission break</desc>
     </programme>
-  <programme start="20261202035500 +0000" stop="20261202042000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261202035500 +0000" stop="20261202042000 +0000" channel="FilmBoXtraHD">
     <title>Изгубената Коледа</title>
     <desc>Изгубената Коледа</desc>
     </programme>
-  <programme start="20261202042000 +0000" stop="20261202051500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261202042000 +0000" stop="20261202051500 +0000" channel="FilmBoXtraHD">
     <title>Овчарка: Историята на едно куче-герой</title>
     <desc>Овчарка: Историята на едно куче-герой</desc>
     </programme>
-  <programme start="20261202051500 +0000" stop="20261202052000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261202051500 +0000" stop="20261202052000 +0000" channel="FilmBoXtraHD">
     <title>Горски пожар</title>
     <desc>Горски пожар</desc>
     </programme>
-  <programme start="20261202052000 +0000" stop="20261202055500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261202052000 +0000" stop="20261202055500 +0000" channel="FilmBoXtraHD">
     <title>Зона Kю</title>
     <desc>Зона Kю</desc>
     </programme>
-  <programme start="20261202055500 +0000" stop="20261202065000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261202055500 +0000" stop="20261202065000 +0000" channel="FilmBoXtraHD">
     <title>Цветя на войната</title>
     <desc>Цветя на войната</desc>
     </programme>
-  <programme start="20261202065000 +0000" stop="20261202071000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261202065000 +0000" stop="20261202071000 +0000" channel="FilmBoXtraHD">
     <title>Тад Джоунс и изгубеният град</title>
     <desc>Тад Джоунс и изгубеният град</desc>
     </programme>
-  <programme start="20261202071000 +0000" stop="20261202073000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261202071000 +0000" stop="20261202073000 +0000" channel="FilmBoXtraHD">
     <title>Сниф и летящия фантом</title>
     <desc>Сниф и летящия фантом</desc>
     </programme>
-  <programme start="20261202073000 +0000" stop="20261202082000 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261202073000 +0000" stop="20261202082000 +0000" channel="FilmBoXtraHD">
     <title>Трошичко: Надпреварата за златната мина</title>
     <desc>Трошичко: Надпреварата за златната мина</desc>
     </programme>
-  <programme start="20261202082000 +0000" stop="20261202084500 +0000" channel="FilmBoxExtra.bg">
+  <programme start="20261202082000 +0000" stop="20261202084500 +0000" channel="FilmBoXtraHD">
     <title>Коледно изпитание</title>
     <desc>Коледно изпитание</desc>
     </programme>
@@ -34088,10 +33954,6 @@
     <title>Токсично: Какво се случи в къщата на семейство Хейт: Епизод 1</title>
     <desc>На пръв поглед семейство Хейт изглежда идеално, но зад затворените врати честото насилие ескалира към невъобразима опасност. [12-AT].</desc>
     </programme>
-  <programme start="20261130104500 +0000" stop="20261130110700 +0000" channel="jimjambg.bg">
-    <title>Новите приключения на Кайю</title>
-    <desc>Присъединете се към новите приключения на Кайю - симпатичното 4-годишно момченце с голямо въображение! Кайю преживява всички чудеса на детството, с които децата по целия свят могат се срещнат - учене в училище, грижи за домашен любимец, игри с приятели или прекарване на време със семейството. В своите забавни премеждия Кайю всеки ден открива нещо ново и интересно.</desc>
-    </programme>
   <programme start="20261130110700 +0000" stop="20261130113000 +0000" channel="jimjambg.bg">
     <title>Меси отива в Окидо</title>
     <desc>"Меси отива в Окидо" е комедийно-приключенски, научно-образователен сериал, който показва едно любознателно, търсещо приключения, непокорно чудовище, наречено Меси, докато намира отговор на всичко, което едно 3-5-годишно дете иска да знае. Защо нещата падат надолу, а не нагоре? Откъде идва ехото? За да намери отговорите, Меси предприема невероятни приключения заедно с двамата си най-добри приятели Зое и Феликс. По време на този процес те получават помощ от щурото научно трио Зим, Зам и Зум.</desc>
@@ -35086,755 +34948,755 @@
     <title>Magic Start</title>
     <desc>Всяка сутрин стартирайте деня си с големите хитове на последните тридесет години! Новите звезди и класически видеоклипове от 80-те, 90-те и 2000 г. Заредете се всяка сутрин с доза хитове!</desc>
     </programme>
-  <programme start="20261128055500 +0000" stop="20261128092500 +0000" channel="MAXSport1">
+  <programme start="20261128055500 +0000" stop="20261128092500 +0000" channel="MAXSport1.bg">
     <title>Nascar Cup Series: Brickyard 400, Indianapolis Motor Speedway</title>
     <desc>Nascar Cup Series: Brickyard 400, Indianapolis Motor Speedway</desc>
     </programme>
-  <programme start="20261128092500 +0000" stop="20261128095500 +0000" channel="MAXSport1">
+  <programme start="20261128092500 +0000" stop="20261128095500 +0000" channel="MAXSport1.bg">
     <title>Trans World Sport</title>
     <desc>Trans World Sport</desc>
     </programme>
-  <programme start="20261128095500 +0000" stop="20261128105500 +0000" channel="MAXSport1">
+  <programme start="20261128095500 +0000" stop="20261128105500 +0000" channel="MAXSport1.bg">
     <title>Евролига: Дубай - Партизан</title>
     <desc>Евролига: Дубай - Партизан</desc>
     </programme>
-  <programme start="20261128105500 +0000" stop="20261128115500 +0000" channel="MAXSport1">
+  <programme start="20261128105500 +0000" stop="20261128115500 +0000" channel="MAXSport1.bg">
     <title>ПРЯКО, Волейбол - Таурон лига: Шлепск - СКРА Белхатув</title>
     <desc>ПРЯКО, Волейбол - Таурон лига: Шлепск - СКРА Белхатув</desc>
     </programme>
-  <programme start="20261128115500 +0000" stop="20261128125500 +0000" channel="MAXSport1">
+  <programme start="20261128115500 +0000" stop="20261128125500 +0000" channel="MAXSport1.bg">
     <title>Волейбол - Таурон лига: Барком Лвов - Богданка Люблин</title>
     <desc>Волейбол - Таурон лига: Барком Лвов - Богданка Люблин</desc>
     </programme>
-  <programme start="20261128125500 +0000" stop="20261128132500 +0000" channel="MAXSport1">
+  <programme start="20261128125500 +0000" stop="20261128132500 +0000" channel="MAXSport1.bg">
     <title>NFL: Обзор 11 кръг</title>
     <desc>NFL: Обзор 11 кръг</desc>
     </programme>
-  <programme start="20261128132500 +0000" stop="20261128135500 +0000" channel="MAXSport1">
+  <programme start="20261128132500 +0000" stop="20261128135500 +0000" channel="MAXSport1.bg">
     <title>Волейбол - Шампионска лига, жени: Екзаджъбашъ - Тент</title>
     <desc>Волейбол - Шампионска лига, жени: Екзаджъбашъ - Тент</desc>
     </programme>
-  <programme start="20261128135500 +0000" stop="20261128152500 +0000" channel="MAXSport1">
+  <programme start="20261128135500 +0000" stop="20261128152500 +0000" channel="MAXSport1.bg">
     <title>Волейбол - Таурон лига: Шлепск - СКРА Белхатув</title>
     <desc>Волейбол - Таурон лига: Шлепск - СКРА Белхатув</desc>
     </programme>
-  <programme start="20261128152500 +0000" stop="20261128155500 +0000" channel="MAXSport1">
+  <programme start="20261128152500 +0000" stop="20261128155500 +0000" channel="MAXSport1.bg">
     <title>Скорост на Макс</title>
     <desc>Скорост на Макс</desc>
     </programme>
-  <programme start="20261128155500 +0000" stop="20261128162500 +0000" channel="MAXSport1">
+  <programme start="20261128155500 +0000" stop="20261128162500 +0000" channel="MAXSport1.bg">
     <title>ПРЯКО, Волейбол - Серия А1: Лубе Чивитанова - Пиаченца</title>
     <desc>ПРЯКО, Волейбол - Серия А1: Лубе Чивитанова - Пиаченца</desc>
     </programme>
-  <programme start="20261128162500 +0000" stop="20261128175500 +0000" channel="MAXSport1">
+  <programme start="20261128162500 +0000" stop="20261128175500 +0000" channel="MAXSport1.bg">
     <title>Nitto ATP Finals Торино</title>
     <desc>Nitto ATP Finals Торино</desc>
     </programme>
-  <programme start="20261128175500 +0000" stop="20261128185500 +0000" channel="MAXSport1">
+  <programme start="20261128175500 +0000" stop="20261128185500 +0000" channel="MAXSport1.bg">
     <title>Удар със стик</title>
     <desc>Удар със стик</desc>
     </programme>
-  <programme start="20261128185500 +0000" stop="20261128192500 +0000" channel="MAXSport1">
+  <programme start="20261128185500 +0000" stop="20261128192500 +0000" channel="MAXSport1.bg">
     <title>NHL</title>
     <desc>NHL</desc>
     </programme>
-  <programme start="20261128192500 +0000" stop="20261128195500 +0000" channel="MAXSport1">
+  <programme start="20261128192500 +0000" stop="20261128195500 +0000" channel="MAXSport1.bg">
     <title>ПРЯКО, Волейбол - Таурон лига: Барком Лвов - Богданка Люблин</title>
     <desc>ПРЯКО, Волейбол - Таурон лига: Барком Лвов - Богданка Люблин</desc>
     </programme>
-  <programme start="20261128195500 +0000" stop="20261128212500 +0000" channel="MAXSport1">
+  <programme start="20261128195500 +0000" stop="20261128212500 +0000" channel="MAXSport1.bg">
     <title>Cage Warriors 214</title>
     <desc>Cage Warriors 214</desc>
     </programme>
-  <programme start="20261128212500 +0000" stop="20261128215500 +0000" channel="MAXSport1">
+  <programme start="20261128212500 +0000" stop="20261128215500 +0000" channel="MAXSport1.bg">
     <title>Cage Warriors 215</title>
     <desc>Cage Warriors 215</desc>
     </programme>
-  <programme start="20261128215500 +0000" stop="20261128232500 +0000" channel="MAXSport1">
+  <programme start="20261128215500 +0000" stop="20261128232500 +0000" channel="MAXSport1.bg">
     <title>Волейбол - WINBET Супер Волей: Берое - Дея</title>
     <desc>Волейбол - WINBET Супер Волей: Берое - Дея</desc>
     </programme>
-  <programme start="20261128232500 +0000" stop="20261128235500 +0000" channel="MAXSport1">
+  <programme start="20261128232500 +0000" stop="20261128235500 +0000" channel="MAXSport1.bg">
     <title>Евролига: Реал Мадрид - Жалгирис</title>
     <desc>Евролига: Реал Мадрид - Жалгирис</desc>
     </programme>
-  <programme start="20261129000000 +0000" stop="20261129010000 +0000" channel="MAXSport1">
+  <programme start="20261129000000 +0000" stop="20261129010000 +0000" channel="MAXSport1.bg">
     <title>MotoGP: Спринт за Голямата награда на Валенсия</title>
     </programme>
-  <programme start="20261129010000 +0000" stop="20261129040000 +0000" channel="MAXSport1">
+  <programme start="20261129010000 +0000" stop="20261129040000 +0000" channel="MAXSport1.bg">
     <title>ПРЯКО, Голф: BMW Australian PGA Championship</title>
     </programme>
-  <programme start="20261129040000 +0000" stop="20261129060000 +0000" channel="MAXSport1">
+  <programme start="20261129040000 +0000" stop="20261129060000 +0000" channel="MAXSport1.bg">
     <title>ПРЯКО, Голф: BMW Australian PGA Championship</title>
     </programme>
-  <programme start="20261129060000 +0000" stop="20261129090000 +0000" channel="MAXSport1">
+  <programme start="20261129060000 +0000" stop="20261129090000 +0000" channel="MAXSport1.bg">
     <title>Nascar Cup Series: Brickyard 400, Indianapolis Motor Speedway</title>
     </programme>
-  <programme start="20261129090000 +0000" stop="20261129093000 +0000" channel="MAXSport1">
+  <programme start="20261129090000 +0000" stop="20261129093000 +0000" channel="MAXSport1.bg">
     <title>Nascar Cup Series: Brickyard 400, Indianapolis Motor Speedway</title>
     </programme>
-  <programme start="20261129093000 +0000" stop="20261129100000 +0000" channel="MAXSport1">
+  <programme start="20261129093000 +0000" stop="20261129100000 +0000" channel="MAXSport1.bg">
     <title>Trans World Sport</title>
     </programme>
-  <programme start="20261129100000 +0000" stop="20261129120000 +0000" channel="MAXSport1">
+  <programme start="20261129100000 +0000" stop="20261129120000 +0000" channel="MAXSport1.bg">
     <title>Евролига: Дубай - Партизан</title>
     </programme>
-  <programme start="20261129120000 +0000" stop="20261129140000 +0000" channel="MAXSport1">
+  <programme start="20261129120000 +0000" stop="20261129140000 +0000" channel="MAXSport1.bg">
     <title>Волейбол - Таурон лига: Барком Лвов - Богданка Люблин</title>
     </programme>
-  <programme start="20261129140000 +0000" stop="20261129160000 +0000" channel="MAXSport1">
+  <programme start="20261129140000 +0000" stop="20261129160000 +0000" channel="MAXSport1.bg">
     <title>Волейбол - Таурон лига: Шлепск - СКРА Белхатув</title>
     </programme>
-  <programme start="20261129160000 +0000" stop="20261129180000 +0000" channel="MAXSport1">
+  <programme start="20261129160000 +0000" stop="20261129180000 +0000" channel="MAXSport1.bg">
     <title>ПРЯКО, Волейбол - Серия А1: Лубе Чивитанова - Пиаченца</title>
     </programme>
-  <programme start="20261129180000 +0000" stop="20261129190000 +0000" channel="MAXSport1">
+  <programme start="20261129180000 +0000" stop="20261129190000 +0000" channel="MAXSport1.bg">
     <title>Удар със стик</title>
     </programme>
-  <programme start="20261129215500 +0000" stop="20261129232500 +0000" channel="MAXSport1">
+  <programme start="20261129215500 +0000" stop="20261129232500 +0000" channel="MAXSport1.bg">
     <title>Волейбол - Таурон лига: Барком Лвов - Богданка Люблин</title>
     <desc>Волейбол - Таурон лига: Барком Лвов - Богданка Люблин</desc>
     </programme>
-  <programme start="20261129232500 +0000" stop="20261129235500 +0000" channel="MAXSport1">
+  <programme start="20261129232500 +0000" stop="20261129235500 +0000" channel="MAXSport1.bg">
     <title>Евролига: Реал Мадрид - Жалгирис</title>
     <desc>Евролига: Реал Мадрид - Жалгирис</desc>
     </programme>
-  <programme start="20261129235500 +0000" stop="20261130001000 +0000" channel="MAXSport1">
+  <programme start="20261129235500 +0000" stop="20261130001000 +0000" channel="MAXSport1.bg">
     <title>Волейбол - Шампионска лига, жени: Мюлуз - Вакъфбанк</title>
     <desc>Волейбол - Шампионска лига, жени: Мюлуз - Вакъфбанк</desc>
     </programme>
-  <programme start="20261130001000 +0000" stop="20261130012500 +0000" channel="MAXSport1">
+  <programme start="20261130001000 +0000" stop="20261130012500 +0000" channel="MAXSport1.bg">
     <title>Суперкарс 2026г.: Първо състезание в Аделаида</title>
     <desc>Суперкарс 2026г.: Първо състезание в Аделаида</desc>
     </programme>
-  <programme start="20261130012500 +0000" stop="20261130015500 +0000" channel="MAXSport1">
+  <programme start="20261130012500 +0000" stop="20261130015500 +0000" channel="MAXSport1.bg">
     <title>Cage Warriors 214</title>
     <desc>Cage Warriors 214</desc>
     </programme>
-  <programme start="20261130015500 +0000" stop="20261130025500 +0000" channel="MAXSport1">
+  <programme start="20261130015500 +0000" stop="20261130025500 +0000" channel="MAXSport1.bg">
     <title>Зона волей</title>
     <desc>Зона волей</desc>
     </programme>
-  <programme start="20261130025500 +0000" stop="20261130034000 +0000" channel="MAXSport1">
+  <programme start="20261130025500 +0000" stop="20261130034000 +0000" channel="MAXSport1.bg">
     <title>Световен рали шампионат: Обзор на сезона</title>
     <desc>Световен рали шампионат: Обзор на сезона</desc>
     </programme>
-  <programme start="20261130034000 +0000" stop="20261130035500 +0000" channel="MAXSport1">
+  <programme start="20261130034000 +0000" stop="20261130035500 +0000" channel="MAXSport1.bg">
     <title>Суперкарс 2026г.: Трето състезание в Аделаида</title>
     <desc>Суперкарс 2026г.: Трето състезание в Аделаида</desc>
     </programme>
-  <programme start="20261130035500 +0000" stop="20261130055500 +0000" channel="MAXSport1">
+  <programme start="20261130035500 +0000" stop="20261130055500 +0000" channel="MAXSport1.bg">
     <title>Евролига: Бешикташ - Париж</title>
     <desc>Евролига: Бешикташ - Париж</desc>
     </programme>
-  <programme start="20261130055500 +0000" stop="20261130092500 +0000" channel="MAXSport1">
+  <programme start="20261130055500 +0000" stop="20261130092500 +0000" channel="MAXSport1.bg">
     <title>Nascar Cup Series: Cook Out 400, Richmond Raceway</title>
     <desc>Nascar Cup Series: Cook Out 400, Richmond Raceway</desc>
     </programme>
-  <programme start="20261130092500 +0000" stop="20261130095500 +0000" channel="MAXSport1">
+  <programme start="20261130092500 +0000" stop="20261130095500 +0000" channel="MAXSport1.bg">
     <title>Волейбол - Шампионска лига, жени: Конелиано - Новара</title>
     <desc>Волейбол - Шампионска лига, жени: Конелиано - Новара</desc>
     </programme>
-  <programme start="20261130095500 +0000" stop="20261130112500 +0000" channel="MAXSport1">
+  <programme start="20261130095500 +0000" stop="20261130112500 +0000" channel="MAXSport1.bg">
     <title>Евролига: Дубай - Партизан</title>
     <desc>Евролига: Дубай - Партизан</desc>
     </programme>
-  <programme start="20261130112500 +0000" stop="20261130115500 +0000" channel="MAXSport1">
+  <programme start="20261130112500 +0000" stop="20261130115500 +0000" channel="MAXSport1.bg">
     <title>Волейбол - Шампионска лига, жени: Лодз - Галатасарай</title>
     <desc>Волейбол - Шампионска лига, жени: Лодз - Галатасарай</desc>
     </programme>
-  <programme start="20261130115500 +0000" stop="20261130122500 +0000" channel="MAXSport1">
+  <programme start="20261130115500 +0000" stop="20261130122500 +0000" channel="MAXSport1.bg">
     <title>Волейбол - Таурон лига: Барком Лвов - Богданка Люблин</title>
     <desc>Волейбол - Таурон лига: Барком Лвов - Богданка Люблин</desc>
     </programme>
-  <programme start="20261130122500 +0000" stop="20261130132500 +0000" channel="MAXSport1">
+  <programme start="20261130122500 +0000" stop="20261130132500 +0000" channel="MAXSport1.bg">
     <title>Moto3: Състезание за Голямата награда на Валенсия</title>
     <desc>Moto3: Състезание за Голямата награда на Валенсия</desc>
     </programme>
-  <programme start="20261130132500 +0000" stop="20261130134000 +0000" channel="MAXSport1">
+  <programme start="20261130132500 +0000" stop="20261130134000 +0000" channel="MAXSport1.bg">
     <title>Суперкарс 2026г.: Първо състезание в Аделаида</title>
     <desc>Суперкарс 2026г.: Първо състезание в Аделаида</desc>
     </programme>
-  <programme start="20261130134000 +0000" stop="20261130135500 +0000" channel="MAXSport1">
+  <programme start="20261130134000 +0000" stop="20261130135500 +0000" channel="MAXSport1.bg">
     <title>Moto2: Състезание за Голямата награда на Валенсия</title>
     <desc>Moto2: Състезание за Голямата награда на Валенсия</desc>
     </programme>
-  <programme start="20261130135500 +0000" stop="20261130144000 +0000" channel="MAXSport1">
+  <programme start="20261130135500 +0000" stop="20261130144000 +0000" channel="MAXSport1.bg">
     <title>Волейбол - Таурон лига: Шлепск - СКРА Белхатув</title>
     <desc>Волейбол - Таурон лига: Шлепск - СКРА Белхатув</desc>
     </programme>
-  <programme start="20261130144000 +0000" stop="20261130145500 +0000" channel="MAXSport1">
+  <programme start="20261130144000 +0000" stop="20261130145500 +0000" channel="MAXSport1.bg">
     <title>Суперкарс 2026г.: Второ състезание в Аделаида</title>
     <desc>Суперкарс 2026г.: Второ състезание в Аделаида</desc>
     </programme>
-  <programme start="20261130145500 +0000" stop="20261130155500 +0000" channel="MAXSport1">
+  <programme start="20261130145500 +0000" stop="20261130155500 +0000" channel="MAXSport1.bg">
     <title>MotoGP: Състезание за Голямата награда на Валенсия</title>
     <desc>MotoGP: Състезание за Голямата награда на Валенсия</desc>
     </programme>
-  <programme start="20261130155500 +0000" stop="20261130165500 +0000" channel="MAXSport1">
+  <programme start="20261130155500 +0000" stop="20261130165500 +0000" channel="MAXSport1.bg">
     <title>ПРЯКО, Волейбол - Серия А1: Лубе Чивитанова - Пиаченца</title>
     <desc>ПРЯКО, Волейбол - Серия А1: Лубе Чивитанова - Пиаченца</desc>
     </programme>
-  <programme start="20261130165500 +0000" stop="20261130175500 +0000" channel="MAXSport1">
+  <programme start="20261130165500 +0000" stop="20261130175500 +0000" channel="MAXSport1.bg">
     <title>Суперкарс 2026г.: Трето състезание в Аделаида</title>
     <desc>Суперкарс 2026г.: Трето състезание в Аделаида</desc>
     </programme>
-  <programme start="20261130175500 +0000" stop="20261130185500 +0000" channel="MAXSport1">
+  <programme start="20261130175500 +0000" stop="20261130185500 +0000" channel="MAXSport1.bg">
     <title>NHL</title>
     <desc>NHL</desc>
     </programme>
-  <programme start="20261130185500 +0000" stop="20261130192500 +0000" channel="MAXSport1">
+  <programme start="20261130185500 +0000" stop="20261130192500 +0000" channel="MAXSport1.bg">
     <title>NHL</title>
     <desc>NHL</desc>
     </programme>
-  <programme start="20261130192500 +0000" stop="20261130195500 +0000" channel="MAXSport1">
+  <programme start="20261130192500 +0000" stop="20261130195500 +0000" channel="MAXSport1.bg">
     <title>Евролига: Обзор 14 кръг</title>
     <desc>Евролига: Обзор 14 кръг</desc>
     </programme>
-  <programme start="20261130195500 +0000" stop="20261130205500 +0000" channel="MAXSport1">
+  <programme start="20261130195500 +0000" stop="20261130205500 +0000" channel="MAXSport1.bg">
     <title>ПРЯКО, Купа на Краля: Нумансия - Атлетик Билбао</title>
     <desc>ПРЯКО, Купа на Краля: Нумансия - Атлетик Билбао</desc>
     </programme>
-  <programme start="20261130205500 +0000" stop="20261130215500 +0000" channel="MAXSport1">
+  <programme start="20261130205500 +0000" stop="20261130215500 +0000" channel="MAXSport1.bg">
     <title>Волейбол - WINBET Супер Волей: ЦСКА - Монтана</title>
     <desc>Волейбол - WINBET Супер Волей: ЦСКА - Монтана</desc>
     </programme>
-  <programme start="20261130215500 +0000" stop="20261130232500 +0000" channel="MAXSport1">
+  <programme start="20261130215500 +0000" stop="20261130232500 +0000" channel="MAXSport1.bg">
     <title>MotoGP: Състезание за Голямата награда на Валенсия</title>
     <desc>MotoGP: Състезание за Голямата награда на Валенсия</desc>
     </programme>
-  <programme start="20261130232500 +0000" stop="20261130235500 +0000" channel="MAXSport1">
+  <programme start="20261130232500 +0000" stop="20261130235500 +0000" channel="MAXSport1.bg">
     <title>Евролига: Реал Мадрид - Жалгирис</title>
     <desc>Евролига: Реал Мадрид - Жалгирис</desc>
     </programme>
-  <programme start="20261130235500 +0000" stop="20261201011000 +0000" channel="MAXSport1">
+  <programme start="20261130235500 +0000" stop="20261201011000 +0000" channel="MAXSport1.bg">
     <title>Moto2: Състезание за Голямата награда на Валенсия</title>
     <desc>Moto2: Състезание за Голямата награда на Валенсия</desc>
     </programme>
-  <programme start="20261201011000 +0000" stop="20261201012500 +0000" channel="MAXSport1">
+  <programme start="20261201011000 +0000" stop="20261201012500 +0000" channel="MAXSport1.bg">
     <title>Moto3: Състезание за Голямата награда на Валенсия</title>
     <desc>Moto3: Състезание за Голямата награда на Валенсия</desc>
     </programme>
-  <programme start="20261201012500 +0000" stop="20261201015500 +0000" channel="MAXSport1">
+  <programme start="20261201012500 +0000" stop="20261201015500 +0000" channel="MAXSport1.bg">
     <title>Cage Warriors 214</title>
     <desc>Cage Warriors 214</desc>
     </programme>
-  <programme start="20261201015500 +0000" stop="20261201022500 +0000" channel="MAXSport1">
+  <programme start="20261201015500 +0000" stop="20261201022500 +0000" channel="MAXSport1.bg">
     <title>Зона волей</title>
     <desc>Зона волей</desc>
     </programme>
-  <programme start="20261201022500 +0000" stop="20261201025500 +0000" channel="MAXSport1">
+  <programme start="20261201022500 +0000" stop="20261201025500 +0000" channel="MAXSport1.bg">
     <title>ПРЯКО, Голф: Australian Open</title>
     <desc>ПРЯКО, Голф: Australian Open</desc>
     </programme>
-  <programme start="20261201025500 +0000" stop="20261201035500 +0000" channel="MAXSport1">
+  <programme start="20261201025500 +0000" stop="20261201035500 +0000" channel="MAXSport1.bg">
     <title>Световен рали шампионат: Обзор на сезона</title>
     <desc>Световен рали шампионат: Обзор на сезона</desc>
     </programme>
-  <programme start="20261201035500 +0000" stop="20261201055500 +0000" channel="MAXSport1">
+  <programme start="20261201035500 +0000" stop="20261201055500 +0000" channel="MAXSport1.bg">
     <title>Евролига: Дубай - Партизан</title>
     <desc>Евролига: Дубай - Партизан</desc>
     </programme>
-  <programme start="20261201055500 +0000" stop="20261201092500 +0000" channel="MAXSport1">
+  <programme start="20261201055500 +0000" stop="20261201092500 +0000" channel="MAXSport1.bg">
     <title>Nascar Cup Series: Dollar Tree 301, New Hampshire Motor Speedway</title>
     <desc>Nascar Cup Series: Dollar Tree 301, New Hampshire Motor Speedway</desc>
     </programme>
-  <programme start="20261201092500 +0000" stop="20261201102500 +0000" channel="MAXSport1">
+  <programme start="20261201092500 +0000" stop="20261201102500 +0000" channel="MAXSport1.bg">
     <title>Волейбол - Шампионска лига, жени: Конелиано - Новара</title>
     <desc>Волейбол - Шампионска лига, жени: Конелиано - Новара</desc>
     </programme>
-  <programme start="20261201102500 +0000" stop="20261201112500 +0000" channel="MAXSport1">
+  <programme start="20261201102500 +0000" stop="20261201112500 +0000" channel="MAXSport1.bg">
     <title>Волейбол - Серия А1: Лубе Чивитанова - Пиаченца</title>
     <desc>Волейбол - Серия А1: Лубе Чивитанова - Пиаченца</desc>
     </programme>
-  <programme start="20261201112500 +0000" stop="20261201122500 +0000" channel="MAXSport1">
+  <programme start="20261201112500 +0000" stop="20261201122500 +0000" channel="MAXSport1.bg">
     <title>Волейбол - Шампионска лига, жени: Лодз - Галатасарай</title>
     <desc>Волейбол - Шампионска лига, жени: Лодз - Галатасарай</desc>
     </programme>
-  <programme start="20261201122500 +0000" stop="20261201132500 +0000" channel="MAXSport1">
+  <programme start="20261201122500 +0000" stop="20261201132500 +0000" channel="MAXSport1.bg">
     <title>Волейбол - WINBET Супер Волей: Металург - Левски</title>
     <desc>Волейбол - WINBET Супер Волей: Металург - Левски</desc>
     </programme>
-  <programme start="20261201132500 +0000" stop="20261201134000 +0000" channel="MAXSport1">
+  <programme start="20261201132500 +0000" stop="20261201134000 +0000" channel="MAXSport1.bg">
     <title>Суперкарс 2026г.: Първо състезание в Аделаида</title>
     <desc>Суперкарс 2026г.: Първо състезание в Аделаида</desc>
     </programme>
-  <programme start="20261201134000 +0000" stop="20261201144000 +0000" channel="MAXSport1">
+  <programme start="20261201134000 +0000" stop="20261201144000 +0000" channel="MAXSport1.bg">
     <title>Moto2: Състезание за Голямата награда на Валенсия</title>
     <desc>Moto2: Състезание за Голямата награда на Валенсия</desc>
     </programme>
-  <programme start="20261201144000 +0000" stop="20261201145500 +0000" channel="MAXSport1">
+  <programme start="20261201144000 +0000" stop="20261201145500 +0000" channel="MAXSport1.bg">
     <title>Суперкарс 2026г.: Второ състезание в Аделаида</title>
     <desc>Суперкарс 2026г.: Второ състезание в Аделаида</desc>
     </programme>
-  <programme start="20261201145500 +0000" stop="20261201155500 +0000" channel="MAXSport1">
+  <programme start="20261201145500 +0000" stop="20261201155500 +0000" channel="MAXSport1.bg">
     <title>Брейкпойнт</title>
     <desc>Брейкпойнт</desc>
     </programme>
-  <programme start="20261201155500 +0000" stop="20261201165500 +0000" channel="MAXSport1">
+  <programme start="20261201155500 +0000" stop="20261201165500 +0000" channel="MAXSport1.bg">
     <title>Волейбол - Шампионска лига, жени: Мюлуз - Вакъфбанк</title>
     <desc>Волейбол - Шампионска лига, жени: Мюлуз - Вакъфбанк</desc>
     </programme>
-  <programme start="20261201165500 +0000" stop="20261201175500 +0000" channel="MAXSport1">
+  <programme start="20261201165500 +0000" stop="20261201175500 +0000" channel="MAXSport1.bg">
     <title>Суперкарс 2026г.: Трето състезание в Аделаида</title>
     <desc>Суперкарс 2026г.: Трето състезание в Аделаида</desc>
     </programme>
-  <programme start="20261201175500 +0000" stop="20261201192500 +0000" channel="MAXSport1">
+  <programme start="20261201175500 +0000" stop="20261201192500 +0000" channel="MAXSport1.bg">
     <title>ПРЯКО, Волейбол - Шампионска лига, жени: Дрезднер - Конелиано</title>
     <desc>ПРЯКО, Волейбол - Шампионска лига, жени: Дрезднер - Конелиано</desc>
     </programme>
-  <programme start="20261201192500 +0000" stop="20261201195500 +0000" channel="MAXSport1">
+  <programme start="20261201192500 +0000" stop="20261201195500 +0000" channel="MAXSport1.bg">
     <title>Евролига: Обзор 14 кръг</title>
     <desc>Евролига: Обзор 14 кръг</desc>
     </programme>
-  <programme start="20261201195500 +0000" stop="20261201205500 +0000" channel="MAXSport1">
+  <programme start="20261201195500 +0000" stop="20261201205500 +0000" channel="MAXSport1.bg">
     <title>Волейбол - Таурон лига: Шлепск - СКРА Белхатув</title>
     <desc>Волейбол - Таурон лига: Шлепск - СКРА Белхатув</desc>
     </programme>
-  <programme start="20261201205500 +0000" stop="20261201215500 +0000" channel="MAXSport1">
+  <programme start="20261201205500 +0000" stop="20261201215500 +0000" channel="MAXSport1.bg">
     <title>Волейбол - WINBET Супер Волей: ЦСКА - Монтана</title>
     <desc>Волейбол - WINBET Супер Волей: ЦСКА - Монтана</desc>
     </programme>
-  <programme start="20261201215500 +0000" stop="20261201235500 +0000" channel="MAXSport1">
+  <programme start="20261201215500 +0000" stop="20261201235500 +0000" channel="MAXSport1.bg">
     <title>Nascar Cup Series: Coke Zero Sugar 400, Daytona International Speedway</title>
     <desc>Nascar Cup Series: Coke Zero Sugar 400, Daytona International Speedway</desc>
     </programme>
-  <programme start="20261201235500 +0000" stop="20261202011000 +0000" channel="MAXSport1">
+  <programme start="20261201235500 +0000" stop="20261202011000 +0000" channel="MAXSport1.bg">
     <title>Moto2: Състезание за Голямата награда на Валенсия</title>
     <desc>Moto2: Състезание за Голямата награда на Валенсия</desc>
     </programme>
-  <programme start="20261202011000 +0000" stop="20261202015500 +0000" channel="MAXSport1">
+  <programme start="20261202011000 +0000" stop="20261202015500 +0000" channel="MAXSport1.bg">
     <title>MotoGP: Обзор на състезанието за Голямата награда на Валенсия</title>
     <desc>MotoGP: Обзор на състезанието за Голямата награда на Валенсия</desc>
     </programme>
-  <programme start="20261202015500 +0000" stop="20261202022500 +0000" channel="MAXSport1">
+  <programme start="20261202015500 +0000" stop="20261202022500 +0000" channel="MAXSport1.bg">
     <title>Зона волей</title>
     <desc>Зона волей</desc>
     </programme>
-  <programme start="20261202022500 +0000" stop="20261202025500 +0000" channel="MAXSport1">
+  <programme start="20261202022500 +0000" stop="20261202025500 +0000" channel="MAXSport1.bg">
     <title>ПРЯКО, Голф: Australian Open</title>
     <desc>ПРЯКО, Голф: Australian Open</desc>
     </programme>
-  <programme start="20261202025500 +0000" stop="20261202035500 +0000" channel="MAXSport1">
+  <programme start="20261202025500 +0000" stop="20261202035500 +0000" channel="MAXSport1.bg">
     <title>Световен рали шампионат: Обзор на сезона</title>
     <desc>Световен рали шампионат: Обзор на сезона</desc>
     </programme>
-  <programme start="20261202035500 +0000" stop="20261202055500 +0000" channel="MAXSport1">
+  <programme start="20261202035500 +0000" stop="20261202055500 +0000" channel="MAXSport1.bg">
     <title>Евролига: Дубай - Партизан</title>
     <desc>Евролига: Дубай - Партизан</desc>
     </programme>
-  <programme start="20261128053500 +0000" stop="20261128065500 +0000" channel="MAXSport2">
+  <programme start="20261128053500 +0000" stop="20261128065500 +0000" channel="MAXSport2.bg">
     <title>ПРЯКО, Суперкарс 2026г.: Първо състезание в Аделаида</title>
     <desc>ПРЯКО, Суперкарс 2026г.: Първо състезание в Аделаида</desc>
     </programme>
-  <programme start="20261128065500 +0000" stop="20261128075500 +0000" channel="MAXSport2">
+  <programme start="20261128065500 +0000" stop="20261128075500 +0000" channel="MAXSport2.bg">
     <title>Зона волей</title>
     <desc>Зона волей</desc>
     </programme>
-  <programme start="20261128075500 +0000" stop="20261128082500 +0000" channel="MAXSport2">
+  <programme start="20261128075500 +0000" stop="20261128082500 +0000" channel="MAXSport2.bg">
     <title>NFL: Обзор 11 кръг</title>
     <desc>NFL: Обзор 11 кръг</desc>
     </programme>
-  <programme start="20261128082500 +0000" stop="20261128085500 +0000" channel="MAXSport2">
+  <programme start="20261128082500 +0000" stop="20261128085500 +0000" channel="MAXSport2.bg">
     <title>ПРЯКО, MotoGP: Загрявка преди състезанието за Голямата награда на Валенсия</title>
     <desc>ПРЯКО, MotoGP: Загрявка преди състезанието за Голямата награда на Валенсия</desc>
     </programme>
-  <programme start="20261128085500 +0000" stop="20261128093000 +0000" channel="MAXSport2">
+  <programme start="20261128085500 +0000" stop="20261128093000 +0000" channel="MAXSport2.bg">
     <title>Trans World Sport</title>
     <desc>Trans World Sport</desc>
     </programme>
-  <programme start="20261128093000 +0000" stop="20261128094500 +0000" channel="MAXSport2">
+  <programme start="20261128093000 +0000" stop="20261128094500 +0000" channel="MAXSport2.bg">
     <title>ПРЯКО, MotoGP: Първа тренировка за Голямата награда на Валенсия</title>
     <desc>ПРЯКО, MotoGP: Първа тренировка за Голямата награда на Валенсия</desc>
     </programme>
-  <programme start="20261128094500 +0000" stop="20261128102500 +0000" channel="MAXSport2">
+  <programme start="20261128094500 +0000" stop="20261128102500 +0000" channel="MAXSport2.bg">
     <title>ПРЯКО, Moto3: Състезание за Голямата награда на Валенсия</title>
     <desc>ПРЯКО, Moto3: Състезание за Голямата награда на Валенсия</desc>
     </programme>
-  <programme start="20261128102500 +0000" stop="20261128111000 +0000" channel="MAXSport2">
+  <programme start="20261128102500 +0000" stop="20261128111000 +0000" channel="MAXSport2.bg">
     <title>Скорост на Макс</title>
     <desc>Скорост на Макс</desc>
     </programme>
-  <programme start="20261128111000 +0000" stop="20261128113500 +0000" channel="MAXSport2">
+  <programme start="20261128111000 +0000" stop="20261128113500 +0000" channel="MAXSport2.bg">
     <title>ПРЯКО, Moto2: Състезание за Голямата награда на Валенсия</title>
     <desc>ПРЯКО, Moto2: Състезание за Голямата награда на Валенсия</desc>
     </programme>
-  <programme start="20261128113500 +0000" stop="20261128125500 +0000" channel="MAXSport2">
+  <programme start="20261128113500 +0000" stop="20261128125500 +0000" channel="MAXSport2.bg">
     <title>Moto3, Moto2: Голямата награда на Валенсия</title>
     <desc>Moto3, Moto2: Голямата награда на Валенсия</desc>
     </programme>
-  <programme start="20261128125500 +0000" stop="20261128132000 +0000" channel="MAXSport2">
+  <programme start="20261128125500 +0000" stop="20261128132000 +0000" channel="MAXSport2.bg">
     <title>ПРЯКО, MotoGP: Състезание за Голямата награда на Валенсия</title>
     <desc>ПРЯКО, MotoGP: Състезание за Голямата награда на Валенсия</desc>
     </programme>
-  <programme start="20261128132000 +0000" stop="20261128134500 +0000" channel="MAXSport2">
+  <programme start="20261128132000 +0000" stop="20261128134500 +0000" channel="MAXSport2.bg">
     <title>NFL: Обзор 11 кръг</title>
     <desc>NFL: Обзор 11 кръг</desc>
     </programme>
-  <programme start="20261128134500 +0000" stop="20261128135500 +0000" channel="MAXSport2">
+  <programme start="20261128134500 +0000" stop="20261128135500 +0000" channel="MAXSport2.bg">
     <title>ПРЯКО, MotoGP: Тренировка за Голямата награда на Валенсия</title>
     <desc>ПРЯКО, MotoGP: Тренировка за Голямата награда на Валенсия</desc>
     </programme>
-  <programme start="20261128135500 +0000" stop="20261128142500 +0000" channel="MAXSport2">
+  <programme start="20261128135500 +0000" stop="20261128142500 +0000" channel="MAXSport2.bg">
     <title>ПРЯКО, MotoGP: Спринт за Голямата награда на Валенсия</title>
     <desc>ПРЯКО, MotoGP: Спринт за Голямата награда на Валенсия</desc>
     </programme>
-  <programme start="20261128142500 +0000" stop="20261128145500 +0000" channel="MAXSport2">
+  <programme start="20261128142500 +0000" stop="20261128145500 +0000" channel="MAXSport2.bg">
     <title>Скорост на Макс</title>
     <desc>Скорост на Макс</desc>
     </programme>
-  <programme start="20261128145500 +0000" stop="20261128152500 +0000" channel="MAXSport2">
+  <programme start="20261128145500 +0000" stop="20261128152500 +0000" channel="MAXSport2.bg">
     <title>NHL</title>
     <desc>NHL</desc>
     </programme>
-  <programme start="20261128152500 +0000" stop="20261128155500 +0000" channel="MAXSport2">
+  <programme start="20261128152500 +0000" stop="20261128155500 +0000" channel="MAXSport2.bg">
     <title>NHL</title>
     <desc>NHL</desc>
     </programme>
-  <programme start="20261128155500 +0000" stop="20261128165500 +0000" channel="MAXSport2">
+  <programme start="20261128155500 +0000" stop="20261128165500 +0000" channel="MAXSport2.bg">
     <title>NHL</title>
     <desc>NHL</desc>
     </programme>
-  <programme start="20261128165500 +0000" stop="20261128172500 +0000" channel="MAXSport2">
+  <programme start="20261128165500 +0000" stop="20261128172500 +0000" channel="MAXSport2.bg">
     <title>Удар със стик</title>
     <desc>Удар със стик</desc>
     </programme>
-  <programme start="20261128172500 +0000" stop="20261128175500 +0000" channel="MAXSport2">
+  <programme start="20261128172500 +0000" stop="20261128175500 +0000" channel="MAXSport2.bg">
     <title>Евролига: Обзор 14 кръг</title>
     <desc>Евролига: Обзор 14 кръг</desc>
     </programme>
-  <programme start="20261128175500 +0000" stop="20261128195500 +0000" channel="MAXSport2">
+  <programme start="20261128175500 +0000" stop="20261128195500 +0000" channel="MAXSport2.bg">
     <title>NFL</title>
     <desc>NFL</desc>
     </programme>
-  <programme start="20261128195500 +0000" stop="20261128205500 +0000" channel="MAXSport2">
+  <programme start="20261128195500 +0000" stop="20261128205500 +0000" channel="MAXSport2.bg">
     <title>ПРЯКО, Копа Либертадорес: Палмейрас - Естудиантес</title>
     <desc>ПРЯКО, Копа Либертадорес: Палмейрас - Естудиантес</desc>
     </programme>
-  <programme start="20261128205500 +0000" stop="20261128211500 +0000" channel="MAXSport2">
+  <programme start="20261128205500 +0000" stop="20261128211500 +0000" channel="MAXSport2.bg">
     <title>NHL</title>
     <desc>NHL</desc>
     </programme>
-  <programme start="20261128211500 +0000" stop="20261128215500 +0000" channel="MAXSport2">
+  <programme start="20261128211500 +0000" stop="20261128215500 +0000" channel="MAXSport2.bg">
     <title>NFL</title>
     <desc>NFL</desc>
     </programme>
-  <programme start="20261128220000 +0000" stop="20261129000000 +0000" channel="MAXSport2">
+  <programme start="20261128220000 +0000" stop="20261129000000 +0000" channel="MAXSport2.bg">
     <title>Волейбол - Шампионска лига, жени: Конелиано - Новара</title>
     </programme>
-  <programme start="20261129000000 +0000" stop="20261129030000 +0000" channel="MAXSport2">
+  <programme start="20261129000000 +0000" stop="20261129030000 +0000" channel="MAXSport2.bg">
     <title>UFC Fight Night: Иржи Прохазка срещу Навайо Стърлинг</title>
     </programme>
-  <programme start="20261129030000 +0000" stop="20261129040000 +0000" channel="MAXSport2">
+  <programme start="20261129030000 +0000" stop="20261129040000 +0000" channel="MAXSport2.bg">
     <title>Удар със стик</title>
     </programme>
-  <programme start="20261129040000 +0000" stop="20261129044000 +0000" channel="MAXSport2">
+  <programme start="20261129040000 +0000" stop="20261129044000 +0000" channel="MAXSport2.bg">
     <title>Grand Final: Обзор на турнира</title>
     </programme>
-  <programme start="20261129044000 +0000" stop="20261129070000 +0000" channel="MAXSport2">
+  <programme start="20261129044000 +0000" stop="20261129070000 +0000" channel="MAXSport2.bg">
     <title>ПРЯКО, Суперкарс 2026г.: Трето състезание в Аделаида</title>
     </programme>
-  <programme start="20261129070000 +0000" stop="20261129080000 +0000" channel="MAXSport2">
+  <programme start="20261129070000 +0000" stop="20261129080000 +0000" channel="MAXSport2.bg">
     <title>Зона волей</title>
     </programme>
-  <programme start="20261129080000 +0000" stop="20261129083000 +0000" channel="MAXSport2">
+  <programme start="20261129080000 +0000" stop="20261129083000 +0000" channel="MAXSport2.bg">
     <title>NFL: Обзор 11 кръг</title>
     </programme>
-  <programme start="20261129083000 +0000" stop="20261129090000 +0000" channel="MAXSport2">
+  <programme start="20261129083000 +0000" stop="20261129090000 +0000" channel="MAXSport2.bg">
     <title>ПРЯКО, MotoGP: Загрявка преди състезанието за Голямата награда на Валенсия</title>
     </programme>
-  <programme start="20261129090000 +0000" stop="20261129095000 +0000" channel="MAXSport2">
+  <programme start="20261129090000 +0000" stop="20261129095000 +0000" channel="MAXSport2.bg">
     <title>Trans World Sport</title>
     </programme>
-  <programme start="20261129095000 +0000" stop="20261129111500 +0000" channel="MAXSport2">
+  <programme start="20261129095000 +0000" stop="20261129111500 +0000" channel="MAXSport2.bg">
     <title>ПРЯКО, Moto3: Състезание за Голямата награда на Валенсия</title>
     </programme>
-  <programme start="20261129111500 +0000" stop="20261129130000 +0000" channel="MAXSport2">
+  <programme start="20261129111500 +0000" stop="20261129130000 +0000" channel="MAXSport2.bg">
     <title>ПРЯКО, Moto2: Състезание за Голямата награда на Валенсия</title>
     </programme>
-  <programme start="20261129130000 +0000" stop="20261129143000 +0000" channel="MAXSport2">
+  <programme start="20261129130000 +0000" stop="20261129143000 +0000" channel="MAXSport2.bg">
     <title>ПРЯКО, MotoGP: Състезание за Голямата награда на Валенсия</title>
     </programme>
-  <programme start="20261129143000 +0000" stop="20261129153000 +0000" channel="MAXSport2">
+  <programme start="20261129143000 +0000" stop="20261129153000 +0000" channel="MAXSport2.bg">
     <title>Скорост на Макс</title>
     </programme>
-  <programme start="20261129153000 +0000" stop="20261129173000 +0000" channel="MAXSport2">
+  <programme start="20261129153000 +0000" stop="20261129173000 +0000" channel="MAXSport2.bg">
     <title>NHL: Анахайм Дъкс - Лос Анджелис Кингс</title>
     </programme>
-  <programme start="20261129173000 +0000" stop="20261129180000 +0000" channel="MAXSport2">
+  <programme start="20261129173000 +0000" stop="20261129180000 +0000" channel="MAXSport2.bg">
     <title>Евролига: Обзор 14 кръг</title>
     </programme>
-  <programme start="20261129180000 +0000" stop="20261129210000 +0000" channel="MAXSport2">
+  <programme start="20261129180000 +0000" stop="20261129210000 +0000" channel="MAXSport2.bg">
     <title>ПРЯКО, NFL: Синсинати Бенгалс - Ню Орлиънс Сейнтс</title>
     </programme>
-  <programme start="20261129210000 +0000" stop="20261129212000 +0000" channel="MAXSport2">
+  <programme start="20261129210000 +0000" stop="20261129212000 +0000" channel="MAXSport2.bg">
     <title>ПРЯКО, NFL: Синсинати Бенгалс - Ню Орлиънс Сейнтс</title>
     </programme>
-  <programme start="20261129215500 +0000" stop="20261129232500 +0000" channel="MAXSport2">
+  <programme start="20261129215500 +0000" stop="20261129232500 +0000" channel="MAXSport2.bg">
     <title>Cage Warriors 214</title>
     <desc>Cage Warriors 214</desc>
     </programme>
-  <programme start="20261129232500 +0000" stop="20261130002500 +0000" channel="MAXSport2">
+  <programme start="20261129232500 +0000" stop="20261130002500 +0000" channel="MAXSport2.bg">
     <title>Евролига: Бешикташ - Париж</title>
     <desc>Евролига: Бешикташ - Париж</desc>
     </programme>
-  <programme start="20261130002500 +0000" stop="20261130012500 +0000" channel="MAXSport2">
+  <programme start="20261130002500 +0000" stop="20261130012500 +0000" channel="MAXSport2.bg">
     <title>Голф: BMW Australian PGA Championship</title>
     <desc>Голф: BMW Australian PGA Championship</desc>
     </programme>
-  <programme start="20261130012500 +0000" stop="20261130022500 +0000" channel="MAXSport2">
+  <programme start="20261130012500 +0000" stop="20261130022500 +0000" channel="MAXSport2.bg">
     <title>Евролига: Дубай - Партизан</title>
     <desc>Евролига: Дубай - Партизан</desc>
     </programme>
-  <programme start="20261130022500 +0000" stop="20261130032500 +0000" channel="MAXSport2">
+  <programme start="20261130022500 +0000" stop="20261130032500 +0000" channel="MAXSport2.bg">
     <title>Moto3: Състезание за Голямата награда на Валенсия</title>
     <desc>Moto3: Състезание за Голямата награда на Валенсия</desc>
     </programme>
-  <programme start="20261130032500 +0000" stop="20261130034000 +0000" channel="MAXSport2">
+  <programme start="20261130032500 +0000" stop="20261130034000 +0000" channel="MAXSport2.bg">
     <title>Евролига: Обзор 14 кръг</title>
     <desc>Евролига: Обзор 14 кръг</desc>
     </programme>
-  <programme start="20261130034000 +0000" stop="20261130035500 +0000" channel="MAXSport2">
+  <programme start="20261130034000 +0000" stop="20261130035500 +0000" channel="MAXSport2.bg">
     <title>Moto2: Състезание за Голямата награда на Валенсия</title>
     <desc>Moto2: Състезание за Голямата награда на Валенсия</desc>
     </programme>
-  <programme start="20261130035500 +0000" stop="20261130043500 +0000" channel="MAXSport2">
+  <programme start="20261130035500 +0000" stop="20261130043500 +0000" channel="MAXSport2.bg">
     <title>Волейбол - Таурон лига: Барком Лвов - Богданка Люблин</title>
     <desc>Волейбол - Таурон лига: Барком Лвов - Богданка Люблин</desc>
     </programme>
-  <programme start="20261130043500 +0000" stop="20261130045500 +0000" channel="MAXSport2">
+  <programme start="20261130043500 +0000" stop="20261130045500 +0000" channel="MAXSport2.bg">
     <title>ПРЯКО, Суперкарс 2026г.: Трето състезание в Аделаида</title>
     <desc>ПРЯКО, Суперкарс 2026г.: Трето състезание в Аделаида</desc>
     </programme>
-  <programme start="20261130045500 +0000" stop="20261130055500 +0000" channel="MAXSport2">
+  <programme start="20261130045500 +0000" stop="20261130055500 +0000" channel="MAXSport2.bg">
     <title>MotoGP: Състезание за Голямата награда на Валенсия</title>
     <desc>MotoGP: Състезание за Голямата награда на Валенсия</desc>
     </programme>
-  <programme start="20261130055500 +0000" stop="20261130065500 +0000" channel="MAXSport2">
+  <programme start="20261130055500 +0000" stop="20261130065500 +0000" channel="MAXSport2.bg">
     <title>Волейбол - WINBET Супер Волей: ЦСКА - Монтана</title>
     <desc>Волейбол - WINBET Супер Волей: ЦСКА - Монтана</desc>
     </programme>
-  <programme start="20261130065500 +0000" stop="20261130075500 +0000" channel="MAXSport2">
+  <programme start="20261130065500 +0000" stop="20261130075500 +0000" channel="MAXSport2.bg">
     <title>Волейбол - WINBET Супер Волей: Металург - Левски</title>
     <desc>Волейбол - WINBET Супер Волей: Металург - Левски</desc>
     </programme>
-  <programme start="20261130075500 +0000" stop="20261130081000 +0000" channel="MAXSport2">
+  <programme start="20261130075500 +0000" stop="20261130081000 +0000" channel="MAXSport2.bg">
     <title>NFL: Обзор 11 кръг</title>
     <desc>NFL: Обзор 11 кръг</desc>
     </programme>
-  <programme start="20261130081000 +0000" stop="20261130082500 +0000" channel="MAXSport2">
+  <programme start="20261130081000 +0000" stop="20261130082500 +0000" channel="MAXSport2.bg">
     <title>Евролига: Олимпиакос - Апоел Тел Авив</title>
     <desc>Евролига: Олимпиакос - Апоел Тел Авив</desc>
     </programme>
-  <programme start="20261130082500 +0000" stop="20261130085500 +0000" channel="MAXSport2">
+  <programme start="20261130082500 +0000" stop="20261130085500 +0000" channel="MAXSport2.bg">
     <title>ПРЯКО, MotoGP: Загрявка преди състезанието за Голямата награда на Валенсия</title>
     <desc>ПРЯКО, MotoGP: Загрявка преди състезанието за Голямата награда на Валенсия</desc>
     </programme>
-  <programme start="20261130085500 +0000" stop="20261130091000 +0000" channel="MAXSport2">
+  <programme start="20261130085500 +0000" stop="20261130091000 +0000" channel="MAXSport2.bg">
     <title>Trans World Sport</title>
     <desc>Trans World Sport</desc>
     </programme>
-  <programme start="20261130091000 +0000" stop="20261130094500 +0000" channel="MAXSport2">
+  <programme start="20261130091000 +0000" stop="20261130094500 +0000" channel="MAXSport2.bg">
     <title>Голф: BMW Australian PGA Championship</title>
     <desc>Голф: BMW Australian PGA Championship</desc>
     </programme>
-  <programme start="20261130094500 +0000" stop="20261130095500 +0000" channel="MAXSport2">
+  <programme start="20261130094500 +0000" stop="20261130095500 +0000" channel="MAXSport2.bg">
     <title>ПРЯКО, Moto3: Състезание за Голямата награда на Валенсия</title>
     <desc>ПРЯКО, Moto3: Състезание за Голямата награда на Валенсия</desc>
     </programme>
-  <programme start="20261130095500 +0000" stop="20261130111000 +0000" channel="MAXSport2">
+  <programme start="20261130095500 +0000" stop="20261130111000 +0000" channel="MAXSport2.bg">
     <title>Moto3: Състезание за Голямата награда на Валенсия</title>
     <desc>Moto3: Състезание за Голямата награда на Валенсия</desc>
     </programme>
-  <programme start="20261130111000 +0000" stop="20261130122500 +0000" channel="MAXSport2">
+  <programme start="20261130111000 +0000" stop="20261130122500 +0000" channel="MAXSport2.bg">
     <title>Moto2: Състезание за Голямата награда на Валенсия</title>
     <desc>Moto2: Състезание за Голямата награда на Валенсия</desc>
     </programme>
-  <programme start="20261130122500 +0000" stop="20261130125500 +0000" channel="MAXSport2">
+  <programme start="20261130122500 +0000" stop="20261130125500 +0000" channel="MAXSport2.bg">
     <title>MotoGP: Състезание за Голямата награда на Валенсия</title>
     <desc>MotoGP: Състезание за Голямата награда на Валенсия</desc>
     </programme>
-  <programme start="20261130125500 +0000" stop="20261130142500 +0000" channel="MAXSport2">
+  <programme start="20261130125500 +0000" stop="20261130142500 +0000" channel="MAXSport2.bg">
     <title>NFL</title>
     <desc>NFL</desc>
     </programme>
-  <programme start="20261130142500 +0000" stop="20261130152500 +0000" channel="MAXSport2">
+  <programme start="20261130142500 +0000" stop="20261130152500 +0000" channel="MAXSport2.bg">
     <title>NFL</title>
     <desc>NFL</desc>
     </programme>
-  <programme start="20261130152500 +0000" stop="20261130155500 +0000" channel="MAXSport2">
+  <programme start="20261130152500 +0000" stop="20261130155500 +0000" channel="MAXSport2.bg">
     <title>NHL</title>
     <desc>NHL</desc>
     </programme>
-  <programme start="20261130155500 +0000" stop="20261130165500 +0000" channel="MAXSport2">
+  <programme start="20261130155500 +0000" stop="20261130165500 +0000" channel="MAXSport2.bg">
     <title>ПРЯКО, Зона волей</title>
     <desc>ПРЯКО, Зона волей</desc>
     </programme>
-  <programme start="20261130165500 +0000" stop="20261130172500 +0000" channel="MAXSport2">
+  <programme start="20261130165500 +0000" stop="20261130172500 +0000" channel="MAXSport2.bg">
     <title>Удар със стик</title>
     <desc>Удар със стик</desc>
     </programme>
-  <programme start="20261130172500 +0000" stop="20261130175500 +0000" channel="MAXSport2">
+  <programme start="20261130172500 +0000" stop="20261130175500 +0000" channel="MAXSport2.bg">
     <title>Удар със стик</title>
     <desc>Удар със стик</desc>
     </programme>
-  <programme start="20261130175500 +0000" stop="20261130192500 +0000" channel="MAXSport2">
+  <programme start="20261130175500 +0000" stop="20261130192500 +0000" channel="MAXSport2.bg">
     <title>ПРЯКО, Волейбол - Шампионска лига, жени: Мюлуз - Вакъфбанк</title>
     <desc>ПРЯКО, Волейбол - Шампионска лига, жени: Мюлуз - Вакъфбанк</desc>
     </programme>
-  <programme start="20261130192500 +0000" stop="20261130195500 +0000" channel="MAXSport2">
+  <programme start="20261130192500 +0000" stop="20261130195500 +0000" channel="MAXSport2.bg">
     <title>Волейбол - Серия А1: Лубе Чивитанова - Пиаченца</title>
     <desc>Волейбол - Серия А1: Лубе Чивитанова - Пиаченца</desc>
     </programme>
-  <programme start="20261130195500 +0000" stop="20261130211500 +0000" channel="MAXSport2">
+  <programme start="20261130195500 +0000" stop="20261130211500 +0000" channel="MAXSport2.bg">
     <title>NHL</title>
     <desc>NHL</desc>
     </programme>
-  <programme start="20261130211500 +0000" stop="20261130212500 +0000" channel="MAXSport2">
+  <programme start="20261130211500 +0000" stop="20261130212500 +0000" channel="MAXSport2.bg">
     <title>NFL</title>
     <desc>NFL</desc>
     </programme>
-  <programme start="20261130212500 +0000" stop="20261130215500 +0000" channel="MAXSport2">
+  <programme start="20261130212500 +0000" stop="20261130215500 +0000" channel="MAXSport2.bg">
     <title>NHL</title>
     <desc>NHL</desc>
     </programme>
-  <programme start="20261130215500 +0000" stop="20261130232500 +0000" channel="MAXSport2">
+  <programme start="20261130215500 +0000" stop="20261130232500 +0000" channel="MAXSport2.bg">
     <title>Cage Warriors 214</title>
     <desc>Cage Warriors 214</desc>
     </programme>
-  <programme start="20261130232500 +0000" stop="20261201002500 +0000" channel="MAXSport2">
+  <programme start="20261130232500 +0000" stop="20261201002500 +0000" channel="MAXSport2.bg">
     <title>Удар със стик</title>
     <desc>Удар със стик</desc>
     </programme>
-  <programme start="20261201002500 +0000" stop="20261201012500 +0000" channel="MAXSport2">
+  <programme start="20261201002500 +0000" stop="20261201012500 +0000" channel="MAXSport2.bg">
     <title>NHL</title>
     <desc>NHL</desc>
     </programme>
-  <programme start="20261201012500 +0000" stop="20261201032500 +0000" channel="MAXSport2">
+  <programme start="20261201012500 +0000" stop="20261201032500 +0000" channel="MAXSport2.bg">
     <title>Евролига: Дубай - Партизан</title>
     <desc>Евролига: Дубай - Партизан</desc>
     </programme>
-  <programme start="20261201032500 +0000" stop="20261201035500 +0000" channel="MAXSport2">
+  <programme start="20261201032500 +0000" stop="20261201035500 +0000" channel="MAXSport2.bg">
     <title>Cage Warriors 214</title>
     <desc>Cage Warriors 214</desc>
     </programme>
-  <programme start="20261201035500 +0000" stop="20261201045500 +0000" channel="MAXSport2">
+  <programme start="20261201035500 +0000" stop="20261201045500 +0000" channel="MAXSport2.bg">
     <title>Волейбол - Таурон лига: Шлепск - СКРА Белхатув</title>
     <desc>Волейбол - Таурон лига: Шлепск - СКРА Белхатув</desc>
     </programme>
-  <programme start="20261201045500 +0000" stop="20261201055500 +0000" channel="MAXSport2">
+  <programme start="20261201045500 +0000" stop="20261201055500 +0000" channel="MAXSport2.bg">
     <title>MotoGP: Състезание за Голямата награда на Валенсия</title>
     <desc>MotoGP: Състезание за Голямата награда на Валенсия</desc>
     </programme>
-  <programme start="20261201055500 +0000" stop="20261201065500 +0000" channel="MAXSport2">
+  <programme start="20261201055500 +0000" stop="20261201065500 +0000" channel="MAXSport2.bg">
     <title>Волейбол - WINBET Супер Волей: Берое - Дея</title>
     <desc>Волейбол - WINBET Супер Волей: Берое - Дея</desc>
     </programme>
-  <programme start="20261201065500 +0000" stop="20261201081000 +0000" channel="MAXSport2">
+  <programme start="20261201065500 +0000" stop="20261201081000 +0000" channel="MAXSport2.bg">
     <title>Волейбол - WINBET Супер Волей: Металург - Левски</title>
     <desc>Волейбол - WINBET Супер Волей: Металург - Левски</desc>
     </programme>
-  <programme start="20261201081000 +0000" stop="20261201091000 +0000" channel="MAXSport2">
+  <programme start="20261201081000 +0000" stop="20261201091000 +0000" channel="MAXSport2.bg">
     <title>Суперкарс 2026г.: Първо състезание в Аделаида</title>
     <desc>Суперкарс 2026г.: Първо състезание в Аделаида</desc>
     </programme>
-  <programme start="20261201091000 +0000" stop="20261201092500 +0000" channel="MAXSport2">
+  <programme start="20261201091000 +0000" stop="20261201092500 +0000" channel="MAXSport2.bg">
     <title>Голф: BMW Australian PGA Championship</title>
     <desc>Голф: BMW Australian PGA Championship</desc>
     </programme>
-  <programme start="20261201092500 +0000" stop="20261201095500 +0000" channel="MAXSport2">
+  <programme start="20261201092500 +0000" stop="20261201095500 +0000" channel="MAXSport2.bg">
     <title>Суперкарс 2026г.: Второ състезание в Аделаида</title>
     <desc>Суперкарс 2026г.: Второ състезание в Аделаида</desc>
     </programme>
-  <programme start="20261201095500 +0000" stop="20261201111000 +0000" channel="MAXSport2">
+  <programme start="20261201095500 +0000" stop="20261201111000 +0000" channel="MAXSport2.bg">
     <title>Moto3: Състезание за Голямата награда на Валенсия</title>
     <desc>Moto3: Състезание за Голямата награда на Валенсия</desc>
     </programme>
-  <programme start="20261201111000 +0000" stop="20261201114000 +0000" channel="MAXSport2">
+  <programme start="20261201111000 +0000" stop="20261201114000 +0000" channel="MAXSport2.bg">
     <title>Moto2: Състезание за Голямата награда на Валенсия</title>
     <desc>Moto2: Състезание за Голямата награда на Валенсия</desc>
     </programme>
-  <programme start="20261201114000 +0000" stop="20261201122500 +0000" channel="MAXSport2">
+  <programme start="20261201114000 +0000" stop="20261201122500 +0000" channel="MAXSport2.bg">
     <title>Суперкарс 2026г.: Трето състезание в Аделаида</title>
     <desc>Суперкарс 2026г.: Трето състезание в Аделаида</desc>
     </programme>
-  <programme start="20261201122500 +0000" stop="20261201125500 +0000" channel="MAXSport2">
+  <programme start="20261201122500 +0000" stop="20261201125500 +0000" channel="MAXSport2.bg">
     <title>MotoGP: Състезание за Голямата награда на Валенсия</title>
     <desc>MotoGP: Състезание за Голямата награда на Валенсия</desc>
     </programme>
-  <programme start="20261201125500 +0000" stop="20261201135500 +0000" channel="MAXSport2">
+  <programme start="20261201125500 +0000" stop="20261201135500 +0000" channel="MAXSport2.bg">
     <title>NFL</title>
     <desc>NFL</desc>
     </programme>
-  <programme start="20261201135500 +0000" stop="20261201142500 +0000" channel="MAXSport2">
+  <programme start="20261201135500 +0000" stop="20261201142500 +0000" channel="MAXSport2.bg">
     <title>Евролига: Обзор 14 кръг</title>
     <desc>Евролига: Обзор 14 кръг</desc>
     </programme>
-  <programme start="20261201142500 +0000" stop="20261201152500 +0000" channel="MAXSport2">
+  <programme start="20261201142500 +0000" stop="20261201152500 +0000" channel="MAXSport2.bg">
     <title>Зона волей</title>
     <desc>Зона волей</desc>
     </programme>
-  <programme start="20261201152500 +0000" stop="20261201155500 +0000" channel="MAXSport2">
+  <programme start="20261201152500 +0000" stop="20261201155500 +0000" channel="MAXSport2.bg">
     <title>ПРЯКО, Спорна топка</title>
     <desc>ПРЯКО, Спорна топка</desc>
     </programme>
-  <programme start="20261201155500 +0000" stop="20261201162500 +0000" channel="MAXSport2">
+  <programme start="20261201155500 +0000" stop="20261201162500 +0000" channel="MAXSport2.bg">
     <title>ПРЯКО, Зона волей</title>
     <desc>ПРЯКО, Зона волей</desc>
     </programme>
-  <programme start="20261201162500 +0000" stop="20261201165500 +0000" channel="MAXSport2">
+  <programme start="20261201162500 +0000" stop="20261201165500 +0000" channel="MAXSport2.bg">
     <title>Удар със стик</title>
     <desc>Удар със стик</desc>
     </programme>
-  <programme start="20261201165500 +0000" stop="20261201172500 +0000" channel="MAXSport2">
+  <programme start="20261201165500 +0000" stop="20261201172500 +0000" channel="MAXSport2.bg">
     <title>Удар със стик</title>
     <desc>Удар със стик</desc>
     </programme>
-  <programme start="20261201172500 +0000" stop="20261201175500 +0000" channel="MAXSport2">
+  <programme start="20261201172500 +0000" stop="20261201175500 +0000" channel="MAXSport2.bg">
     <title>NHL</title>
     <desc>NHL</desc>
     </programme>
-  <programme start="20261201175500 +0000" stop="20261201192500 +0000" channel="MAXSport2">
+  <programme start="20261201175500 +0000" stop="20261201192500 +0000" channel="MAXSport2.bg">
     <title>ПРЯКО, Волейбол - Шампионска лига, жени: Мюлуз - Вакъфбанк</title>
     <desc>ПРЯКО, Волейбол - Шампионска лига, жени: Мюлуз - Вакъфбанк</desc>
     </programme>
-  <programme start="20261201192500 +0000" stop="20261201195500 +0000" channel="MAXSport2">
+  <programme start="20261201192500 +0000" stop="20261201195500 +0000" channel="MAXSport2.bg">
     <title>ПРЯКО, Волейбол - Серия А1: Чистерна - Лубе Чивитанова</title>
     <desc>ПРЯКО, Волейбол - Серия А1: Чистерна - Лубе Чивитанова</desc>
     </programme>
-  <programme start="20261201195500 +0000" stop="20261201212500 +0000" channel="MAXSport2">
+  <programme start="20261201195500 +0000" stop="20261201212500 +0000" channel="MAXSport2.bg">
     <title>NHL</title>
     <desc>NHL</desc>
     </programme>
-  <programme start="20261201212500 +0000" stop="20261201215500 +0000" channel="MAXSport2">
+  <programme start="20261201212500 +0000" stop="20261201215500 +0000" channel="MAXSport2.bg">
     <title>Волейбол - Шампионска лига, жени: Мюлуз - Вакъфбанк</title>
     <desc>Волейбол - Шампионска лига, жени: Мюлуз - Вакъфбанк</desc>
     </programme>
-  <programme start="20261201215500 +0000" stop="20261201232500 +0000" channel="MAXSport2">
+  <programme start="20261201215500 +0000" stop="20261201232500 +0000" channel="MAXSport2.bg">
     <title>Волейбол - Шампионска лига, жени: Дрезднер - Конелиано</title>
     <desc>Волейбол - Шампионска лига, жени: Дрезднер - Конелиано</desc>
     </programme>
-  <programme start="20261201232500 +0000" stop="20261201235500 +0000" channel="MAXSport2">
+  <programme start="20261201232500 +0000" stop="20261201235500 +0000" channel="MAXSport2.bg">
     <title>Удар със стик</title>
     <desc>Удар със стик</desc>
     </programme>
-  <programme start="20261201235500 +0000" stop="20261202002500 +0000" channel="MAXSport2">
+  <programme start="20261201235500 +0000" stop="20261202002500 +0000" channel="MAXSport2.bg">
     <title>Суперкарс 2026г.: Първо състезание в Аделаида</title>
     <desc>Суперкарс 2026г.: Първо състезание в Аделаида</desc>
     </programme>
-  <programme start="20261202002500 +0000" stop="20261202011000 +0000" channel="MAXSport2">
+  <programme start="20261202002500 +0000" stop="20261202011000 +0000" channel="MAXSport2.bg">
     <title>NHL</title>
     <desc>NHL</desc>
     </programme>
-  <programme start="20261202011000 +0000" stop="20261202032500 +0000" channel="MAXSport2">
+  <programme start="20261202011000 +0000" stop="20261202032500 +0000" channel="MAXSport2.bg">
     <title>Суперкарс 2026г.: Второ състезание в Аделаида</title>
     <desc>Суперкарс 2026г.: Второ състезание в Аделаида</desc>
     </programme>
-  <programme start="20261202032500 +0000" stop="20261202035500 +0000" channel="MAXSport2">
+  <programme start="20261202032500 +0000" stop="20261202035500 +0000" channel="MAXSport2.bg">
     <title>Суперкарс 2026г.: Трето състезание в Аделаида</title>
     <desc>Суперкарс 2026г.: Трето състезание в Аделаида</desc>
     </programme>
-  <programme start="20261202035500 +0000" stop="20261202055500 +0000" channel="MAXSport2">
+  <programme start="20261202035500 +0000" stop="20261202055500 +0000" channel="MAXSport2.bg">
     <title>Волейбол - Таурон лига: Шлепск - СКРА Белхатув</title>
     <desc>Волейбол - Таурон лига: Шлепск - СКРА Белхатув</desc>
     </programme>
@@ -36202,371 +36064,371 @@
     <title>Серия А: Рома - Монца</title>
     <desc>Серия А: Рома - Монца</desc>
     </programme>
-  <programme start="20261128055500 +0000" stop="20261128062500 +0000" channel="MAXSport4">
+  <programme start="20261128055500 +0000" stop="20261128062500 +0000" channel="MAXSport4.bg">
     <title>УЕФА Шампионска лига</title>
     <desc>УЕФА Шампионска лига</desc>
     </programme>
-  <programme start="20261128062500 +0000" stop="20261128075500 +0000" channel="MAXSport4">
+  <programme start="20261128062500 +0000" stop="20261128075500 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Бетис - Райо Валекано</title>
     <desc>Ла Лига: Бетис - Райо Валекано</desc>
     </programme>
-  <programme start="20261128075500 +0000" stop="20261128082500 +0000" channel="MAXSport4">
+  <programme start="20261128075500 +0000" stop="20261128082500 +0000" channel="MAXSport4.bg">
     <title>Пред Стадиона - спортно шоу</title>
     <desc>Пред Стадиона - спортно шоу</desc>
     </programme>
-  <programme start="20261128082500 +0000" stop="20261128085500 +0000" channel="MAXSport4">
+  <programme start="20261128082500 +0000" stop="20261128085500 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Леванте - Расинг Сантандер</title>
     <desc>Ла Лига: Леванте - Расинг Сантандер</desc>
     </programme>
-  <programme start="20261128085500 +0000" stop="20261128095500 +0000" channel="MAXSport4">
+  <programme start="20261128085500 +0000" stop="20261128095500 +0000" channel="MAXSport4.bg">
     <title>LaLiga дневник</title>
     <desc>LaLiga дневник</desc>
     </programme>
-  <programme start="20261128095500 +0000" stop="20261128102500 +0000" channel="MAXSport4">
+  <programme start="20261128095500 +0000" stop="20261128102500 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Преди кръга</title>
     <desc>Ла Лига: Преди кръга</desc>
     </programme>
-  <programme start="20261128102500 +0000" stop="20261128115500 +0000" channel="MAXSport4">
+  <programme start="20261128102500 +0000" stop="20261128115500 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Реал Мадрид - Алавес</title>
     <desc>Ла Лига: Реал Мадрид - Алавес</desc>
     </programme>
-  <programme start="20261128115500 +0000" stop="20261128122500 +0000" channel="MAXSport4">
+  <programme start="20261128115500 +0000" stop="20261128122500 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Райо Валекано - Валенсия</title>
     <desc>Ла Лига: Райо Валекано - Валенсия</desc>
     </programme>
-  <programme start="20261128122500 +0000" stop="20261128125500 +0000" channel="MAXSport4">
+  <programme start="20261128122500 +0000" stop="20261128125500 +0000" channel="MAXSport4.bg">
     <title>ПРЯКО, Студио Футбол</title>
     <desc>ПРЯКО, Студио Футбол</desc>
     </programme>
-  <programme start="20261128125500 +0000" stop="20261128134000 +0000" channel="MAXSport4">
+  <programme start="20261128125500 +0000" stop="20261128134000 +0000" channel="MAXSport4.bg">
     <title>ПРЯКО, Ла Лига: Валенсия - Осасуна</title>
     <desc>ПРЯКО, Ла Лига: Валенсия - Осасуна</desc>
     </programme>
-  <programme start="20261128134000 +0000" stop="20261128145500 +0000" channel="MAXSport4">
+  <programme start="20261128134000 +0000" stop="20261128145500 +0000" channel="MAXSport4.bg">
     <title>Копа Судамерикана: Атлетико Минейро - Бока Хуниорс</title>
     <desc>Копа Судамерикана: Атлетико Минейро - Бока Хуниорс</desc>
     </programme>
-  <programme start="20261128145500 +0000" stop="20261128151000 +0000" channel="MAXSport4">
+  <programme start="20261128145500 +0000" stop="20261128151000 +0000" channel="MAXSport4.bg">
     <title>ПРЯКО, Студио Футбол</title>
     <desc>ПРЯКО, Студио Футбол</desc>
     </programme>
-  <programme start="20261128151000 +0000" stop="20261128155500 +0000" channel="MAXSport4">
+  <programme start="20261128151000 +0000" stop="20261128155500 +0000" channel="MAXSport4.bg">
     <title>ПРЯКО, Ла Лига: Депортиво ла Коруня - Барселона</title>
     <desc>ПРЯКО, Ла Лига: Депортиво ла Коруня - Барселона</desc>
     </programme>
-  <programme start="20261128155500 +0000" stop="20261128171000 +0000" channel="MAXSport4">
+  <programme start="20261128155500 +0000" stop="20261128171000 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Реал Мадрид - Селта</title>
     <desc>Ла Лига: Реал Мадрид - Селта</desc>
     </programme>
-  <programme start="20261128171000 +0000" stop="20261128172500 +0000" channel="MAXSport4">
+  <programme start="20261128171000 +0000" stop="20261128172500 +0000" channel="MAXSport4.bg">
     <title>ПРЯКО, Студио Футбол</title>
     <desc>ПРЯКО, Студио Футбол</desc>
     </programme>
-  <programme start="20261128172500 +0000" stop="20261128175500 +0000" channel="MAXSport4">
+  <programme start="20261128172500 +0000" stop="20261128175500 +0000" channel="MAXSport4.bg">
     <title>ПРЯКО, Ла Лига: Селта - Виляреал</title>
     <desc>ПРЯКО, Ла Лига: Селта - Виляреал</desc>
     </programme>
-  <programme start="20261128175500 +0000" stop="20261128185500 +0000" channel="MAXSport4">
+  <programme start="20261128175500 +0000" stop="20261128185500 +0000" channel="MAXSport4.bg">
     <title>ПРЯКО, Пред Стадиона - спортно шоу</title>
     <desc>ПРЯКО, Пред Стадиона - спортно шоу</desc>
     </programme>
-  <programme start="20261128185500 +0000" stop="20261128192500 +0000" channel="MAXSport4">
+  <programme start="20261128185500 +0000" stop="20261128192500 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Обзор 13 кръг</title>
     <desc>Ла Лига: Обзор 13 кръг</desc>
     </programme>
-  <programme start="20261128192500 +0000" stop="20261128195500 +0000" channel="MAXSport4">
+  <programme start="20261128192500 +0000" stop="20261128195500 +0000" channel="MAXSport4.bg">
     <title>ПРЯКО, Студио Футбол</title>
     <desc>ПРЯКО, Студио Футбол</desc>
     </programme>
-  <programme start="20261128195500 +0000" stop="20261128215500 +0000" channel="MAXSport4">
+  <programme start="20261128195500 +0000" stop="20261128215500 +0000" channel="MAXSport4.bg">
     <title>ПРЯКО, Ла Лига: Реал Сосиедад - Севиля</title>
     <desc>ПРЯКО, Ла Лига: Реал Сосиедад - Севиля</desc>
     </programme>
-  <programme start="20261128220000 +0000" stop="20261128221500 +0000" channel="MAXSport4">
+  <programme start="20261128220000 +0000" stop="20261128221500 +0000" channel="MAXSport4.bg">
     <title>ПРЯКО, Студио Футбол</title>
     </programme>
-  <programme start="20261128221500 +0000" stop="20261129000000 +0000" channel="MAXSport4">
+  <programme start="20261128221500 +0000" stop="20261129000000 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Бетис - Райо Валекано</title>
     </programme>
-  <programme start="20261129000000 +0000" stop="20261129020000 +0000" channel="MAXSport4">
+  <programme start="20261129000000 +0000" stop="20261129020000 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Малага - Атлетик Билбао</title>
     </programme>
-  <programme start="20261129020000 +0000" stop="20261129040000 +0000" channel="MAXSport4">
+  <programme start="20261129020000 +0000" stop="20261129040000 +0000" channel="MAXSport4.bg">
     <title>Копа Либертадорес: Палмейрас - Естудиантес</title>
     </programme>
-  <programme start="20261129040000 +0000" stop="20261129060000 +0000" channel="MAXSport4">
+  <programme start="20261129040000 +0000" stop="20261129060000 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Елче - Атлетико Мадрид</title>
     </programme>
-  <programme start="20261129060000 +0000" stop="20261129063000 +0000" channel="MAXSport4">
+  <programme start="20261129060000 +0000" stop="20261129063000 +0000" channel="MAXSport4.bg">
     <title>УЕФА Шампионска лига</title>
     </programme>
-  <programme start="20261129063000 +0000" stop="20261129083000 +0000" channel="MAXSport4">
+  <programme start="20261129063000 +0000" stop="20261129083000 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Бетис - Райо Валекано</title>
     </programme>
-  <programme start="20261129083000 +0000" stop="20261129103000 +0000" channel="MAXSport4">
+  <programme start="20261129083000 +0000" stop="20261129103000 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Леванте - Расинг Сантандер</title>
     </programme>
-  <programme start="20261129103000 +0000" stop="20261129123000 +0000" channel="MAXSport4">
+  <programme start="20261129103000 +0000" stop="20261129123000 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Реал Мадрид - Алавес</title>
     </programme>
-  <programme start="20261129123000 +0000" stop="20261129130000 +0000" channel="MAXSport4">
+  <programme start="20261129123000 +0000" stop="20261129130000 +0000" channel="MAXSport4.bg">
     <title>ПРЯКО, Студио Футбол</title>
     </programme>
-  <programme start="20261129130000 +0000" stop="20261129150000 +0000" channel="MAXSport4">
+  <programme start="20261129130000 +0000" stop="20261129150000 +0000" channel="MAXSport4.bg">
     <title>ПРЯКО, Ла Лига: Валенсия - Осасуна</title>
     </programme>
-  <programme start="20261129150000 +0000" stop="20261129151500 +0000" channel="MAXSport4">
+  <programme start="20261129150000 +0000" stop="20261129151500 +0000" channel="MAXSport4.bg">
     <title>ПРЯКО, Студио Футбол</title>
     </programme>
-  <programme start="20261129151500 +0000" stop="20261129171500 +0000" channel="MAXSport4">
+  <programme start="20261129151500 +0000" stop="20261129171500 +0000" channel="MAXSport4.bg">
     <title>ПРЯКО, Ла Лига: Депортиво ла Коруня - Барселона</title>
     </programme>
-  <programme start="20261129171500 +0000" stop="20261129173000 +0000" channel="MAXSport4">
+  <programme start="20261129171500 +0000" stop="20261129173000 +0000" channel="MAXSport4.bg">
     <title>ПРЯКО, Студио Футбол</title>
     </programme>
-  <programme start="20261129173000 +0000" stop="20261129193000 +0000" channel="MAXSport4">
+  <programme start="20261129173000 +0000" stop="20261129193000 +0000" channel="MAXSport4.bg">
     <title>ПРЯКО, Ла Лига: Селта - Виляреал</title>
     </programme>
-  <programme start="20261129193000 +0000" stop="20261129200000 +0000" channel="MAXSport4">
+  <programme start="20261129193000 +0000" stop="20261129200000 +0000" channel="MAXSport4.bg">
     <title>ПРЯКО, Студио Футбол</title>
     </programme>
-  <programme start="20261129215500 +0000" stop="20261129221000 +0000" channel="MAXSport4">
+  <programme start="20261129215500 +0000" stop="20261129221000 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Реал Сосиедад - Севиля</title>
     <desc>Ла Лига: Реал Сосиедад - Севиля</desc>
     </programme>
-  <programme start="20261129221000 +0000" stop="20261129235500 +0000" channel="MAXSport4">
+  <programme start="20261129221000 +0000" stop="20261129235500 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Валенсия - Осасуна</title>
     <desc>Ла Лига: Валенсия - Осасуна</desc>
     </programme>
-  <programme start="20261129235500 +0000" stop="20261130015500 +0000" channel="MAXSport4">
+  <programme start="20261129235500 +0000" stop="20261130015500 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Валенсия - Осасуна</title>
     <desc>Ла Лига: Валенсия - Осасуна</desc>
     </programme>
-  <programme start="20261130015500 +0000" stop="20261130035500 +0000" channel="MAXSport4">
+  <programme start="20261130015500 +0000" stop="20261130035500 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Реал Мадрид - Алавес</title>
     <desc>Ла Лига: Реал Мадрид - Алавес</desc>
     </programme>
-  <programme start="20261130035500 +0000" stop="20261130055500 +0000" channel="MAXSport4">
+  <programme start="20261130035500 +0000" stop="20261130055500 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Еспаньол - Хетафе</title>
     <desc>Ла Лига: Еспаньол - Хетафе</desc>
     </programme>
-  <programme start="20261130055500 +0000" stop="20261130062500 +0000" channel="MAXSport4">
+  <programme start="20261130055500 +0000" stop="20261130062500 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Валенсия - Осасуна</title>
     <desc>Ла Лига: Валенсия - Осасуна</desc>
     </programme>
-  <programme start="20261130062500 +0000" stop="20261130075500 +0000" channel="MAXSport4">
+  <programme start="20261130062500 +0000" stop="20261130075500 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Бетис - Райо Валекано</title>
     <desc>Ла Лига: Бетис - Райо Валекано</desc>
     </programme>
-  <programme start="20261130075500 +0000" stop="20261130082500 +0000" channel="MAXSport4">
+  <programme start="20261130075500 +0000" stop="20261130082500 +0000" channel="MAXSport4.bg">
     <title>Пред Стадиона - спортно шоу</title>
     <desc>Пред Стадиона - спортно шоу</desc>
     </programme>
-  <programme start="20261130082500 +0000" stop="20261130092500 +0000" channel="MAXSport4">
+  <programme start="20261130082500 +0000" stop="20261130092500 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Леванте - Расинг Сантандер</title>
     <desc>Ла Лига: Леванте - Расинг Сантандер</desc>
     </programme>
-  <programme start="20261130092500 +0000" stop="20261130095500 +0000" channel="MAXSport4">
+  <programme start="20261130092500 +0000" stop="20261130095500 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Елче - Атлетико Мадрид</title>
     <desc>Ла Лига: Елче - Атлетико Мадрид</desc>
     </programme>
-  <programme start="20261130095500 +0000" stop="20261130102500 +0000" channel="MAXSport4">
+  <programme start="20261130095500 +0000" stop="20261130102500 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Валенсия - Осасуна</title>
     <desc>Ла Лига: Валенсия - Осасуна</desc>
     </programme>
-  <programme start="20261130102500 +0000" stop="20261130112500 +0000" channel="MAXSport4">
+  <programme start="20261130102500 +0000" stop="20261130112500 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Реал Мадрид - Алавес</title>
     <desc>Ла Лига: Реал Мадрид - Алавес</desc>
     </programme>
-  <programme start="20261130112500 +0000" stop="20261130115500 +0000" channel="MAXSport4">
+  <programme start="20261130112500 +0000" stop="20261130115500 +0000" channel="MAXSport4.bg">
     <title>УЕФА Шампионска лига</title>
     <desc>УЕФА Шампионска лига</desc>
     </programme>
-  <programme start="20261130115500 +0000" stop="20261130122500 +0000" channel="MAXSport4">
+  <programme start="20261130115500 +0000" stop="20261130122500 +0000" channel="MAXSport4.bg">
     <title>Копа Судамерикана: Атлетико Минейро - Бока Хуниорс</title>
     <desc>Копа Судамерикана: Атлетико Минейро - Бока Хуниорс</desc>
     </programme>
-  <programme start="20261130122500 +0000" stop="20261130125500 +0000" channel="MAXSport4">
+  <programme start="20261130122500 +0000" stop="20261130125500 +0000" channel="MAXSport4.bg">
     <title>ПРЯКО, Студио Футбол</title>
     <desc>ПРЯКО, Студио Футбол</desc>
     </programme>
-  <programme start="20261130125500 +0000" stop="20261130135500 +0000" channel="MAXSport4">
+  <programme start="20261130125500 +0000" stop="20261130135500 +0000" channel="MAXSport4.bg">
     <title>ПРЯКО, Ла Лига: Валенсия - Осасуна</title>
     <desc>ПРЯКО, Ла Лига: Валенсия - Осасуна</desc>
     </programme>
-  <programme start="20261130135500 +0000" stop="20261130145500 +0000" channel="MAXSport4">
+  <programme start="20261130135500 +0000" stop="20261130145500 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Депортиво ла Коруня - Барселона</title>
     <desc>Ла Лига: Депортиво ла Коруня - Барселона</desc>
     </programme>
-  <programme start="20261130145500 +0000" stop="20261130151000 +0000" channel="MAXSport4">
+  <programme start="20261130145500 +0000" stop="20261130151000 +0000" channel="MAXSport4.bg">
     <title>ПРЯКО, Студио Футбол</title>
     <desc>ПРЯКО, Студио Футбол</desc>
     </programme>
-  <programme start="20261130151000 +0000" stop="20261130155500 +0000" channel="MAXSport4">
+  <programme start="20261130151000 +0000" stop="20261130155500 +0000" channel="MAXSport4.bg">
     <title>ПРЯКО, Ла Лига: Депортиво ла Коруня - Барселона</title>
     <desc>ПРЯКО, Ла Лига: Депортиво ла Коруня - Барселона</desc>
     </programme>
-  <programme start="20261130155500 +0000" stop="20261130171000 +0000" channel="MAXSport4">
+  <programme start="20261130155500 +0000" stop="20261130171000 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Реал Мадрид - Алавес</title>
     <desc>Ла Лига: Реал Мадрид - Алавес</desc>
     </programme>
-  <programme start="20261130171000 +0000" stop="20261130172500 +0000" channel="MAXSport4">
+  <programme start="20261130171000 +0000" stop="20261130172500 +0000" channel="MAXSport4.bg">
     <title>ПРЯКО, Студио Футбол</title>
     <desc>ПРЯКО, Студио Футбол</desc>
     </programme>
-  <programme start="20261130172500 +0000" stop="20261130175500 +0000" channel="MAXSport4">
+  <programme start="20261130172500 +0000" stop="20261130175500 +0000" channel="MAXSport4.bg">
     <title>ПРЯКО, Ла Лига: Селта - Виляреал</title>
     <desc>ПРЯКО, Ла Лига: Селта - Виляреал</desc>
     </programme>
-  <programme start="20261130175500 +0000" stop="20261130185500 +0000" channel="MAXSport4">
+  <programme start="20261130175500 +0000" stop="20261130185500 +0000" channel="MAXSport4.bg">
     <title>ПРЯКО, LaLiga дневник</title>
     <desc>ПРЯКО, LaLiga дневник</desc>
     </programme>
-  <programme start="20261130185500 +0000" stop="20261130192500 +0000" channel="MAXSport4">
+  <programme start="20261130185500 +0000" stop="20261130192500 +0000" channel="MAXSport4.bg">
     <title>Световен рали шампионат: Обзор на сезона</title>
     <desc>Световен рали шампионат: Обзор на сезона</desc>
     </programme>
-  <programme start="20261130192500 +0000" stop="20261130195500 +0000" channel="MAXSport4">
+  <programme start="20261130192500 +0000" stop="20261130195500 +0000" channel="MAXSport4.bg">
     <title>УЕФА Шампионска лига</title>
     <desc>УЕФА Шампионска лига</desc>
     </programme>
-  <programme start="20261130195500 +0000" stop="20261130215500 +0000" channel="MAXSport4">
+  <programme start="20261130195500 +0000" stop="20261130215500 +0000" channel="MAXSport4.bg">
     <title>ПРЯКО, Купа на Краля: Екстрамадура - Бетис</title>
     <desc>ПРЯКО, Купа на Краля: Екстрамадура - Бетис</desc>
     </programme>
-  <programme start="20261130215500 +0000" stop="20261130222500 +0000" channel="MAXSport4">
+  <programme start="20261130215500 +0000" stop="20261130222500 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Реал Сосиедад - Севиля</title>
     <desc>Ла Лига: Реал Сосиедад - Севиля</desc>
     </programme>
-  <programme start="20261130222500 +0000" stop="20261130225500 +0000" channel="MAXSport4">
+  <programme start="20261130222500 +0000" stop="20261130225500 +0000" channel="MAXSport4.bg">
     <title>ПРЯКО, Студио Футбол</title>
     <desc>ПРЯКО, Студио Футбол</desc>
     </programme>
-  <programme start="20261130225500 +0000" stop="20261130235500 +0000" channel="MAXSport4">
+  <programme start="20261130225500 +0000" stop="20261130235500 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Елче - Атлетико Мадрид</title>
     <desc>Ла Лига: Елче - Атлетико Мадрид</desc>
     </programme>
-  <programme start="20261130235500 +0000" stop="20261201005500 +0000" channel="MAXSport4">
+  <programme start="20261130235500 +0000" stop="20261201005500 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Валенсия - Осасуна</title>
     <desc>Ла Лига: Валенсия - Осасуна</desc>
     </programme>
-  <programme start="20261201005500 +0000" stop="20261201015500 +0000" channel="MAXSport4">
+  <programme start="20261201005500 +0000" stop="20261201015500 +0000" channel="MAXSport4.bg">
     <title>Копа Судамерикана: Атлетико Минейро - Бока Хуниорс</title>
     <desc>Копа Судамерикана: Атлетико Минейро - Бока Хуниорс</desc>
     </programme>
-  <programme start="20261201015500 +0000" stop="20261201025500 +0000" channel="MAXSport4">
+  <programme start="20261201015500 +0000" stop="20261201025500 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Реал Мадрид - Алавес</title>
     <desc>Ла Лига: Реал Мадрид - Алавес</desc>
     </programme>
-  <programme start="20261201025500 +0000" stop="20261201035500 +0000" channel="MAXSport4">
+  <programme start="20261201025500 +0000" stop="20261201035500 +0000" channel="MAXSport4.bg">
     <title>Копа Либертадорес: Палмейрас - Естудиантес</title>
     <desc>Копа Либертадорес: Палмейрас - Естудиантес</desc>
     </programme>
-  <programme start="20261201035500 +0000" stop="20261201055500 +0000" channel="MAXSport4">
+  <programme start="20261201035500 +0000" stop="20261201055500 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Елче - Атлетико Мадрид</title>
     <desc>Ла Лига: Елче - Атлетико Мадрид</desc>
     </programme>
-  <programme start="20261201055500 +0000" stop="20261201075500 +0000" channel="MAXSport4">
+  <programme start="20261201055500 +0000" stop="20261201075500 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Депортиво ла Коруня - Барселона</title>
     <desc>Ла Лига: Депортиво ла Коруня - Барселона</desc>
     </programme>
-  <programme start="20261201075500 +0000" stop="20261201092500 +0000" channel="MAXSport4">
+  <programme start="20261201075500 +0000" stop="20261201092500 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Реал Мадрид - Алавес</title>
     <desc>Ла Лига: Реал Мадрид - Алавес</desc>
     </programme>
-  <programme start="20261201092500 +0000" stop="20261201095500 +0000" channel="MAXSport4">
+  <programme start="20261201092500 +0000" stop="20261201095500 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Елче - Атлетико Мадрид</title>
     <desc>Ла Лига: Елче - Атлетико Мадрид</desc>
     </programme>
-  <programme start="20261201095500 +0000" stop="20261201112500 +0000" channel="MAXSport4">
+  <programme start="20261201095500 +0000" stop="20261201112500 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Реал Сосиедад - Севиля</title>
     <desc>Ла Лига: Реал Сосиедад - Севиля</desc>
     </programme>
-  <programme start="20261201112500 +0000" stop="20261201115500 +0000" channel="MAXSport4">
+  <programme start="20261201112500 +0000" stop="20261201115500 +0000" channel="MAXSport4.bg">
     <title>УЕФА Шампионска лига</title>
     <desc>УЕФА Шампионска лига</desc>
     </programme>
-  <programme start="20261201115500 +0000" stop="20261201125500 +0000" channel="MAXSport4">
+  <programme start="20261201115500 +0000" stop="20261201125500 +0000" channel="MAXSport4.bg">
     <title>LaLiga дневник</title>
     <desc>LaLiga дневник</desc>
     </programme>
-  <programme start="20261201125500 +0000" stop="20261201135500 +0000" channel="MAXSport4">
+  <programme start="20261201125500 +0000" stop="20261201135500 +0000" channel="MAXSport4.bg">
     <title>Купа на Краля: Нумансия - Атлетик Билбао</title>
     <desc>Купа на Краля: Нумансия - Атлетик Билбао</desc>
     </programme>
-  <programme start="20261201135500 +0000" stop="20261201145500 +0000" channel="MAXSport4">
+  <programme start="20261201135500 +0000" stop="20261201145500 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Депортиво ла Коруня - Барселона</title>
     <desc>Ла Лига: Депортиво ла Коруня - Барселона</desc>
     </programme>
-  <programme start="20261201145500 +0000" stop="20261201155500 +0000" channel="MAXSport4">
+  <programme start="20261201145500 +0000" stop="20261201155500 +0000" channel="MAXSport4.bg">
     <title>Купа на Краля: Екстрамадура - Бетис</title>
     <desc>Купа на Краля: Екстрамадура - Бетис</desc>
     </programme>
-  <programme start="20261201155500 +0000" stop="20261201165500 +0000" channel="MAXSport4">
+  <programme start="20261201155500 +0000" stop="20261201165500 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Реал Мадрид - Алавес</title>
     <desc>Ла Лига: Реал Мадрид - Алавес</desc>
     </programme>
-  <programme start="20261201165500 +0000" stop="20261201172500 +0000" channel="MAXSport4">
+  <programme start="20261201165500 +0000" stop="20261201172500 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Обзор 14 кръг</title>
     <desc>Ла Лига: Обзор 14 кръг</desc>
     </programme>
-  <programme start="20261201172500 +0000" stop="20261201175500 +0000" channel="MAXSport4">
+  <programme start="20261201172500 +0000" stop="20261201175500 +0000" channel="MAXSport4.bg">
     <title>ПРЯКО, Студио Футбол</title>
     <desc>ПРЯКО, Студио Футбол</desc>
     </programme>
-  <programme start="20261201175500 +0000" stop="20261201185500 +0000" channel="MAXSport4">
+  <programme start="20261201175500 +0000" stop="20261201185500 +0000" channel="MAXSport4.bg">
     <title>ПРЯКО, Ла Лига: Реал Сосиедад - Реал Мадрид</title>
     <desc>ПРЯКО, Ла Лига: Реал Сосиедад - Реал Мадрид</desc>
     </programme>
-  <programme start="20261201185500 +0000" stop="20261201192500 +0000" channel="MAXSport4">
+  <programme start="20261201185500 +0000" stop="20261201192500 +0000" channel="MAXSport4.bg">
     <title>Световен рали шампионат: Обзор на сезона</title>
     <desc>Световен рали шампионат: Обзор на сезона</desc>
     </programme>
-  <programme start="20261201192500 +0000" stop="20261201195500 +0000" channel="MAXSport4">
+  <programme start="20261201192500 +0000" stop="20261201195500 +0000" channel="MAXSport4.bg">
     <title>УЕФА Шампионска лига</title>
     <desc>УЕФА Шампионска лига</desc>
     </programme>
-  <programme start="20261201195500 +0000" stop="20261201202500 +0000" channel="MAXSport4">
+  <programme start="20261201195500 +0000" stop="20261201202500 +0000" channel="MAXSport4.bg">
     <title>ПРЯКО, Студио Футбол</title>
     <desc>ПРЯКО, Студио Футбол</desc>
     </programme>
-  <programme start="20261201202500 +0000" stop="20261201215500 +0000" channel="MAXSport4">
+  <programme start="20261201202500 +0000" stop="20261201215500 +0000" channel="MAXSport4.bg">
     <title>ПРЯКО, Ла Лига: Барселона - Атлетико Мадрид</title>
     <desc>ПРЯКО, Ла Лига: Барселона - Атлетико Мадрид</desc>
     </programme>
-  <programme start="20261201215500 +0000" stop="20261201222500 +0000" channel="MAXSport4">
+  <programme start="20261201215500 +0000" stop="20261201222500 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Реал Сосиедад - Севиля</title>
     <desc>Ла Лига: Реал Сосиедад - Севиля</desc>
     </programme>
-  <programme start="20261201222500 +0000" stop="20261201225500 +0000" channel="MAXSport4">
+  <programme start="20261201222500 +0000" stop="20261201225500 +0000" channel="MAXSport4.bg">
     <title>ПРЯКО, Студио Футбол</title>
     <desc>ПРЯКО, Студио Футбол</desc>
     </programme>
-  <programme start="20261201225500 +0000" stop="20261201235500 +0000" channel="MAXSport4">
+  <programme start="20261201225500 +0000" stop="20261201235500 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Реал Сосиедад - Севиля</title>
     <desc>Ла Лига: Реал Сосиедад - Севиля</desc>
     </programme>
-  <programme start="20261201235500 +0000" stop="20261202005500 +0000" channel="MAXSport4">
+  <programme start="20261201235500 +0000" stop="20261202005500 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Валенсия - Осасуна</title>
     <desc>Ла Лига: Валенсия - Осасуна</desc>
     </programme>
-  <programme start="20261202005500 +0000" stop="20261202015500 +0000" channel="MAXSport4">
+  <programme start="20261202005500 +0000" stop="20261202015500 +0000" channel="MAXSport4.bg">
     <title>LaLiga дневник</title>
     <desc>LaLiga дневник</desc>
     </programme>
-  <programme start="20261202015500 +0000" stop="20261202025500 +0000" channel="MAXSport4">
+  <programme start="20261202015500 +0000" stop="20261202025500 +0000" channel="MAXSport4.bg">
     <title>Голф: Nedbank Golf Challenge</title>
     <desc>Голф: Nedbank Golf Challenge</desc>
     </programme>
-  <programme start="20261202025500 +0000" stop="20261202035500 +0000" channel="MAXSport4">
+  <programme start="20261202025500 +0000" stop="20261202035500 +0000" channel="MAXSport4.bg">
     <title>Копа Либертадорес: Палмейрас - Естудиантес</title>
     <desc>Копа Либертадорес: Палмейрас - Естудиантес</desc>
     </programme>
-  <programme start="20261202035500 +0000" stop="20261202045500 +0000" channel="MAXSport4">
+  <programme start="20261202035500 +0000" stop="20261202045500 +0000" channel="MAXSport4.bg">
     <title>Ла Лига: Елче - Атлетико Мадрид</title>
     <desc>Ла Лига: Елче - Атлетико Мадрид</desc>
     </programme>
-  <programme start="20261202045500 +0000" stop="20261202055500 +0000" channel="MAXSport4">
+  <programme start="20261202045500 +0000" stop="20261202055500 +0000" channel="MAXSport4.bg">
     <title>LaLiga дневник</title>
     <desc>LaLiga дневник</desc>
     </programme>
@@ -36873,9 +36735,6 @@
   <programme start="20261202042000 +0000" stop="20261202050000 +0000" channel="NatGeo.bg">
     <title>Да построиш невъзможното с Даниел Ашвил</title>
     <desc>В града, който съществува, за да се конкурира, Даниел помага за изграждането и инсталирането на покривните конструкции на новата баскетболна зала на "Лос Анджелис Клипърс".</desc>
-    </programme>
-  <programme start="20261128052000 +0000" stop="20261128060500 +0000" channel="NatGeoWild">
-    <title>Огромни акули</title>
     </programme>
   <programme start="20261128060500 +0000" stop="20261128063000 +0000" channel="NatGeoWild">
     <title>Дивите кътчета на Америка</title>
@@ -37972,14 +37831,6 @@
   <programme start="20261203225000 +0000" stop="20261203233500 +0000" channel="NatGeo.bg">
     <title>Втора световна война: Ад под водата</title>
     <desc>Преследване, Епизод 3. Сезон 4.</desc>
-    </programme>
-  <programme start="20261130104200 +0000" stop="20261130110300 +0000" channel="NickJr">
-    <title>Бандата на Рабъл</title>
-    <desc>Бандата на Рабъл</desc>
-    </programme>
-  <programme start="20261130110300 +0000" stop="20261130110500 +0000" channel="NickJr">
-    <title>Бандата на Рабъл</title>
-    <desc>Бандата на Рабъл</desc>
     </programme>
   <programme start="20261130110500 +0000" stop="20261130112600 +0000" channel="NickJr">
     <title>Бандата на Рабъл</title>
@@ -41636,10 +41487,6 @@
   <programme start="20261201180000 +0000" stop="20261201200000 +0000" channel="RING">
     <title>– Екстремни спортове</title>
     </programme>
-  <programme start="20261130103000 +0000" stop="20261130112000 +0000" channel="Rodina">
-    <title>Албум</title>
-    <desc>Предаване за народна музика.</desc>
-    </programme>
   <programme start="20261130112000 +0000" stop="20261130120000 +0000" channel="Rodina">
     <title>Избрани песни от фонда на ТВ Родина</title>
     <desc>Музикално предаване.</desc>
@@ -42441,14 +42288,6 @@
   <programme start="20261202045000 +0000" stop="20261202054500 +0000" channel="starlife.bg">
     <title>Лекарите от Чикаго</title>
     <desc>Едно шеметно и емоционално съпреживяване на ежедневния хаос в една от най-натоварените болници в града с храбрия ѝ екип от лекари, които винаги се стремят да владеят положението както в интригуващите си нови случаи, така и в личните си отношения.</desc>
-    </programme>
-  <programme start="20261130110000 +0000" stop="20261130110700 +0000" channel="SuperToons">
-    <title>Мишлето Тип</title>
-    <desc>Анимационен сериал за любопитното мишле Тип и неговото семейство. Той и неговите приятели се впускат в множество приключения.</desc>
-    </programme>
-  <programme start="20261130110700 +0000" stop="20261130111400 +0000" channel="SuperToons">
-    <title>Мишлето Тип</title>
-    <desc>Анимационен сериал за любопитното мишле Тип и неговото семейство. Той и неговите приятели се впускат в множество приключения.</desc>
     </programme>
   <programme start="20261130111400 +0000" stop="20261130113000 +0000" channel="SuperToons">
     <title>Мишлето Тип</title>
@@ -43714,10 +43553,6 @@
     <title>Зелен свят</title>
     <desc>"Зелен свят" е изцяло посветена на природата, животните и хората, които се грижат за тях, в малките запазени от времето кътчета в България. Изключителна благодарност на нашите партньори от Българско дружество за защита на птиците и Зелени Балкани, които оказаха голямо съдействие при събирането на материали.</desc>
     </programme>
-  <programme start="20261130102500 +0000" stop="20261130112000 +0000" channel="TV999">
-    <title>Зад кадър</title>
-    <desc>Ръководителят на проекта Марк Подрабинек си постави трудна задача. По време на неговите пътувания в различни страни той трябва да направи 10 снимки за 5-7 дни, които трябва да бъдат уникални сами по себе си. Задачата е много трудна, но професионалният фотограф и пътешественик Марк се справя блестящо с нея</desc>
-    </programme>
   <programme start="20261130112000 +0000" stop="20261130115000 +0000" channel="TV999">
     <title>Наръчник на пътешественика</title>
     <desc>С богатият си опит в разследването, Руди Макса използва своите прецизни техники по време на пътуването си по света.</desc>
@@ -43981,10 +43816,6 @@
   <programme start="20261202045500 +0000" stop="20261202052000 +0000" channel="TV999">
     <title>Зад кадър</title>
     <desc>Ръководителят на проекта Марк Подрабинек си постави трудна задача. По време на неговите пътувания в различни страни той трябва да направи 10 снимки за 5-7 дни, които трябва да бъдат уникални сами по себе си. Задачата е много трудна, но професионалният фотограф и пътешественик Марк се справя блестящо с нея</desc>
-    </programme>
-  <programme start="20261130110000 +0000" stop="20261130111500 +0000" channel="TV1">
-    <title>Моята улица</title>
-    <desc>Улици, сгради, площади, местата, които познаваме и посещаваме всеки ден. Какво знаем за тези популярни спотове в големите градове на България?</desc>
     </programme>
   <programme start="20261130111500 +0000" stop="20261130120000 +0000" channel="TV1">
     <title>Петолиния</title>
@@ -44608,10 +44439,6 @@
   <programme start="20261203210000 +0000" stop="20261203215500 +0000" channel="ViasatExplorer">
     <title>Най-суровите затвори в САЩ S1 E3 В селския окръг Лийк, Мисисипи, арестите за метамфетамин поддържат малкия затвор в действие. Шериф Ранди Аткинсън се бори да спре притока на наркотици, а затворниците се опитват да ги внесат вътре.</title>
     </programme>
-  <programme start="20261128051000 +0000" stop="20261128061000 +0000" channel="ViasatHistory.bg">
-    <title>Тайни нацистки бази</title>
-    <desc>Руините на това, което е трябвало да бъде хилядолетна империя, все още бележат лицето на планетата. Археолозите и изследователите все още се опитват години по-късно да осмислят мистериите, оставени от нацистите. В следконфликтната треска за реорганизация на света и задаващата се Студена война, която се възползва от технологиите, лежат скрити тайни и оръжия, останали след Третия райх. Сюжетите избледняват до мит, конспирациите до мъгла, а тъмните експерименти изчезват в шепот. От невероятно масивен бункер, който загатва за последния опит на Хитлер да обърне хода на събитията, до мистериозна инсталация на отдалечен леден остров в Северна Канада, открита само десетилетия след като нацистите са победени - и отдавна търсено злато, откраднато от СС - ние дешифрираме следите на тайните нацистки бази.</desc>
-    </programme>
   <programme start="20261128061000 +0000" stop="20261128070500 +0000" channel="ViasatHistory.bg">
     <title>Тайни нацистки бази</title>
     <desc>Руините на това, което е трябвало да бъде хилядолетна империя, все още бележат лицето на планетата. Археолозите и изследователите все още се опитват години по-късно да осмислят мистериите, оставени от нацистите. В следконфликтната треска за реорганизация на света и задаващата се Студена война, която се възползва от технологиите, лежат скрити тайни и оръжия, останали след Третия райх. Сюжетите избледняват до мит, конспирациите до мъгла, а тъмните експерименти изчезват в шепот. От невероятно масивен бункер, който загатва за последния опит на Хитлер да обърне хода на събитията, до мистериозна инсталация на отдалечен леден остров в Северна Канада, открита само десетилетия след като нацистите са победени - и отдавна търсено злато, откраднато от СС - ние дешифрираме следите на тайните нацистки бази.</desc>
@@ -44967,10 +44794,6 @@
   <programme start="20261202034000 +0000" stop="20261202054500 +0000" channel="ViasatHistory.bg">
     <title>Истинската история на татуировчика от Аушвиц</title>
     <desc>Завладяващата и необикновена история на Лали Соколов за първи път излиза на бял свят в международния бестселър "Татуировчикът от Аушвиц" на новозеландската писателка Хедър Морис. Лали е млад словашки евреин, депортиран в Аушвиц през 1942 г., който оцелява, като става татуировчик в лагера. Той среща Гита, когато татуира нейния номер - и това е любов от пръв поглед. Рискувайки собствения си живот, Лали използва позицията си, за да се опита да осигури оцеляването им сред ужаса; събрани отново и женени след освобождаването на лагерите, те избягват от социалистическа Чехословакия в Австралия и живеят в спокойствие. Отбелязваме 80-ата годишнина от освобождението на Аушвиц и настоящият документален филм ни връща към тази тъмна глава от историята чрез емоционално пътешествие с техния син Гари, който е събрал смелост да посети Аушвиц за първи път и да бъде заснет, вървейки по пътя на родителите си.</desc>
-    </programme>
-  <programme start="20261130083500 +0000" stop="20261130110500 +0000" channel="viasatkino.bg">
-    <title>21</title>
-    <desc>Адаптирана от бестселъра на Бен Мезрич "Bringing Down the House", това е истинската история за шестима гениални студенти, които използват ума си, за да преодолеят значителни трудности.</desc>
     </programme>
   <programme start="20261130110500 +0000" stop="20261130133000 +0000" channel="viasatkino.bg">
     <title>Добре дошъл у дома, Роско Дженкинс</title>
@@ -45411,10 +45234,6 @@
   <programme start="20261202035500 +0000" stop="20261202050000 +0000" channel="ViasatNature.bg">
     <title>Най-смъртоносните природни явления в света</title>
     <desc>Вълнуваща документална поредица, която показва неудържимата сила на Майката Природа, с все по-опасни природни бедствия и екстремни метеорологични фронтове по целия свят. Силата на природата има разрушителната способност да възпре цивилизацията. Всичко, което можем да направим, е да наблюдаваме как отнема живота на милиони. Използвайки архивни и кадри и записи на очевидци на някои от най-необикновените метеорологични явления, които планетата някога е виждала, тази поредица разкрива много лични истории на хора, които са запечатали цялото събитие с камера и са оцелели, за да го разкажат.</desc>
-    </programme>
-  <programme start="20261130094500 +0000" stop="20261130112000 +0000" channel="SoulAndPepper">
-    <title>Първа любов</title>
-    <desc>Един филм, който представяа трогателното навлизане в зрелостта на младия мъж Джим Олбрайт (Хироу Файнс Тифин), ученик в 12-ти клас, който преживява възходите и паденията на първата си любов с Ан Матиензо (Сидни Парк).</desc>
     </programme>
   <programme start="20261130112000 +0000" stop="20261130130000 +0000" channel="SoulAndPepper">
     <title>Сентурион - Танцуващият жребец</title>
@@ -47196,10 +47015,6 @@
     <title>Нощна програма</title>
     <desc>Повторения на предавания през деня.</desc>
     </programme>
-  <programme start="20261130110000 +0000" stop="20261130112000 +0000" channel="hbocomedybg.bg">
-    <title>Теория за Големия взрив, сез.4, еп.4</title>
-    <desc>"The Big Bang Theory": Историята за двама умни приятели, които знаят и най-малките подробности за квантовата физика, но що се отнася до ежедневието на Земята - се чувстват като пълна нула.Ленърд (Джони Галеки) и Шелдън (Джим Парсънс) са гениални физици, те са сред богоизбраните, които разбират порядъка във Вселената. Гениалността обаче не им помага в общуването с хората, най-вече с жените.Всичко това се променя, когато свободомислещата красавица Пени (Кейли Куоко) се нанася в съседния апартамент. Дотогава учените са прекарвали вечерите си във видеоигри със социално недъгавите си приятели Воловиц (Саймън Хелбърг) и Кутрапали (Кунал Наяр).Сега, обаче, пред Ленърд се открива цяла вселена от нови възможности... в това число и любовта.</desc>
-    </programme>
   <programme start="20261130112000 +0000" stop="20261130114000 +0000" channel="hbocomedybg.bg">
     <title>Теория за Големия взрив, сез.4, еп.5</title>
     <desc>"The Big Bang Theory": Историята за двама умни приятели, които знаят и най-малките подробности за квантовата физика, но що се отнася до ежедневието на Земята - се чувстват като пълна нула.Ленърд (Джони Галеки) и Шелдън (Джим Парсънс) са гениални физици, те са сред богоизбраните, които разбират порядъка във Вселената. Гениалността обаче не им помага в общуването с хората, най-вече с жените.Всичко това се променя, когато свободомислещата красавица Пени (Кейли Куоко) се нанася в съседния апартамент. Дотогава учените са прекарвали вечерите си във видеоигри със социално недъгавите си приятели Воловиц (Саймън Хелбърг) и Кутрапали (Кунал Наяр).Сега, обаче, пред Ленърд се открива цяла вселена от нови възможности... в това число и любовта.</desc>
@@ -47339,10 +47154,6 @@
     </programme>
   <programme start="20261201174000 +0000" stop="20261201190000 +0000" channel="filmboxarthouse.bg">
     <title>Луд за връзване - САЩ, 2008. Режисьор: Jim Pasternak. В ролите: Jonathan Winters, Robin...</title>
-    </programme>
-  <programme start="20261130102500 +0000" stop="20261130112000 +0000" channel="ViasatExplore.bg">
-    <title>Реставраторите от Долината на ръждата</title>
-    <desc>Сгушена в подножието на Скалистите планини е една от най-уникалните автомобилни общности в света, известна още като "Долината на ръждата". Няма как да бъде пропусната, тъй като в нея докъдето стига погледът се простира автоморга от десетки декари със стари и изоставени коли. Работилниците за реставрация изобилстват тук... както и техните колоритни и харизматични обитатели, които използват впечатляващите си умения и опит, за да възстановяват, търгуват и продават класически коли и да превръщат купища ръжда в колекционерски мечти.</desc>
     </programme>
   <programme start="20261130112000 +0000" stop="20261130121500 +0000" channel="ViasatExplore.bg">
     <title>Златото на Юкон</title>
@@ -47520,5 +47331,5 @@
     <title>Австралийски търсачи на злато</title>
     <desc>С най-големия брой участници досега, деветият сезон на "Австралийски търсачи на злато" следва осем уникални екипа от златотърсачи в изключително различни региони на Австралия. От минусовите температури на австралийските Алпи до смъртоносната жега на пустинята Пилбара, безстрашните миньори напрягат сили до краен предел, за да се доберат до злато. В стремежа си към променящо живота богатство, миньорите издържат на проливни дъждове, прашни бури, крадци на злато, повреди на машини и непосилна работа под безжалостното австралийско слънце. С текущите цени на най-високо ниво, конкуренцията за австралийското злато никога не е била толкова ожесточена. Сериалът се фокусира върху екстремния финансов натиск на работата, влиянието ѝ върху взаимоотношенията в екипа и продължаващото съперничество на конкурентите.</desc>
     </programme>
-  <!--Generated by EPG-Remap on 2026-12-01 07:00:09-->
+  <!--Generated by EPG-Remap on 2026-12-01 07:24:57-->
   </tv>
