@@ -92,12 +92,17 @@
     <display-name>BG| BNT 1 ⱽᴵᴾ ᴿᴬᵂ</display-name>
     <icon src="http://51.158.145.100/picons/logos/logos/154778.png" />
     </channel>
-  <channel id="BNT2">
+  <channel id="bTV.bg">
     <display-name>BNT 2</display-name>
     <display-name>BG| BNT 2</display-name>
     <display-name>BG| BNT 2 FHD</display-name>
     <display-name>BG| BNT 2 ⱽᴵᴾ ᴿᴬᵂ</display-name>
     <icon src="http://51.158.145.100/picons/logos/logos/154780.png" />
+    <display-name>bTV</display-name>
+    <display-name>BG| BTV</display-name>
+    <display-name>BG| BTV HD</display-name>
+    <display-name>BG| BTV ⱽᴵᴾ ᴿᴬᵂ</display-name>
+    <icon src="http://51.158.145.100/picons/logos/logos/154787.png" />
     </channel>
   <channel id="BNT3">
     <display-name>BNT 3</display-name>
@@ -118,13 +123,6 @@
     <display-name>BG| BOX HD</display-name>
     <display-name>BG| BOX TV</display-name>
     <icon src="http://51.158.145.100/picons/logos/logos/154800.png" />
-    </channel>
-  <channel id="bTV.bg">
-    <display-name>bTV</display-name>
-    <display-name>BG| BTV</display-name>
-    <display-name>BG| BTV HD</display-name>
-    <display-name>BG| BTV ⱽᴵᴾ ᴿᴬᵂ</display-name>
-    <icon src="http://51.158.145.100/picons/logos/logos/154787.png" />
     </channel>
   <channel id="bTVAction.bg">
     <display-name>bTV Action</display-name>
@@ -304,7 +302,7 @@
     <display-name>BG| FIGHTKLUB FHD</display-name>
     <icon src="http://51.158.145.100/picons/logos/logos/1758311.png" />
     </channel>
-  <channel id="FilmBoXtraHD">
+  <channel id="FilmBoxExtra.bg">
     <display-name>FilmBox Extrabg</display-name>
     <display-name>BG| FILMBOX EXTRA HD</display-name>
     <display-name>BG| FILMBOX EXTRA ⱽᴵᴾ ᴿᴬᵂ</display-name>
@@ -13075,1308 +13073,1308 @@
   <programme start="20261227224000 +0000" stop="20261227233500 +0000" channel="BNT1.bg">
     <title>Рецепта за култура</title>
     </programme>
-  <programme start="20261218134500 +0000" stop="20261218141500 +0000" channel="BNT2">
+  <programme start="20261218134500 +0000" stop="20261218141500 +0000" channel="bTV.bg">
     <title>10 години "На опера с БНТ 2"</title>
     <desc>/БНТ Пловдив/п/.</desc>
     </programme>
-  <programme start="20261218141500 +0000" stop="20261218151500 +0000" channel="BNT2">
+  <programme start="20261218141500 +0000" stop="20261218151500 +0000" channel="bTV.bg">
     <title>Моят плейлист</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261218151500 +0000" stop="20261218160000 +0000" channel="BNT2">
+  <programme start="20261218151500 +0000" stop="20261218160000 +0000" channel="bTV.bg">
     <title>Най-прочутите обири в историята с водещ Пиърс Броснан</title>
     <desc>документален филм /6 епизод/.</desc>
     </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="BNT2">
+  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="bTV.bg">
     <title>По света и у нас</title>
     </programme>
-  <programme start="20261218163000 +0000" stop="20261218171500 +0000" channel="BNT2">
+  <programme start="20261218163000 +0000" stop="20261218171500 +0000" channel="bTV.bg">
     <title>Нашето място България</title>
     <desc>актуално предаване за култура, традиции, ценности и памет /БНТ Варна/.</desc>
     </programme>
-  <programme start="20261218171500 +0000" stop="20261218175000 +0000" channel="BNT2">
+  <programme start="20261218171500 +0000" stop="20261218175000 +0000" channel="bTV.bg">
     <title>Натисни F1</title>
     <desc>образователна поредица за дигитална култура с водещ Никола Димитров – Nikicha1 /п/.</desc>
     </programme>
-  <programme start="20261218175000 +0000" stop="20261218180000 +0000" channel="BNT2">
+  <programme start="20261218175000 +0000" stop="20261218180000 +0000" channel="bTV.bg">
     <title>Лека нощ, деца!</title>
     <desc>Разкажи ми приказка.</desc>
     </programme>
-  <programme start="20261218180000 +0000" stop="20261218184500 +0000" channel="BNT2">
+  <programme start="20261218180000 +0000" stop="20261218184500 +0000" channel="bTV.bg">
     <title>С БНТ завинаги</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261218184500 +0000" stop="20261218190000 +0000" channel="BNT2">
+  <programme start="20261218184500 +0000" stop="20261218190000 +0000" channel="bTV.bg">
     <title>Защо България?</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261218190000 +0000" stop="20261218200000 +0000" channel="BNT2">
+  <programme start="20261218190000 +0000" stop="20261218200000 +0000" channel="bTV.bg">
     <title>Моят плейлист</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261218200000 +0000" stop="20261218210000 +0000" channel="BNT2">
+  <programme start="20261218200000 +0000" stop="20261218210000 +0000" channel="bTV.bg">
     <title>Последният печели</title>
     <desc>забавно-познавателно семейно куиз шоу /п/.</desc>
     </programme>
-  <programme start="20261218210000 +0000" stop="20261218213000 +0000" channel="BNT2">
+  <programme start="20261218210000 +0000" stop="20261218213000 +0000" channel="bTV.bg">
     <title>По света и у нас</title>
     </programme>
-  <programme start="20261218213000 +0000" stop="20261218223000 +0000" channel="BNT2">
+  <programme start="20261218213000 +0000" stop="20261218223000 +0000" channel="bTV.bg">
     <title>История.bg</title>
     </programme>
-  <programme start="20261218223000 +0000" stop="20261218233000 +0000" channel="BNT2">
+  <programme start="20261218223000 +0000" stop="20261218233000 +0000" channel="bTV.bg">
     <title>Убийствени тропици</title>
     <desc>сериен тв филм /17 епизод/ (12).</desc>
     </programme>
-  <programme start="20261218233000 +0000" stop="20261219000000 +0000" channel="BNT2">
+  <programme start="20261218233000 +0000" stop="20261219000000 +0000" channel="bTV.bg">
     <title>По света и у нас</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261219000000 +0000" stop="20261219004500 +0000" channel="BNT2">
+  <programme start="20261219000000 +0000" stop="20261219004500 +0000" channel="bTV.bg">
     <title>Нашето място България</title>
     <desc>актуално предаване за култура, традиции, ценности и памет /БНТ Варна/п/.</desc>
     </programme>
-  <programme start="20261219004500 +0000" stop="20261219011500 +0000" channel="BNT2">
+  <programme start="20261219004500 +0000" stop="20261219011500 +0000" channel="bTV.bg">
     <title>Натисни F1</title>
     <desc>образователна поредица за дигитална култура с водещ Никола Димитров – Nikicha1 /п/.</desc>
     </programme>
-  <programme start="20261219011500 +0000" stop="20261219013000 +0000" channel="BNT2">
+  <programme start="20261219011500 +0000" stop="20261219013000 +0000" channel="bTV.bg">
     <title>Светът на жестовете</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261219013000 +0000" stop="20261219020000 +0000" channel="BNT2">
+  <programme start="20261219013000 +0000" stop="20261219020000 +0000" channel="bTV.bg">
     <title>Култура.БГ</title>
     <desc>предаване за култура с Димитър Стоянович /п/.</desc>
     </programme>
-  <programme start="20261219020000 +0000" stop="20261219023000 +0000" channel="BNT2">
+  <programme start="20261219020000 +0000" stop="20261219023000 +0000" channel="bTV.bg">
     <title>Библиотеката</title>
     </programme>
-  <programme start="20261219023000 +0000" stop="20261219030000 +0000" channel="BNT2">
+  <programme start="20261219023000 +0000" stop="20261219030000 +0000" channel="bTV.bg">
     <title>10 години "На опера с БНТ 2"</title>
     <desc>/БНТ Пловдив/п/.</desc>
     </programme>
-  <programme start="20261219030000 +0000" stop="20261219040000 +0000" channel="BNT2">
+  <programme start="20261219030000 +0000" stop="20261219040000 +0000" channel="bTV.bg">
     <title>Последният печели</title>
     <desc>забавно-познавателно семейно куиз шоу /п/.</desc>
     </programme>
-  <programme start="20261219040000 +0000" stop="20261219050000 +0000" channel="BNT2">
+  <programme start="20261219040000 +0000" stop="20261219050000 +0000" channel="bTV.bg">
     <title>Рецепта за култура</title>
     <desc>токшоу с Юрий Дачев /п/.</desc>
     </programme>
-  <programme start="20261219050000 +0000" stop="20261219053000 +0000" channel="BNT2">
+  <programme start="20261219050000 +0000" stop="20261219053000 +0000" channel="bTV.bg">
     <title>Арт стрийм</title>
     <desc>/БНТ Пловдив/п/.</desc>
     </programme>
-  <programme start="20261219053000 +0000" stop="20261219060000 +0000" channel="BNT2">
+  <programme start="20261219053000 +0000" stop="20261219060000 +0000" channel="bTV.bg">
     <title>Проект: Живот</title>
     <desc>образователно предване за здраве, психология и модерно родителство.</desc>
     </programme>
-  <programme start="20261219060000 +0000" stop="20261219070000 +0000" channel="BNT2">
+  <programme start="20261219060000 +0000" stop="20261219070000 +0000" channel="bTV.bg">
     <title>Отблизо</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261219070000 +0000" stop="20261219073000 +0000" channel="BNT2">
+  <programme start="20261219070000 +0000" stop="20261219073000 +0000" channel="bTV.bg">
     <title>Зигзаг.БГ тийн</title>
     <desc>детска музикална поредица.</desc>
     </programme>
-  <programme start="20261219073000 +0000" stop="20261219080000 +0000" channel="BNT2">
+  <programme start="20261219073000 +0000" stop="20261219080000 +0000" channel="bTV.bg">
     <title>Уча, зная и играя</title>
     <desc>детско шоу.</desc>
     </programme>
-  <programme start="20261219080000 +0000" stop="20261219090000 +0000" channel="BNT2">
+  <programme start="20261219080000 +0000" stop="20261219090000 +0000" channel="bTV.bg">
     <title>Постой, почекай, сънчице</title>
     <desc>концерт-спектакъл /2 част/.</desc>
     </programme>
-  <programme start="20261219090000 +0000" stop="20261219093000 +0000" channel="BNT2">
+  <programme start="20261219090000 +0000" stop="20261219093000 +0000" channel="bTV.bg">
     <title>Опитай света... с Ханес</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261219093000 +0000" stop="20261219100000 +0000" channel="BNT2">
+  <programme start="20261219093000 +0000" stop="20261219100000 +0000" channel="bTV.bg">
     <title>Време за губене</title>
     <desc>/БНТ Пловдив/.</desc>
     </programme>
-  <programme start="20261219100000 +0000" stop="20261219103000 +0000" channel="BNT2">
+  <programme start="20261219100000 +0000" stop="20261219103000 +0000" channel="bTV.bg">
     <title>По света и у нас</title>
     </programme>
-  <programme start="20261219103000 +0000" stop="20261219104500 +0000" channel="BNT2">
+  <programme start="20261219103000 +0000" stop="20261219104500 +0000" channel="bTV.bg">
     <title>Регионални новини</title>
     </programme>
-  <programme start="20261219104500 +0000" stop="20261219110000 +0000" channel="BNT2">
+  <programme start="20261219104500 +0000" stop="20261219110000 +0000" channel="bTV.bg">
     <title>Олтарите на България</title>
     <desc>/БНТ София/п/.</desc>
     </programme>
-  <programme start="20261219110000 +0000" stop="20261219120000 +0000" channel="BNT2">
+  <programme start="20261219110000 +0000" stop="20261219120000 +0000" channel="bTV.bg">
     <title>Рецепта за култура</title>
     <desc>токшоу с Юрий Дачев.</desc>
     </programme>
-  <programme start="20261219120000 +0000" stop="20261219124500 +0000" channel="BNT2">
+  <programme start="20261219120000 +0000" stop="20261219124500 +0000" channel="bTV.bg">
     <title>С БНТ завинаги</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261219124500 +0000" stop="20261219131500 +0000" channel="BNT2">
+  <programme start="20261219124500 +0000" stop="20261219131500 +0000" channel="bTV.bg">
     <title>От първия ред</title>
     <desc>предаване за спектаклите и събитията в Софийската национална опера и балет.</desc>
     </programme>
-  <programme start="20261219131500 +0000" stop="20261219141500 +0000" channel="BNT2">
+  <programme start="20261219131500 +0000" stop="20261219141500 +0000" channel="bTV.bg">
     <title>Малки истории</title>
     </programme>
-  <programme start="20261219141500 +0000" stop="20261219151500 +0000" channel="BNT2">
+  <programme start="20261219141500 +0000" stop="20261219151500 +0000" channel="bTV.bg">
     <title>Колекция "Stradivarius"</title>
     <desc>концерт на Албена Данаилова и оркестър Cantus Firmus. /2026 г./.</desc>
     </programme>
-  <programme start="20261219151500 +0000" stop="20261219154500 +0000" channel="BNT2">
+  <programme start="20261219151500 +0000" stop="20261219154500 +0000" channel="bTV.bg">
     <title>Туризъм.бг</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261219154500 +0000" stop="20261219161500 +0000" channel="BNT2">
+  <programme start="20261219154500 +0000" stop="20261219161500 +0000" channel="bTV.bg">
     <title>Домът на вярата</title>
     </programme>
-  <programme start="20261219161500 +0000" stop="20261219164500 +0000" channel="BNT2">
+  <programme start="20261219161500 +0000" stop="20261219164500 +0000" channel="bTV.bg">
     <title>Вечната музика</title>
     </programme>
-  <programme start="20261219164500 +0000" stop="20261219175000 +0000" channel="BNT2">
+  <programme start="20261219164500 +0000" stop="20261219175000 +0000" channel="bTV.bg">
     <title>Иде нашенската музика</title>
     </programme>
-  <programme start="20261219175000 +0000" stop="20261219180000 +0000" channel="BNT2">
+  <programme start="20261219175000 +0000" stop="20261219180000 +0000" channel="bTV.bg">
     <title>Лека нощ, деца!</title>
     <desc>Блуи /сериен анимационен филм/.</desc>
     </programme>
-  <programme start="20261219180000 +0000" stop="20261219193000 +0000" channel="BNT2">
+  <programme start="20261219180000 +0000" stop="20261219193000 +0000" channel="bTV.bg">
     <title>Специалист по всичко</title>
     <desc>игрален филм /1962 г./, режисьор Петър Василев-Милевин, в ролите: Апостол Карамитев, Георги Калоянчев, Гинка Станчева, Катя Чукова, Андрей Чапразов, Ирина Тасева, Стоянка Мутафова и др.</desc>
     </programme>
-  <programme start="20261219193000 +0000" stop="20261219200000 +0000" channel="BNT2">
+  <programme start="20261219193000 +0000" stop="20261219200000 +0000" channel="bTV.bg">
     <title>В ритъма на града</title>
     </programme>
-  <programme start="20261219200000 +0000" stop="20261219210000 +0000" channel="BNT2">
+  <programme start="20261219200000 +0000" stop="20261219210000 +0000" channel="bTV.bg">
     <title>История.bg</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261219210000 +0000" stop="20261219211500 +0000" channel="BNT2">
+  <programme start="20261219210000 +0000" stop="20261219211500 +0000" channel="bTV.bg">
     <title>По света и у нас</title>
     </programme>
-  <programme start="20261219211500 +0000" stop="20261219213000 +0000" channel="BNT2">
+  <programme start="20261219211500 +0000" stop="20261219213000 +0000" channel="bTV.bg">
     <title>Регионални новини</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261219213000 +0000" stop="20261219233000 +0000" channel="BNT2">
+  <programme start="20261219213000 +0000" stop="20261219233000 +0000" channel="bTV.bg">
     <title>Доносник</title>
     <desc>игрален филм /копродукция, 2013 г./, режисьор Рик Роман Уо, в ролите: Дуейн Джонсън, Бари Пепър, Джон Бърнтал и др. (14).</desc>
     </programme>
-  <programme start="20261219233000 +0000" stop="20261219234500 +0000" channel="BNT2">
+  <programme start="20261219233000 +0000" stop="20261219234500 +0000" channel="bTV.bg">
     <title>По света и у нас</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261219234500 +0000" stop="20261220000000 +0000" channel="BNT2">
+  <programme start="20261219234500 +0000" stop="20261220000000 +0000" channel="bTV.bg">
     <title>Регионални новини</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261220000000 +0000" stop="20261220010000 +0000" channel="BNT2">
+  <programme start="20261220000000 +0000" stop="20261220010000 +0000" channel="bTV.bg">
     <title>Религията днес</title>
     </programme>
-  <programme start="20261220010000 +0000" stop="20261220013000 +0000" channel="BNT2">
+  <programme start="20261220010000 +0000" stop="20261220013000 +0000" channel="bTV.bg">
     <title>Време за губене</title>
     <desc>/БНТ Пловдив/п/.</desc>
     </programme>
-  <programme start="20261220013000 +0000" stop="20261220032000 +0000" channel="BNT2">
+  <programme start="20261220013000 +0000" stop="20261220032000 +0000" channel="bTV.bg">
     <title>Доносник</title>
     <desc>игрален филм /п/ (14).</desc>
     </programme>
-  <programme start="20261220032000 +0000" stop="20261220033500 +0000" channel="BNT2">
+  <programme start="20261220032000 +0000" stop="20261220033500 +0000" channel="bTV.bg">
     <title>Край селската печка</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261220033500 +0000" stop="20261220040000 +0000" channel="BNT2">
+  <programme start="20261220033500 +0000" stop="20261220040000 +0000" channel="bTV.bg">
     <title>Опитай света... с Ханес</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261220040000 +0000" stop="20261220041500 +0000" channel="BNT2">
+  <programme start="20261220040000 +0000" stop="20261220041500 +0000" channel="bTV.bg">
     <title>Светът на жестовете</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261220041500 +0000" stop="20261220044500 +0000" channel="BNT2">
+  <programme start="20261220041500 +0000" stop="20261220044500 +0000" channel="bTV.bg">
     <title>Натисни F1</title>
     <desc>образователна поредица за дигитална култура с водещ Никола Димитров – Nikicha1 /п/.</desc>
     </programme>
-  <programme start="20261220044500 +0000" stop="20261220050000 +0000" channel="BNT2">
+  <programme start="20261220044500 +0000" stop="20261220050000 +0000" channel="bTV.bg">
     <title>Арт детектив</title>
     <desc>рубрика за лайфстайл и изкуство /п/.</desc>
     </programme>
-  <programme start="20261220050000 +0000" stop="20261220053000 +0000" channel="BNT2">
+  <programme start="20261220050000 +0000" stop="20261220053000 +0000" channel="bTV.bg">
     <title>Време за губене</title>
     <desc>/БНТ Пловдив/п/.</desc>
     </programme>
-  <programme start="20261220053000 +0000" stop="20261220054500 +0000" channel="BNT2">
+  <programme start="20261220053000 +0000" stop="20261220054500 +0000" channel="bTV.bg">
     <title>Олтарите на България</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261220054500 +0000" stop="20261220060000 +0000" channel="BNT2">
+  <programme start="20261220054500 +0000" stop="20261220060000 +0000" channel="bTV.bg">
     <title>Защо България?</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261220060000 +0000" stop="20261220070000 +0000" channel="BNT2">
+  <programme start="20261220060000 +0000" stop="20261220070000 +0000" channel="bTV.bg">
     <title>Религията днес</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261220070000 +0000" stop="20261220083000 +0000" channel="BNT2">
+  <programme start="20261220070000 +0000" stop="20261220083000 +0000" channel="bTV.bg">
     <title>Неделна литургия</title>
     <desc>пряко предаване от София.</desc>
     </programme>
-  <programme start="20261220083000 +0000" stop="20261220093000 +0000" channel="BNT2">
+  <programme start="20261220083000 +0000" stop="20261220093000 +0000" channel="bTV.bg">
     <title>Това го знам</title>
     <desc>детско куиз шоу /п/.</desc>
     </programme>
-  <programme start="20261220093000 +0000" stop="20261220100000 +0000" channel="BNT2">
+  <programme start="20261220093000 +0000" stop="20261220100000 +0000" channel="bTV.bg">
     <title>Туризъм.бг</title>
     </programme>
-  <programme start="20261220100000 +0000" stop="20261220103000 +0000" channel="BNT2">
+  <programme start="20261220100000 +0000" stop="20261220103000 +0000" channel="bTV.bg">
     <title>По света и у нас</title>
     </programme>
-  <programme start="20261220103000 +0000" stop="20261220104500 +0000" channel="BNT2">
+  <programme start="20261220103000 +0000" stop="20261220104500 +0000" channel="bTV.bg">
     <title>Регионални новини</title>
     </programme>
-  <programme start="20261220104500 +0000" stop="20261220110000 +0000" channel="BNT2">
+  <programme start="20261220104500 +0000" stop="20261220110000 +0000" channel="bTV.bg">
     <title>Чешити</title>
     </programme>
-  <programme start="20261220110000 +0000" stop="20261220113000 +0000" channel="BNT2">
+  <programme start="20261220110000 +0000" stop="20261220113000 +0000" channel="bTV.bg">
     <title>Библиотеката</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261220113000 +0000" stop="20261220114500 +0000" channel="BNT2">
+  <programme start="20261220113000 +0000" stop="20261220114500 +0000" channel="bTV.bg">
     <title>Арт детектив</title>
     <desc>рубрика за лайфстайл и изкуство.</desc>
     </programme>
-  <programme start="20261220114500 +0000" stop="20261220120000 +0000" channel="BNT2">
+  <programme start="20261220114500 +0000" stop="20261220120000 +0000" channel="bTV.bg">
     <title>Защо България?</title>
     <desc>/БНТ Пловдив/.</desc>
     </programme>
-  <programme start="20261220120000 +0000" stop="20261220124500 +0000" channel="BNT2">
+  <programme start="20261220120000 +0000" stop="20261220124500 +0000" channel="bTV.bg">
     <title>С БНТ завинаги</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261220124500 +0000" stop="20261220131500 +0000" channel="BNT2">
+  <programme start="20261220124500 +0000" stop="20261220131500 +0000" channel="bTV.bg">
     <title>Арт стрийм</title>
     <desc>/БНТ Пловдив/.</desc>
     </programme>
-  <programme start="20261220131500 +0000" stop="20261220141500 +0000" channel="BNT2">
+  <programme start="20261220131500 +0000" stop="20261220141500 +0000" channel="bTV.bg">
     <title>Моят плейлист</title>
     </programme>
-  <programme start="20261220141500 +0000" stop="20261220154000 +0000" channel="BNT2">
+  <programme start="20261220141500 +0000" stop="20261220154000 +0000" channel="bTV.bg">
     <title>Вестникар ли?</title>
     <desc>тв постановка /1970 г./, режисьор Асен Траянов, в ролите: Георги Калоянчев, Виолета Бахчеванова, Елена Кънева, Антон Радичев, Георги Парцалев, Георги Мамалев и др.</desc>
     </programme>
-  <programme start="20261220154000 +0000" stop="20261220163500 +0000" channel="BNT2">
+  <programme start="20261220154000 +0000" stop="20261220163500 +0000" channel="bTV.bg">
     <title>Иван Пейчев</title>
     <desc>един невероятен гладиатор. документален филм.</desc>
     </programme>
-  <programme start="20261220163500 +0000" stop="20261220165000 +0000" channel="BNT2">
+  <programme start="20261220163500 +0000" stop="20261220165000 +0000" channel="bTV.bg">
     <title>Олтарите на България</title>
     <desc>/БНТ София/п/.</desc>
     </programme>
-  <programme start="20261220165000 +0000" stop="20261220175000 +0000" channel="BNT2">
+  <programme start="20261220165000 +0000" stop="20261220175000 +0000" channel="bTV.bg">
     <title>Иде нашенската музика</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261220175000 +0000" stop="20261220180000 +0000" channel="BNT2">
+  <programme start="20261220175000 +0000" stop="20261220180000 +0000" channel="bTV.bg">
     <title>Лека нощ, деца!</title>
     <desc>Блуи /сериен анимационен филм/.</desc>
     </programme>
-  <programme start="20261220180000 +0000" stop="20261220193500 +0000" channel="BNT2">
+  <programme start="20261220180000 +0000" stop="20261220193500 +0000" channel="bTV.bg">
     <title>Голда</title>
     <desc>игрален филм /копродукция, 2022 г./, режисьор Гай Натив, в ролите: Хелън Мирън, Хенри Гудман, Камий Котен, Лиор Ашкенази и др.</desc>
     </programme>
-  <programme start="20261220193500 +0000" stop="20261220200000 +0000" channel="BNT2">
+  <programme start="20261220193500 +0000" stop="20261220200000 +0000" channel="bTV.bg">
     <title>В ритъма на града</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="BNT2">
+  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="bTV.bg">
     <title>Музика безкрай: Маргарита Хранова</title>
     </programme>
-  <programme start="20261220210000 +0000" stop="20261220211500 +0000" channel="BNT2">
+  <programme start="20261220210000 +0000" stop="20261220211500 +0000" channel="bTV.bg">
     <title>По света и у нас</title>
     </programme>
-  <programme start="20261220211500 +0000" stop="20261220213000 +0000" channel="BNT2">
+  <programme start="20261220211500 +0000" stop="20261220213000 +0000" channel="bTV.bg">
     <title>Регионални новини</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261220213000 +0000" stop="20261220230000 +0000" channel="BNT2">
+  <programme start="20261220213000 +0000" stop="20261220230000 +0000" channel="bTV.bg">
     <title>Непознат</title>
     <desc>игрален филм /САЩ, 2006 г./, режисьор Саймън Бранд, в ролите: Джим Кавийзъл, Грег Киниър, Джо Пантолиано, Бари Пепър и др. (12).</desc>
     </programme>
-  <programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="BNT2">
+  <programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="bTV.bg">
     <title>Туризъм.бг</title>
     </programme>
-  <programme start="20261220233000 +0000" stop="20261220234500 +0000" channel="BNT2">
+  <programme start="20261220233000 +0000" stop="20261220234500 +0000" channel="bTV.bg">
     <title>По света и у нас</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261220234500 +0000" stop="20261221000000 +0000" channel="BNT2">
+  <programme start="20261220234500 +0000" stop="20261221000000 +0000" channel="bTV.bg">
     <title>Регионални новини</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261221000000 +0000" stop="20261221003000 +0000" channel="BNT2">
+  <programme start="20261221000000 +0000" stop="20261221003000 +0000" channel="bTV.bg">
     <title>Домът на вярата</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261221003000 +0000" stop="20261221010000 +0000" channel="BNT2">
+  <programme start="20261221003000 +0000" stop="20261221010000 +0000" channel="bTV.bg">
     <title>Арт стрийм</title>
     <desc>/БНТ Пловдив/п/.</desc>
     </programme>
-  <programme start="20261221010000 +0000" stop="20261221020000 +0000" channel="BNT2">
+  <programme start="20261221010000 +0000" stop="20261221020000 +0000" channel="bTV.bg">
     <title>Моят плейлист</title>
     </programme>
-  <programme start="20261221020000 +0000" stop="20261221030000 +0000" channel="BNT2">
+  <programme start="20261221020000 +0000" stop="20261221030000 +0000" channel="bTV.bg">
     <title>Рецепта за култура</title>
     <desc>токшоу с Юрий Дачев /п/.</desc>
     </programme>
-  <programme start="20261221030000 +0000" stop="20261221033000 +0000" channel="BNT2">
+  <programme start="20261221030000 +0000" stop="20261221033000 +0000" channel="bTV.bg">
     <title>Вечната музика</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261221033000 +0000" stop="20261221040000 +0000" channel="BNT2">
+  <programme start="20261221033000 +0000" stop="20261221040000 +0000" channel="bTV.bg">
     <title>Българското село</title>
     </programme>
-  <programme start="20261221040000 +0000" stop="20261221043500 +0000" channel="BNT2">
+  <programme start="20261221040000 +0000" stop="20261221043500 +0000" channel="bTV.bg">
     <title>Библиотеката</title>
     </programme>
-  <programme start="20261221043500 +0000" stop="20261221045000 +0000" channel="BNT2">
+  <programme start="20261221043500 +0000" stop="20261221045000 +0000" channel="bTV.bg">
     <title>Хора и пазари: Оман</title>
     <desc>документална поредица /11, последен епизод/п</desc>
     </programme>
-  <programme start="20261221045000 +0000" stop="20261221050500 +0000" channel="BNT2">
+  <programme start="20261221045000 +0000" stop="20261221050500 +0000" channel="bTV.bg">
     <title>Семейство Бакоши</title>
     <desc>документален филм /п</desc>
     </programme>
-  <programme start="20261221050500 +0000" stop="20261221053500 +0000" channel="BNT2">
+  <programme start="20261221050500 +0000" stop="20261221053500 +0000" channel="bTV.bg">
     <title>Уча, зная и играя</title>
     <desc>детско шоу /п</desc>
     </programme>
-  <programme start="20261221053500 +0000" stop="20261221055000 +0000" channel="BNT2">
+  <programme start="20261221053500 +0000" stop="20261221055000 +0000" channel="bTV.bg">
     <title>Чешити</title>
     </programme>
-  <programme start="20261221055000 +0000" stop="20261221070000 +0000" channel="BNT2">
+  <programme start="20261221055000 +0000" stop="20261221070000 +0000" channel="bTV.bg">
     <title>България в 60 минути с Мариана Векилска</title>
     </programme>
-  <programme start="20261221080000 +0000" stop="20261221083000 +0000" channel="BNT2">
+  <programme start="20261221080000 +0000" stop="20261221083000 +0000" channel="bTV.bg">
     <title>Тихо, куклите играят</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261221083000 +0000" stop="20261221090000 +0000" channel="BNT2">
+  <programme start="20261221083000 +0000" stop="20261221090000 +0000" channel="bTV.bg">
     <title>Знание.БГ</title>
     <desc>образователно предаване /БНТ Пловдив/.</desc>
     </programme>
-  <programme start="20261221090000 +0000" stop="20261221093000 +0000" channel="BNT2">
+  <programme start="20261221090000 +0000" stop="20261221093000 +0000" channel="bTV.bg">
     <title>Туризъм.бг</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261221093000 +0000" stop="20261221100000 +0000" channel="BNT2">
+  <programme start="20261221093000 +0000" stop="20261221100000 +0000" channel="bTV.bg">
     <title>Българското село</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261221100000 +0000" stop="20261221103000 +0000" channel="BNT2">
+  <programme start="20261221100000 +0000" stop="20261221103000 +0000" channel="bTV.bg">
     <title>По света и у нас</title>
     </programme>
-  <programme start="20261221103000 +0000" stop="20261221111500 +0000" channel="BNT2">
+  <programme start="20261221103000 +0000" stop="20261221111500 +0000" channel="bTV.bg">
     <title>Бразди</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261221111500 +0000" stop="20261221113000 +0000" channel="BNT2">
+  <programme start="20261221111500 +0000" stop="20261221113000 +0000" channel="bTV.bg">
     <title>Малки истории</title>
     </programme>
-  <programme start="20261221113000 +0000" stop="20261221114500 +0000" channel="BNT2">
+  <programme start="20261221113000 +0000" stop="20261221114500 +0000" channel="bTV.bg">
     <title>Силата на изкуството</title>
     <desc>креативност за промяна. документална поредица /1 епизод/.</desc>
     </programme>
-  <programme start="20261221114500 +0000" stop="20261221120000 +0000" channel="BNT2">
+  <programme start="20261221114500 +0000" stop="20261221120000 +0000" channel="bTV.bg">
     <title>Устойчивост</title>
     <desc>истории на хора, които правят промяната. документална поредица /1 епизод/.</desc>
     </programme>
-  <programme start="20261221120000 +0000" stop="20261221130000 +0000" channel="BNT2">
+  <programme start="20261221120000 +0000" stop="20261221130000 +0000" channel="bTV.bg">
     <title>Култура.БГ</title>
     <desc>предаване за култура с Димитър Стоянович.</desc>
     </programme>
-  <programme start="20261221130000 +0000" stop="20261221134500 +0000" channel="BNT2">
+  <programme start="20261221130000 +0000" stop="20261221134500 +0000" channel="bTV.bg">
     <title>Нашето място България</title>
     <desc>актуално предаване за култура, традиции, ценности и памет /БНТ Варна/п/.</desc>
     </programme>
-  <programme start="20261221134500 +0000" stop="20261221141500 +0000" channel="BNT2">
+  <programme start="20261221134500 +0000" stop="20261221141500 +0000" channel="bTV.bg">
     <title>Проект: Живот</title>
     <desc>образователно предване за здраве, психология и модерно родителство.</desc>
     </programme>
-  <programme start="20261221141500 +0000" stop="20261221151500 +0000" channel="BNT2">
+  <programme start="20261221141500 +0000" stop="20261221151500 +0000" channel="bTV.bg">
     <title>Моят плейлист</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261221151500 +0000" stop="20261221153000 +0000" channel="BNT2">
+  <programme start="20261221151500 +0000" stop="20261221153000 +0000" channel="bTV.bg">
     <title>Чешити</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261221153000 +0000" stop="20261221160000 +0000" channel="BNT2">
+  <programme start="20261221153000 +0000" stop="20261221160000 +0000" channel="bTV.bg">
     <title>Библиотеката</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261221160000 +0000" stop="20261221163000 +0000" channel="BNT2">
+  <programme start="20261221160000 +0000" stop="20261221163000 +0000" channel="bTV.bg">
     <title>По света и у нас</title>
     </programme>
-  <programme start="20261221163000 +0000" stop="20261221171500 +0000" channel="BNT2">
+  <programme start="20261221163000 +0000" stop="20261221171500 +0000" channel="bTV.bg">
     <title>Нашето място България</title>
     <desc>актуално предаване за култура, традиции, ценности и памет /БНТ Благоевград/.</desc>
     </programme>
-  <programme start="20261221171500 +0000" stop="20261221175000 +0000" channel="BNT2">
+  <programme start="20261221171500 +0000" stop="20261221175000 +0000" channel="bTV.bg">
     <title>Знание.БГ</title>
     <desc>образователно предаване /БНТ Пловдив/п/.</desc>
     </programme>
-  <programme start="20261221175000 +0000" stop="20261221180000 +0000" channel="BNT2">
+  <programme start="20261221175000 +0000" stop="20261221180000 +0000" channel="bTV.bg">
     <title>Лека нощ, деца!</title>
     <desc>Разкажи ми приказка.</desc>
     </programme>
-  <programme start="20261221180000 +0000" stop="20261221200000 +0000" channel="BNT2">
+  <programme start="20261221180000 +0000" stop="20261221200000 +0000" channel="bTV.bg">
     <title>Кичка Бодурова</title>
     <desc>50 години на сцена. концерт с участието на: Диогенис, група "Мистик", Дани Милев бенд и др.</desc>
     </programme>
-  <programme start="20261221200000 +0000" stop="20261221210000 +0000" channel="BNT2">
+  <programme start="20261221200000 +0000" stop="20261221210000 +0000" channel="bTV.bg">
     <title>Последният печели</title>
     <desc>забавно-познавателно семейно куиз шоу /п/.</desc>
     </programme>
-  <programme start="20261221210000 +0000" stop="20261221213000 +0000" channel="BNT2">
+  <programme start="20261221210000 +0000" stop="20261221213000 +0000" channel="bTV.bg">
     <title>По света и у нас</title>
     </programme>
-  <programme start="20261221213000 +0000" stop="20261221223000 +0000" channel="BNT2">
+  <programme start="20261221213000 +0000" stop="20261221223000 +0000" channel="bTV.bg">
     <title>Моят плейлист</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261221223000 +0000" stop="20261221233000 +0000" channel="BNT2">
+  <programme start="20261221223000 +0000" stop="20261221233000 +0000" channel="bTV.bg">
     <title>Убийствени тропици</title>
     <desc>сериен тв филм /18 епизод/ (12).</desc>
     </programme>
-  <programme start="20261221233000 +0000" stop="20261222000000 +0000" channel="BNT2">
+  <programme start="20261221233000 +0000" stop="20261222000000 +0000" channel="bTV.bg">
     <title>По света и у нас</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261222000000 +0000" stop="20261222004500 +0000" channel="BNT2">
+  <programme start="20261222000000 +0000" stop="20261222004500 +0000" channel="bTV.bg">
     <title>Нашето място България</title>
     <desc>актуално предаване за култура, традиции, ценности и памет /БНТ Благоевград/п/.</desc>
     </programme>
-  <programme start="20261222004500 +0000" stop="20261222011500 +0000" channel="BNT2">
+  <programme start="20261222004500 +0000" stop="20261222011500 +0000" channel="bTV.bg">
     <title>Знание.БГ</title>
     <desc>образователно предаване /БНТ Пловдив/п/.</desc>
     </programme>
-  <programme start="20261222011500 +0000" stop="20261222013000 +0000" channel="BNT2">
+  <programme start="20261222011500 +0000" stop="20261222013000 +0000" channel="bTV.bg">
     <title>Арт детектив</title>
     <desc>рубрика за лайфстайл и изкуство /п/.</desc>
     </programme>
-  <programme start="20261222013000 +0000" stop="20261222023000 +0000" channel="BNT2">
+  <programme start="20261222013000 +0000" stop="20261222023000 +0000" channel="bTV.bg">
     <title>Култура.БГ</title>
     <desc>предаване за култура с Димитър Стоянович /п/.</desc>
     </programme>
-  <programme start="20261222023000 +0000" stop="20261222030000 +0000" channel="BNT2">
+  <programme start="20261222023000 +0000" stop="20261222030000 +0000" channel="bTV.bg">
     <title>Вечната музика</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261222030000 +0000" stop="20261222040000 +0000" channel="BNT2">
+  <programme start="20261222030000 +0000" stop="20261222040000 +0000" channel="bTV.bg">
     <title>Последният печели</title>
     <desc>забавно-познавателно семейно куиз шоу /п/.</desc>
     </programme>
-  <programme start="20261222040000 +0000" stop="20261222043500 +0000" channel="BNT2">
+  <programme start="20261222040000 +0000" stop="20261222043500 +0000" channel="bTV.bg">
     <title>Знание.БГ</title>
     <desc>образователно предаване /БНТ Пловдив/п/.</desc>
     </programme>
-  <programme start="20261222043500 +0000" stop="20261222045000 +0000" channel="BNT2">
+  <programme start="20261222043500 +0000" stop="20261222045000 +0000" channel="bTV.bg">
     <title>Силата на изкуството</title>
     <desc>креативност за промяна. документална поредица /1 епизод/п/.</desc>
     </programme>
-  <programme start="20261222045000 +0000" stop="20261222050500 +0000" channel="BNT2">
+  <programme start="20261222045000 +0000" stop="20261222050500 +0000" channel="bTV.bg">
     <title>Устойчивост</title>
     <desc>истории на хора, които правят промяната. документална поредица /1 епизод/п/.</desc>
     </programme>
-  <programme start="20261222050500 +0000" stop="20261222053500 +0000" channel="BNT2">
+  <programme start="20261222050500 +0000" stop="20261222053500 +0000" channel="bTV.bg">
     <title>Уча, зная и играя</title>
     <desc>детско шоу /п/.</desc>
     </programme>
-  <programme start="20261222053500 +0000" stop="20261222055000 +0000" channel="BNT2">
+  <programme start="20261222053500 +0000" stop="20261222055000 +0000" channel="bTV.bg">
     <title>Чешити</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261222055000 +0000" stop="20261222070000 +0000" channel="BNT2">
+  <programme start="20261222055000 +0000" stop="20261222070000 +0000" channel="bTV.bg">
     <title>България в 60 минути с Мариана Векилска</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261222070000 +0000" stop="20261222073000 +0000" channel="BNT2">
+  <programme start="20261222070000 +0000" stop="20261222073000 +0000" channel="bTV.bg">
     <title>Бързо, лесно, вкусно</title>
     </programme>
-  <programme start="20261222073000 +0000" stop="20261222075500 +0000" channel="BNT2">
+  <programme start="20261222073000 +0000" stop="20261222075500 +0000" channel="bTV.bg">
     <title>Пес патрул 1</title>
     <desc>сериен анимационен филм.</desc>
     </programme>
-  <programme start="20261222075500 +0000" stop="20261222081500 +0000" channel="BNT2">
+  <programme start="20261222075500 +0000" stop="20261222081500 +0000" channel="bTV.bg">
     <title>Костенурките нинджа</title>
     <desc>нова мутация 4. анимационен филм.</desc>
     </programme>
-  <programme start="20261222081500 +0000" stop="20261222083000 +0000" channel="BNT2">
+  <programme start="20261222081500 +0000" stop="20261222083000 +0000" channel="bTV.bg">
     <title>Разкажи ми приказка</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261222083000 +0000" stop="20261222090000 +0000" channel="BNT2">
+  <programme start="20261222083000 +0000" stop="20261222090000 +0000" channel="bTV.bg">
     <title>Знание.БГ</title>
     <desc>образователно предаване /БНТ Варна/.</desc>
     </programme>
-  <programme start="20261222090000 +0000" stop="20261222093000 +0000" channel="BNT2">
+  <programme start="20261222090000 +0000" stop="20261222093000 +0000" channel="bTV.bg">
     <title>Туризъм.бг</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261222093000 +0000" stop="20261222100000 +0000" channel="BNT2">
+  <programme start="20261222093000 +0000" stop="20261222100000 +0000" channel="bTV.bg">
     <title>Българското село</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261222100000 +0000" stop="20261222103000 +0000" channel="BNT2">
+  <programme start="20261222100000 +0000" stop="20261222103000 +0000" channel="bTV.bg">
     <title>По света и у нас</title>
     </programme>
-  <programme start="20261222103000 +0000" stop="20261222113000 +0000" channel="BNT2">
+  <programme start="20261222103000 +0000" stop="20261222113000 +0000" channel="bTV.bg">
     <title>Иде нашенската музика</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261222113000 +0000" stop="20261222114500 +0000" channel="BNT2">
+  <programme start="20261222113000 +0000" stop="20261222114500 +0000" channel="bTV.bg">
     <title>Силата на изкуството</title>
     <desc>креативност за промяна. документална поредица /2 епизод/.</desc>
     </programme>
-  <programme start="20261222114500 +0000" stop="20261222120000 +0000" channel="BNT2">
+  <programme start="20261222114500 +0000" stop="20261222120000 +0000" channel="bTV.bg">
     <title>Устойчивост</title>
     <desc>истории на хора, които правят промяната. документална поредица /2 епизод/.</desc>
     </programme>
-  <programme start="20261222120000 +0000" stop="20261222130000 +0000" channel="BNT2">
+  <programme start="20261222120000 +0000" stop="20261222130000 +0000" channel="bTV.bg">
     <title>Култура.БГ</title>
     <desc>предаване за култура с Димитър Стоянович.</desc>
     </programme>
-  <programme start="20261222130000 +0000" stop="20261222134500 +0000" channel="BNT2">
+  <programme start="20261222130000 +0000" stop="20261222134500 +0000" channel="bTV.bg">
     <title>Нашето място България</title>
     <desc>актуално предаване за култура, традиции, ценности и памет /БНТ Благоевград/п/.</desc>
     </programme>
-  <programme start="20261222134500 +0000" stop="20261222141500 +0000" channel="BNT2">
+  <programme start="20261222134500 +0000" stop="20261222141500 +0000" channel="bTV.bg">
     <title>Време за губене</title>
     <desc>/БНТ Пловдив/п/.</desc>
     </programme>
-  <programme start="20261222141500 +0000" stop="20261222151500 +0000" channel="BNT2">
+  <programme start="20261222141500 +0000" stop="20261222151500 +0000" channel="bTV.bg">
     <title>Моят плейлист</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261222151500 +0000" stop="20261222160000 +0000" channel="BNT2">
+  <programme start="20261222151500 +0000" stop="20261222160000 +0000" channel="bTV.bg">
     <title>Най-прочутите обири в историята с водещ Пиърс Броснан</title>
     <desc>документален филм /7 епизод/.</desc>
     </programme>
-  <programme start="20261222160000 +0000" stop="20261222163000 +0000" channel="BNT2">
+  <programme start="20261222160000 +0000" stop="20261222163000 +0000" channel="bTV.bg">
     <title>По света и у нас</title>
     </programme>
-  <programme start="20261222163000 +0000" stop="20261222171500 +0000" channel="BNT2">
+  <programme start="20261222163000 +0000" stop="20261222171500 +0000" channel="bTV.bg">
     <title>Нашето място България</title>
     <desc>актуално предаване за култура, традиции, ценности и памет /БНТ Русе/.</desc>
     </programme>
-  <programme start="20261222171500 +0000" stop="20261222175000 +0000" channel="BNT2">
+  <programme start="20261222171500 +0000" stop="20261222175000 +0000" channel="bTV.bg">
     <title>Знание.БГ</title>
     <desc>образователно предаване /БНТ Варна/п/.</desc>
     </programme>
-  <programme start="20261222175000 +0000" stop="20261222180000 +0000" channel="BNT2">
+  <programme start="20261222175000 +0000" stop="20261222180000 +0000" channel="bTV.bg">
     <title>Лека нощ, деца!</title>
     <desc>Разкажи ми приказка.</desc>
     </programme>
-  <programme start="20261222180000 +0000" stop="20261222194500 +0000" channel="BNT2">
+  <programme start="20261222180000 +0000" stop="20261222194500 +0000" channel="bTV.bg">
     <title>Елате ни на гости, на рожден ден</title>
     <desc>концерт на дует "Ритон" /2024 г./, режисьор Станислав Терзиев.</desc>
     </programme>
-  <programme start="20261222194500 +0000" stop="20261222200000 +0000" channel="BNT2">
+  <programme start="20261222194500 +0000" stop="20261222200000 +0000" channel="bTV.bg">
     <title>Чешити</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261222200000 +0000" stop="20261222210000 +0000" channel="BNT2">
+  <programme start="20261222200000 +0000" stop="20261222210000 +0000" channel="bTV.bg">
     <title>Последният печели</title>
     <desc>забавно-познавателно семейно куиз шоу /п/.</desc>
     </programme>
-  <programme start="20261222210000 +0000" stop="20261222213000 +0000" channel="BNT2">
+  <programme start="20261222210000 +0000" stop="20261222213000 +0000" channel="bTV.bg">
     <title>По света и у нас</title>
     </programme>
-  <programme start="20261222213000 +0000" stop="20261222223000 +0000" channel="BNT2">
+  <programme start="20261222213000 +0000" stop="20261222223000 +0000" channel="bTV.bg">
     <title>Моят плейлист</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261222223000 +0000" stop="20261222233000 +0000" channel="BNT2">
+  <programme start="20261222223000 +0000" stop="20261222233000 +0000" channel="bTV.bg">
     <title>Убийствени тропици</title>
     <desc>сериен тв филм /19 епизод/ (12).</desc>
     </programme>
-  <programme start="20261222233000 +0000" stop="20261223000000 +0000" channel="BNT2">
+  <programme start="20261222233000 +0000" stop="20261223000000 +0000" channel="bTV.bg">
     <title>По света и у нас</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261223000000 +0000" stop="20261223004500 +0000" channel="BNT2">
+  <programme start="20261223000000 +0000" stop="20261223004500 +0000" channel="bTV.bg">
     <title>Нашето място България</title>
     <desc>актуално предаване за култура, традиции, ценности и памет /БНТ Русе/п/.</desc>
     </programme>
-  <programme start="20261223004500 +0000" stop="20261223011500 +0000" channel="BNT2">
+  <programme start="20261223004500 +0000" stop="20261223011500 +0000" channel="bTV.bg">
     <title>Знание.БГ</title>
     <desc>образователно предаване /БНТ Варна/п/.</desc>
     </programme>
-  <programme start="20261223011500 +0000" stop="20261223013000 +0000" channel="BNT2">
+  <programme start="20261223011500 +0000" stop="20261223013000 +0000" channel="bTV.bg">
     <title>Арт детектив</title>
     <desc>рубрика за лайфстайл и изкуство /п/.</desc>
     </programme>
-  <programme start="20261223013000 +0000" stop="20261223023000 +0000" channel="BNT2">
+  <programme start="20261223013000 +0000" stop="20261223023000 +0000" channel="bTV.bg">
     <title>Култура.БГ</title>
     <desc>предаване за култура с Димитър Стоянович /п/.</desc>
     </programme>
-  <programme start="20261223023000 +0000" stop="20261223030000 +0000" channel="BNT2">
+  <programme start="20261223023000 +0000" stop="20261223030000 +0000" channel="bTV.bg">
     <title>Библиотеката</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261223030000 +0000" stop="20261223040000 +0000" channel="BNT2">
+  <programme start="20261223030000 +0000" stop="20261223040000 +0000" channel="bTV.bg">
     <title>Последният печели</title>
     <desc>забавно-познавателно семейно куиз шоу /п/.</desc>
     </programme>
-  <programme start="20261223040000 +0000" stop="20261223043500 +0000" channel="BNT2">
+  <programme start="20261223040000 +0000" stop="20261223043500 +0000" channel="bTV.bg">
     <title>Знание.БГ</title>
     <desc>образователно предаване /БНТ Варна/п/.</desc>
     </programme>
-  <programme start="20261223043500 +0000" stop="20261223045000 +0000" channel="BNT2">
+  <programme start="20261223043500 +0000" stop="20261223045000 +0000" channel="bTV.bg">
     <title>Силата на изкуството</title>
     <desc>креативност за промяна. документална поредица /2 епизод/п/.</desc>
     </programme>
-  <programme start="20261223045000 +0000" stop="20261223050500 +0000" channel="BNT2">
+  <programme start="20261223045000 +0000" stop="20261223050500 +0000" channel="bTV.bg">
     <title>Устойчивост</title>
     <desc>истории на хора, които правят промяната. документална поредица /2 епизод/п/.</desc>
     </programme>
-  <programme start="20261223050500 +0000" stop="20261223053500 +0000" channel="BNT2">
+  <programme start="20261223050500 +0000" stop="20261223053500 +0000" channel="bTV.bg">
     <title>Уча, зная и играя</title>
     <desc>детско шоу /п/.</desc>
     </programme>
-  <programme start="20261223053500 +0000" stop="20261223055000 +0000" channel="BNT2">
+  <programme start="20261223053500 +0000" stop="20261223055000 +0000" channel="bTV.bg">
     <title>Чешити</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261223055000 +0000" stop="20261223070000 +0000" channel="BNT2">
+  <programme start="20261223055000 +0000" stop="20261223070000 +0000" channel="bTV.bg">
     <title>България в 60 минути с Мариана Векилска</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261223070000 +0000" stop="20261223073000 +0000" channel="BNT2">
+  <programme start="20261223070000 +0000" stop="20261223073000 +0000" channel="bTV.bg">
     <title>Бързо, лесно, вкусно</title>
     </programme>
-  <programme start="20261223073000 +0000" stop="20261223075500 +0000" channel="BNT2">
+  <programme start="20261223073000 +0000" stop="20261223075500 +0000" channel="bTV.bg">
     <title>Пес патрул 1</title>
     <desc>сериен анимационен филм.</desc>
     </programme>
-  <programme start="20261223075500 +0000" stop="20261223081500 +0000" channel="BNT2">
+  <programme start="20261223075500 +0000" stop="20261223081500 +0000" channel="bTV.bg">
     <title>Костенурките нинджа</title>
     <desc>нова мутация 4. анимационен филм.</desc>
     </programme>
-  <programme start="20261223081500 +0000" stop="20261223083000 +0000" channel="BNT2">
+  <programme start="20261223081500 +0000" stop="20261223083000 +0000" channel="bTV.bg">
     <title>Разкажи ми приказка</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261223083000 +0000" stop="20261223090000 +0000" channel="BNT2">
+  <programme start="20261223083000 +0000" stop="20261223090000 +0000" channel="bTV.bg">
     <title>Знание.БГ</title>
     <desc>образователно предаване /БНТ Русе/.</desc>
     </programme>
-  <programme start="20261223090000 +0000" stop="20261223093000 +0000" channel="BNT2">
+  <programme start="20261223090000 +0000" stop="20261223093000 +0000" channel="bTV.bg">
     <title>Туризъм.бг</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261223093000 +0000" stop="20261223100000 +0000" channel="BNT2">
+  <programme start="20261223093000 +0000" stop="20261223100000 +0000" channel="bTV.bg">
     <title>Българското село</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261223100000 +0000" stop="20261223103000 +0000" channel="BNT2">
+  <programme start="20261223100000 +0000" stop="20261223103000 +0000" channel="bTV.bg">
     <title>По света и у нас</title>
     </programme>
-  <programme start="20261223103000 +0000" stop="20261223113000 +0000" channel="BNT2">
+  <programme start="20261223103000 +0000" stop="20261223113000 +0000" channel="bTV.bg">
     <title>Иде нашенската музика</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261223113000 +0000" stop="20261223114500 +0000" channel="BNT2">
+  <programme start="20261223113000 +0000" stop="20261223114500 +0000" channel="bTV.bg">
     <title>Силата на изкуството</title>
     <desc>креативност за промяна. документална поредица /3 епизод/.</desc>
     </programme>
-  <programme start="20261223114500 +0000" stop="20261223120000 +0000" channel="BNT2">
+  <programme start="20261223114500 +0000" stop="20261223120000 +0000" channel="bTV.bg">
     <title>Устойчивост</title>
     <desc>истории на хора, които правят промяната. документална поредица /3 епизод/.</desc>
     </programme>
-  <programme start="20261223120000 +0000" stop="20261223130000 +0000" channel="BNT2">
+  <programme start="20261223120000 +0000" stop="20261223130000 +0000" channel="bTV.bg">
     <title>Култура.БГ</title>
     <desc>предаване за култура с Димитър Стоянович.</desc>
     </programme>
-  <programme start="20261223130000 +0000" stop="20261223134500 +0000" channel="BNT2">
+  <programme start="20261223130000 +0000" stop="20261223134500 +0000" channel="bTV.bg">
     <title>Нашето място България</title>
     <desc>актуално предаване за култура, традиции, ценности и памет /БНТ Русе/п/.</desc>
     </programme>
-  <programme start="20261223134500 +0000" stop="20261223141500 +0000" channel="BNT2">
+  <programme start="20261223134500 +0000" stop="20261223141500 +0000" channel="bTV.bg">
     <title>Българското село</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261223141500 +0000" stop="20261223151500 +0000" channel="BNT2">
+  <programme start="20261223141500 +0000" stop="20261223151500 +0000" channel="bTV.bg">
     <title>Моят плейлист</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261223151500 +0000" stop="20261223160000 +0000" channel="BNT2">
+  <programme start="20261223151500 +0000" stop="20261223160000 +0000" channel="bTV.bg">
     <title>Най-прочутите обири в историята с водещ Пиърс Броснан</title>
     <desc>документален филм /8 епизод/.</desc>
     </programme>
-  <programme start="20261223160000 +0000" stop="20261223163000 +0000" channel="BNT2">
+  <programme start="20261223160000 +0000" stop="20261223163000 +0000" channel="bTV.bg">
     <title>По света и у нас</title>
     </programme>
-  <programme start="20261223163000 +0000" stop="20261223171500 +0000" channel="BNT2">
+  <programme start="20261223163000 +0000" stop="20261223171500 +0000" channel="bTV.bg">
     <title>Нашето място България</title>
     <desc>актуално предаване за култура, традиции, ценности и памет /БНТ Варна/.</desc>
     </programme>
-  <programme start="20261223171500 +0000" stop="20261223175000 +0000" channel="BNT2">
+  <programme start="20261223171500 +0000" stop="20261223175000 +0000" channel="bTV.bg">
     <title>Знание.БГ</title>
     <desc>образователно предаване /БНТ Русе/п/.</desc>
     </programme>
-  <programme start="20261223175000 +0000" stop="20261223180000 +0000" channel="BNT2">
+  <programme start="20261223175000 +0000" stop="20261223180000 +0000" channel="bTV.bg">
     <title>Лека нощ, деца!</title>
     <desc>Разкажи ми приказка.</desc>
     </programme>
-  <programme start="20261223180000 +0000" stop="20261223193000 +0000" channel="BNT2">
+  <programme start="20261223180000 +0000" stop="20261223193000 +0000" channel="bTV.bg">
     <title>Обич и песен в Стария град</title>
     <desc>музикална програма.</desc>
     </programme>
-  <programme start="20261223193000 +0000" stop="20261223200000 +0000" channel="BNT2">
+  <programme start="20261223193000 +0000" stop="20261223200000 +0000" channel="bTV.bg">
     <title>В ритъма на града</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261223200000 +0000" stop="20261223210000 +0000" channel="BNT2">
+  <programme start="20261223200000 +0000" stop="20261223210000 +0000" channel="bTV.bg">
     <title>Последният печели</title>
     <desc>забавно-познавателно семейно куиз шоу /п/.</desc>
     </programme>
-  <programme start="20261223210000 +0000" stop="20261223213000 +0000" channel="BNT2">
+  <programme start="20261223210000 +0000" stop="20261223213000 +0000" channel="bTV.bg">
     <title>По света и у нас</title>
     </programme>
-  <programme start="20261223213000 +0000" stop="20261223223000 +0000" channel="BNT2">
+  <programme start="20261223213000 +0000" stop="20261223223000 +0000" channel="bTV.bg">
     <title>Моят плейлист</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261223223000 +0000" stop="20261223233000 +0000" channel="BNT2">
+  <programme start="20261223223000 +0000" stop="20261223233000 +0000" channel="bTV.bg">
     <title>Убийствени тропици</title>
     <desc>сериен тв филм /20 епизод/ (12).</desc>
     </programme>
-  <programme start="20261223233000 +0000" stop="20261224000000 +0000" channel="BNT2">
+  <programme start="20261223233000 +0000" stop="20261224000000 +0000" channel="bTV.bg">
     <title>По света и у нас</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261224000000 +0000" stop="20261224004500 +0000" channel="BNT2">
+  <programme start="20261224000000 +0000" stop="20261224004500 +0000" channel="bTV.bg">
     <title>Нашето място България</title>
     <desc>актуално предаване за култура, традиции, ценности и памет /БНТ Варна/п/.</desc>
     </programme>
-  <programme start="20261224004500 +0000" stop="20261224011500 +0000" channel="BNT2">
+  <programme start="20261224004500 +0000" stop="20261224011500 +0000" channel="bTV.bg">
     <title>Знание.БГ</title>
     <desc>образователно предаване /БНТ Русе/п/.</desc>
     </programme>
-  <programme start="20261224011500 +0000" stop="20261224013000 +0000" channel="BNT2">
+  <programme start="20261224011500 +0000" stop="20261224013000 +0000" channel="bTV.bg">
     <title>Арт детектив</title>
     <desc>рубрика за лайфстайл и изкуство /п/.</desc>
     </programme>
-  <programme start="20261224013000 +0000" stop="20261224023000 +0000" channel="BNT2">
+  <programme start="20261224013000 +0000" stop="20261224023000 +0000" channel="bTV.bg">
     <title>Култура.БГ</title>
     <desc>предаване за култура с Димитър Стоянович /п/.</desc>
     </programme>
-  <programme start="20261224023000 +0000" stop="20261224030000 +0000" channel="BNT2">
+  <programme start="20261224023000 +0000" stop="20261224030000 +0000" channel="bTV.bg">
     <title>Туризъм.бг</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261224030000 +0000" stop="20261224040000 +0000" channel="BNT2">
+  <programme start="20261224030000 +0000" stop="20261224040000 +0000" channel="bTV.bg">
     <title>Последният печели</title>
     <desc>забавно-познавателно семейно куиз шоу /п/.</desc>
     </programme>
-  <programme start="20261224040000 +0000" stop="20261224043500 +0000" channel="BNT2">
+  <programme start="20261224040000 +0000" stop="20261224043500 +0000" channel="bTV.bg">
     <title>Знание.БГ</title>
     <desc>образователно предаване /БНТ Русе/п/.</desc>
     </programme>
-  <programme start="20261224043500 +0000" stop="20261224045000 +0000" channel="BNT2">
+  <programme start="20261224043500 +0000" stop="20261224045000 +0000" channel="bTV.bg">
     <title>Силата на изкуството</title>
     <desc>креативност за промяна. документална поредица /3 епизод/п/.</desc>
     </programme>
-  <programme start="20261224045000 +0000" stop="20261224050500 +0000" channel="BNT2">
+  <programme start="20261224045000 +0000" stop="20261224050500 +0000" channel="bTV.bg">
     <title>Устойчивост</title>
     <desc>истории на хора, които правят промяната. документална поредица /3 епизод/п/.</desc>
     </programme>
-  <programme start="20261224050500 +0000" stop="20261224053500 +0000" channel="BNT2">
+  <programme start="20261224050500 +0000" stop="20261224053500 +0000" channel="bTV.bg">
     <title>Уча, зная и играя</title>
     <desc>детско шоу /п/.</desc>
     </programme>
-  <programme start="20261224053500 +0000" stop="20261224055000 +0000" channel="BNT2">
+  <programme start="20261224053500 +0000" stop="20261224055000 +0000" channel="bTV.bg">
     <title>Чешити</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261224055000 +0000" stop="20261224070000 +0000" channel="BNT2">
+  <programme start="20261224055000 +0000" stop="20261224070000 +0000" channel="bTV.bg">
     <title>България в 60 минути с Мариана Векилска</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261224070000 +0000" stop="20261224073000 +0000" channel="BNT2">
+  <programme start="20261224070000 +0000" stop="20261224073000 +0000" channel="bTV.bg">
     <title>Бързо, лесно, вкусно</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261224073000 +0000" stop="20261224075500 +0000" channel="BNT2">
+  <programme start="20261224073000 +0000" stop="20261224075500 +0000" channel="bTV.bg">
     <title>Пес патрул 1</title>
     <desc>сериен анимационен филм.</desc>
     </programme>
-  <programme start="20261224075500 +0000" stop="20261224081500 +0000" channel="BNT2">
+  <programme start="20261224075500 +0000" stop="20261224081500 +0000" channel="bTV.bg">
     <title>Костенурките нинджа</title>
     <desc>нова мутация 4. анимационен филм.</desc>
     </programme>
-  <programme start="20261224081500 +0000" stop="20261224083000 +0000" channel="BNT2">
+  <programme start="20261224081500 +0000" stop="20261224083000 +0000" channel="bTV.bg">
     <title>Разкажи ми приказка</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261224083000 +0000" stop="20261224090000 +0000" channel="BNT2">
+  <programme start="20261224083000 +0000" stop="20261224090000 +0000" channel="bTV.bg">
     <title>За нарисуваш танц</title>
     <desc>документален филм /БНТ Благоевград/.</desc>
     </programme>
-  <programme start="20261224090000 +0000" stop="20261224093000 +0000" channel="BNT2">
+  <programme start="20261224090000 +0000" stop="20261224093000 +0000" channel="bTV.bg">
     <title>Туризъм.бг</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261224093000 +0000" stop="20261224100000 +0000" channel="BNT2">
+  <programme start="20261224093000 +0000" stop="20261224100000 +0000" channel="bTV.bg">
     <title>Българското село</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261224100000 +0000" stop="20261224103000 +0000" channel="BNT2">
+  <programme start="20261224100000 +0000" stop="20261224103000 +0000" channel="bTV.bg">
     <title>По света и у нас</title>
     </programme>
-  <programme start="20261224103000 +0000" stop="20261224113000 +0000" channel="BNT2">
+  <programme start="20261224103000 +0000" stop="20261224113000 +0000" channel="bTV.bg">
     <title>Иде нашенската музика</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261224113000 +0000" stop="20261224120000 +0000" channel="BNT2">
+  <programme start="20261224113000 +0000" stop="20261224120000 +0000" channel="bTV.bg">
     <title>Откакто свят светува</title>
     <desc>предаване за фолклор /БНТ 2 София/п/.</desc>
     </programme>
-  <programme start="20261224120000 +0000" stop="20261224130000 +0000" channel="BNT2">
+  <programme start="20261224120000 +0000" stop="20261224130000 +0000" channel="bTV.bg">
     <title>Култура.БГ</title>
     <desc>предаване за култура с Димитър Стоянович.</desc>
     </programme>
-  <programme start="20261224130000 +0000" stop="20261224134500 +0000" channel="BNT2">
+  <programme start="20261224130000 +0000" stop="20261224134500 +0000" channel="bTV.bg">
     <title>Нашето място България</title>
     <desc>актуално предаване за култура, традиции, ценности и памет /БНТ Варна/п/.</desc>
     </programme>
-  <programme start="20261224134500 +0000" stop="20261224150500 +0000" channel="BNT2">
+  <programme start="20261224134500 +0000" stop="20261224150500 +0000" channel="bTV.bg">
     <title>Двубой</title>
     <desc>тв мюзикъл по пиесата на Иван Вазов /2002 г./, режисьор Димитър Шарков, в ролите: Мариус Куркински, Виктор Калев, Койна Русева, Деляна Хаджиянкова, Мартина Вачкова, Кръстю Лафазанов, Христо Гърбов, Валентин Танев и др.</desc>
     </programme>
-  <programme start="20261224150500 +0000" stop="20261224164500 +0000" channel="BNT2">
+  <programme start="20261224150500 +0000" stop="20261224164500 +0000" channel="bTV.bg">
     <title>Търновска царица и тайната песен</title>
     <desc>50 години на сцена. авторски концерт-спектакъл на Илка Александрова.</desc>
     </programme>
-  <programme start="20261224164500 +0000" stop="20261224170000 +0000" channel="BNT2">
+  <programme start="20261224164500 +0000" stop="20261224170000 +0000" channel="bTV.bg">
     <title>Спорт ТОТО</title>
     </programme>
-  <programme start="20261224170000 +0000" stop="20261224175000 +0000" channel="BNT2">
+  <programme start="20261224170000 +0000" stop="20261224175000 +0000" channel="bTV.bg">
     <title>С БНТ завинаги</title>
     </programme>
-  <programme start="20261224175000 +0000" stop="20261224180000 +0000" channel="BNT2">
+  <programme start="20261224175000 +0000" stop="20261224180000 +0000" channel="bTV.bg">
     <title>Лека нощ, деца!</title>
     <desc>Разкажи ми приказка.</desc>
     </programme>
-  <programme start="20261224180000 +0000" stop="20261224200000 +0000" channel="BNT2">
+  <programme start="20261224180000 +0000" stop="20261224200000 +0000" channel="bTV.bg">
     <title>Бъдеще време</title>
     <desc>концерт на Орлин Горанов, „Акага” и „Тайният оркестър“. диригент Николай Стоев, с участието на: трио „Тринити“, млади изпълнители и специален гост. Любо Киров.</desc>
     </programme>
-  <programme start="20261224200000 +0000" stop="20261224210000 +0000" channel="BNT2">
+  <programme start="20261224200000 +0000" stop="20261224210000 +0000" channel="bTV.bg">
     <title>Последният печели</title>
     <desc>забавно-познавателно семейно куиз шоу /п/.</desc>
     </programme>
-  <programme start="20261224210000 +0000" stop="20261224213000 +0000" channel="BNT2">
+  <programme start="20261224210000 +0000" stop="20261224213000 +0000" channel="bTV.bg">
     <title>По света и у нас</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261224213000 +0000" stop="20261224223000 +0000" channel="BNT2">
+  <programme start="20261224213000 +0000" stop="20261224223000 +0000" channel="bTV.bg">
     <title>Моят плейлист</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261224223000 +0000" stop="20261224232000 +0000" channel="BNT2">
+  <programme start="20261224223000 +0000" stop="20261224232000 +0000" channel="bTV.bg">
     <title>С БНТ завинаги</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261224232000 +0000" stop="20261224233000 +0000" channel="BNT2">
+  <programme start="20261224232000 +0000" stop="20261224233000 +0000" channel="bTV.bg">
     <title>Малки истории</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261224233000 +0000" stop="20261225000000 +0000" channel="BNT2">
+  <programme start="20261224233000 +0000" stop="20261225000000 +0000" channel="bTV.bg">
     <title>По света и у нас</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261225000000 +0000" stop="20261225004500 +0000" channel="BNT2">
+  <programme start="20261225000000 +0000" stop="20261225004500 +0000" channel="bTV.bg">
     <title>Нашето място България</title>
     <desc>актуално предаване за култура, традиции, ценности и памет /БНТ Пловдив/п/.</desc>
     </programme>
-  <programme start="20261225004500 +0000" stop="20261225011500 +0000" channel="BNT2">
+  <programme start="20261225004500 +0000" stop="20261225011500 +0000" channel="bTV.bg">
     <title>Българското село</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261225011500 +0000" stop="20261225013000 +0000" channel="BNT2">
+  <programme start="20261225011500 +0000" stop="20261225013000 +0000" channel="bTV.bg">
     <title>Арт детектив</title>
     <desc>рубрика за лайфстайл и изкуство /п/.</desc>
     </programme>
-  <programme start="20261225013000 +0000" stop="20261225023000 +0000" channel="BNT2">
+  <programme start="20261225013000 +0000" stop="20261225023000 +0000" channel="bTV.bg">
     <title>Култура.БГ</title>
     <desc>предаване за култура с Димитър Стоянович /п/.</desc>
     </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="BNT2">
+  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="bTV.bg">
     <title>Домът на вярата</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261225030000 +0000" stop="20261225040000 +0000" channel="BNT2">
+  <programme start="20261225030000 +0000" stop="20261225040000 +0000" channel="bTV.bg">
     <title>Последният печели</title>
     <desc>забавно-познавателно семейно куиз шоу /п/.</desc>
     </programme>
-  <programme start="20261225040000 +0000" stop="20261225043500 +0000" channel="BNT2">
+  <programme start="20261225040000 +0000" stop="20261225043500 +0000" channel="bTV.bg">
     <title>Българското село</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261225043500 +0000" stop="20261225045000 +0000" channel="BNT2">
+  <programme start="20261225043500 +0000" stop="20261225045000 +0000" channel="bTV.bg">
     <title>Силата на изкуството</title>
     <desc>креативност за промяна. документална поредица /4 епизод/.</desc>
     </programme>
-  <programme start="20261225045000 +0000" stop="20261225050500 +0000" channel="BNT2">
+  <programme start="20261225045000 +0000" stop="20261225050500 +0000" channel="bTV.bg">
     <title>Устойчивост</title>
     <desc>истории на хора, които правят промяната. документална поредица /4 епизод/.</desc>
     </programme>
-  <programme start="20261225050500 +0000" stop="20261225053500 +0000" channel="BNT2">
+  <programme start="20261225050500 +0000" stop="20261225053500 +0000" channel="bTV.bg">
     <title>Уча, зная и играя</title>
     <desc>детско шоу /п/.</desc>
     </programme>
-  <programme start="20261225053500 +0000" stop="20261225055000 +0000" channel="BNT2">
+  <programme start="20261225053500 +0000" stop="20261225055000 +0000" channel="bTV.bg">
     <title>Чешити</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261225055000 +0000" stop="20261225065000 +0000" channel="BNT2">
+  <programme start="20261225055000 +0000" stop="20261225065000 +0000" channel="bTV.bg">
     <title>Иде нашенската музика</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261225065000 +0000" stop="20261225070000 +0000" channel="BNT2">
+  <programme start="20261225065000 +0000" stop="20261225070000 +0000" channel="bTV.bg">
     <title>Край селската печка</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261225070000 +0000" stop="20261225073000 +0000" channel="BNT2">
+  <programme start="20261225070000 +0000" stop="20261225073000 +0000" channel="bTV.bg">
     <title>Бързо, лесно, вкусно</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261225073000 +0000" stop="20261225090000 +0000" channel="BNT2">
+  <programme start="20261225073000 +0000" stop="20261225090000 +0000" channel="bTV.bg">
     <title>Като лъвовете</title>
     <desc>рождественска среща'26. водещ и режисьор Николай Априлов, със специалното участие на: Роси Кирилова, Старбой Айвън (Starboy Ayvon), Лилия Илиева-Михайлова, Велин Михайлов, Денислав Новев, Емилия Джурова, Ивон Иванова и Васил Желев и др.</desc>
     </programme>
-  <programme start="20261225090000 +0000" stop="20261225093000 +0000" channel="BNT2">
+  <programme start="20261225090000 +0000" stop="20261225093000 +0000" channel="bTV.bg">
     <title>Туризъм.бг</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261225093000 +0000" stop="20261225100000 +0000" channel="BNT2">
+  <programme start="20261225093000 +0000" stop="20261225100000 +0000" channel="bTV.bg">
     <title>Българското село</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261225100000 +0000" stop="20261225103000 +0000" channel="BNT2">
+  <programme start="20261225100000 +0000" stop="20261225103000 +0000" channel="bTV.bg">
     <title>По света и у нас</title>
     </programme>
-  <programme start="20261225103000 +0000" stop="20261225113000 +0000" channel="BNT2">
+  <programme start="20261225103000 +0000" stop="20261225113000 +0000" channel="bTV.bg">
     <title>Иде нашенската музика</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261225113000 +0000" stop="20261225125500 +0000" channel="BNT2">
+  <programme start="20261225113000 +0000" stop="20261225125500 +0000" channel="bTV.bg">
     <title>Два диоптра далекогледство</title>
     <desc>игрален филм /1975 г./, режисьор Петър Василев, в ролите: Георги Парцалев, Сашка Братанова, Валентин Гаджоков, Валентина Борисова, Иван Обретенов, Димитър Панов и др.</desc>
     </programme>
-  <programme start="20261225125500 +0000" stop="20261225141500 +0000" channel="BNT2">
+  <programme start="20261225125500 +0000" stop="20261225141500 +0000" channel="bTV.bg">
     <title>С чужди</title>
     <desc>драг, вкъщи. враг. тв постановка по Иван Вазов /1986 г./, режисьор Павел Павлов, в ролите: Живко Гарванов, Катя Чукова, Мартина Вачкова, Никола Стефанов, Лора Кремен, Николай Калчев, Сотир Майноловски, Невена Коканова и др.</desc>
     </programme>
-  <programme start="20261225141500 +0000" stop="20261225144500 +0000" channel="BNT2">
+  <programme start="20261225141500 +0000" stop="20261225144500 +0000" channel="bTV.bg">
     <title>Операция "Елха"</title>
     <desc>музикална програма /БНТ Русе/.</desc>
     </programme>
-  <programme start="20261225144500 +0000" stop="20261225163000 +0000" channel="BNT2">
+  <programme start="20261225144500 +0000" stop="20261225163000 +0000" channel="bTV.bg">
     <title>Илия Луков и приятели</title>
     <desc>концерт-спектакъл /2025 г./.</desc>
     </programme>
-  <programme start="20261225163000 +0000" stop="20261225175000 +0000" channel="BNT2">
+  <programme start="20261225163000 +0000" stop="20261225175000 +0000" channel="bTV.bg">
     <title>Коледата е възможна</title>
     <desc>игрален филм /2001 г./, режисьор Христиан Ночев, в ролите: Христо Шопов, Мариана Станишева, Виктор Калев, Койна Русева, Юлиан Вергов, Надежда Иванова, Пламен Манасиев, Константин Коцев и др.</desc>
     </programme>
-  <programme start="20261225175000 +0000" stop="20261225180000 +0000" channel="BNT2">
+  <programme start="20261225175000 +0000" stop="20261225180000 +0000" channel="bTV.bg">
     <title>Лека нощ, деца!</title>
     <desc>Разкажи ми приказка.</desc>
     </programme>
-  <programme start="20261225180000 +0000" stop="20261225192000 +0000" channel="BNT2">
+  <programme start="20261225180000 +0000" stop="20261225192000 +0000" channel="bTV.bg">
     <title>Сиромашко лято</title>
     <desc>игрален филм /1973 г./, режисьор Милен Николов, в ролите: Георги Парцалев, Иван Кондов, Татяна Лолова, Леда Тасева, Емилия Драгостинова, Милен Пенев, Ицхак Финци и др.</desc>
     </programme>
-  <programme start="20261225192000 +0000" stop="20261225211500 +0000" channel="BNT2">
+  <programme start="20261225192000 +0000" stop="20261225211500 +0000" channel="bTV.bg">
     <title>Чичовци</title>
     <desc>тв постановка /1985 г./, режисьор Асен Траянов, в ролите: Георги Парцалев, Иван Янчев, Георги Василев, Стоян Стоев, Банко Банков, Петър Пейков, Венцислав Кисьов, Йосиф Сърчаджиев, Радко Дишлиев и др.</desc>
     </programme>
-  <programme start="20261225211500 +0000" stop="20261225214500 +0000" channel="BNT2">
+  <programme start="20261225211500 +0000" stop="20261225214500 +0000" channel="bTV.bg">
     <title>По света и у нас</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261225214500 +0000" stop="20261225224500 +0000" channel="BNT2">
+  <programme start="20261225214500 +0000" stop="20261225224500 +0000" channel="bTV.bg">
     <title>Моят плейлист</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261225224500 +0000" stop="20261225233000 +0000" channel="BNT2">
+  <programme start="20261225224500 +0000" stop="20261225233000 +0000" channel="bTV.bg">
     <title>С БНТ завинаги</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261225233000 +0000" stop="20261226000000 +0000" channel="BNT2">
+  <programme start="20261225233000 +0000" stop="20261226000000 +0000" channel="bTV.bg">
     <title>По света и у нас</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261226000000 +0000" stop="20261226005000 +0000" channel="BNT2">
+  <programme start="20261226000000 +0000" stop="20261226005000 +0000" channel="bTV.bg">
     <title>Нашето място България</title>
     <desc>актуално предаване за култура, традиции, ценности и памет /БНТ Русе/п/.</desc>
     </programme>
-  <programme start="20261226005000 +0000" stop="20261226011500 +0000" channel="BNT2">
+  <programme start="20261226005000 +0000" stop="20261226011500 +0000" channel="bTV.bg">
     <title>№1</title>
     <desc>Туризмът. /БНТ Варна/п/.</desc>
     </programme>
-  <programme start="20261226011500 +0000" stop="20261226013500 +0000" channel="BNT2">
+  <programme start="20261226011500 +0000" stop="20261226013500 +0000" channel="bTV.bg">
     <title>Светът на жестовете</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261226013500 +0000" stop="20261226023000 +0000" channel="BNT2">
+  <programme start="20261226013500 +0000" stop="20261226023000 +0000" channel="bTV.bg">
     <title>Рецепта за култура</title>
     <desc>токшоу с Юрий Дачев /п/.</desc>
     </programme>
-  <programme start="20261226023000 +0000" stop="20261226030000 +0000" channel="BNT2">
+  <programme start="20261226023000 +0000" stop="20261226030000 +0000" channel="bTV.bg">
     <title>От първия ред</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261226030000 +0000" stop="20261226033000 +0000" channel="BNT2">
+  <programme start="20261226030000 +0000" stop="20261226033000 +0000" channel="bTV.bg">
     <title>Туризъм.бг</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261226033000 +0000" stop="20261226040000 +0000" channel="BNT2">
+  <programme start="20261226033000 +0000" stop="20261226040000 +0000" channel="bTV.bg">
     <title>Българското село</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261226040000 +0000" stop="20261226050000 +0000" channel="BNT2">
+  <programme start="20261226040000 +0000" stop="20261226050000 +0000" channel="bTV.bg">
     <title>Рецепта за култура</title>
     <desc>токшоу с Юрий Дачев /п/.</desc>
     </programme>
-  <programme start="20261226050000 +0000" stop="20261226053000 +0000" channel="BNT2">
+  <programme start="20261226050000 +0000" stop="20261226053000 +0000" channel="bTV.bg">
     <title>Арт стрийм</title>
     <desc>/БНТ Пловдив/п/.</desc>
     </programme>
-  <programme start="20261226053000 +0000" stop="20261226060000 +0000" channel="BNT2">
+  <programme start="20261226053000 +0000" stop="20261226060000 +0000" channel="bTV.bg">
     <title>Проект: Живот</title>
     <desc>образователно предване за здраве, психология и модерно родителство.</desc>
     </programme>
-  <programme start="20261226060000 +0000" stop="20261226070000 +0000" channel="BNT2">
+  <programme start="20261226060000 +0000" stop="20261226070000 +0000" channel="bTV.bg">
     <title>Отблизо</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261226070000 +0000" stop="20261226073000 +0000" channel="BNT2">
+  <programme start="20261226070000 +0000" stop="20261226073000 +0000" channel="bTV.bg">
     <title>Тихо, куклите играят</title>
     </programme>
-  <programme start="20261226073000 +0000" stop="20261226080000 +0000" channel="BNT2">
+  <programme start="20261226073000 +0000" stop="20261226080000 +0000" channel="bTV.bg">
     <title>Уча, зная и играя</title>
     <desc>детско шоу.</desc>
     </programme>
-  <programme start="20261226080000 +0000" stop="20261226090000 +0000" channel="BNT2">
+  <programme start="20261226080000 +0000" stop="20261226090000 +0000" channel="bTV.bg">
     <title>Приказките на госпожа Виола: Коледни и новогодишни песни от цял свят</title>
     <desc>/БНТ 2 Варна, 2018 г./.</desc>
     </programme>
-  <programme start="20261226090000 +0000" stop="20261226093000 +0000" channel="BNT2">
+  <programme start="20261226090000 +0000" stop="20261226093000 +0000" channel="bTV.bg">
     <title>Опитай света... с Ханес</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261226093000 +0000" stop="20261226100000 +0000" channel="BNT2">
+  <programme start="20261226093000 +0000" stop="20261226100000 +0000" channel="bTV.bg">
     <title>Време за губене</title>
     <desc>/БНТ Пловдив/.</desc>
     </programme>
-  <programme start="20261226100000 +0000" stop="20261226103000 +0000" channel="BNT2">
+  <programme start="20261226100000 +0000" stop="20261226103000 +0000" channel="bTV.bg">
     <title>По света и у нас</title>
     </programme>
-  <programme start="20261226103000 +0000" stop="20261226104500 +0000" channel="BNT2">
+  <programme start="20261226103000 +0000" stop="20261226104500 +0000" channel="bTV.bg">
     <title>Регионални новини</title>
     </programme>
-  <programme start="20261226104500 +0000" stop="20261226110000 +0000" channel="BNT2">
+  <programme start="20261226104500 +0000" stop="20261226110000 +0000" channel="bTV.bg">
     <title>Олтарите на България</title>
     <desc>/БНТ Благоевград/.</desc>
     </programme>
-  <programme start="20261226110000 +0000" stop="20261226120000 +0000" channel="BNT2">
+  <programme start="20261226110000 +0000" stop="20261226120000 +0000" channel="bTV.bg">
     <title>Рецепта за култура</title>
     <desc>токшоу с Юрий Дачев.</desc>
     </programme>
-  <programme start="20261226120000 +0000" stop="20261226124500 +0000" channel="BNT2">
+  <programme start="20261226120000 +0000" stop="20261226124500 +0000" channel="bTV.bg">
     <title>С БНТ завинаги</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261226124500 +0000" stop="20261226131500 +0000" channel="BNT2">
+  <programme start="20261226124500 +0000" stop="20261226131500 +0000" channel="bTV.bg">
     <title>На концерт с БНТ 2</title>
     <desc>/БНТ София/.</desc>
     </programme>
-  <programme start="20261226131500 +0000" stop="20261226140000 +0000" channel="BNT2">
+  <programme start="20261226131500 +0000" stop="20261226140000 +0000" channel="bTV.bg">
     <title>Танцът</title>
     <desc>концерт-спектакъл /БНТ Варна/1 част/.</desc>
     </programme>
-  <programme start="20261226140000 +0000" stop="20261226141500 +0000" channel="BNT2">
+  <programme start="20261226140000 +0000" stop="20261226141500 +0000" channel="bTV.bg">
     <title>Малки истории</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261226141500 +0000" stop="20261226161500 +0000" channel="BNT2">
+  <programme start="20261226141500 +0000" stop="20261226161500 +0000" channel="bTV.bg">
     <title>Топ 10</title>
     <desc>български танцов фолклор 2026. конкурс за любителски фолклорни танцови състави и ансамбли.</desc>
     </programme>
-  <programme start="20261226161500 +0000" stop="20261226175000 +0000" channel="BNT2">
+  <programme start="20261226161500 +0000" stop="20261226175000 +0000" channel="bTV.bg">
     <title>Аз съм дядо Коледа</title>
     <desc>игрален филм /Италия, 2021 г./, режисьор Едоардо Мария Фалконе, в ролите: Джиджи Пройети, Марко Джалини, Барбара Ронки, Симоне Колобари и др.</desc>
     </programme>
-  <programme start="20261226175000 +0000" stop="20261226180000 +0000" channel="BNT2">
+  <programme start="20261226175000 +0000" stop="20261226180000 +0000" channel="bTV.bg">
     <title>Лека нощ, деца!</title>
     <desc>Блуи /сериен анимационен филм/.</desc>
     </programme>
-  <programme start="20261226180000 +0000" stop="20261226193000 +0000" channel="BNT2">
+  <programme start="20261226180000 +0000" stop="20261226193000 +0000" channel="bTV.bg">
     <title>От нищо нещо</title>
     <desc>комедия /1979 г./, режисьор Никола Рударов, в ролите: Асен Кисимов, Анета Сотирова, Стефан Данаилов, Стефан Костов, Аня Пенчева, Иван Савов, Димитър Панов, Иван Обретенов и др.</desc>
     </programme>
-  <programme start="20261226193000 +0000" stop="20261226210000 +0000" channel="BNT2">
+  <programme start="20261226193000 +0000" stop="20261226210000 +0000" channel="bTV.bg">
     <title>"Целуни ме"</title>
     <desc>концерт на Любо Киров.</desc>
     </programme>
-  <programme start="20261226210000 +0000" stop="20261226212500 +0000" channel="BNT2">
+  <programme start="20261226210000 +0000" stop="20261226212500 +0000" channel="bTV.bg">
     <title>По света и у нас</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261226212500 +0000" stop="20261226214500 +0000" channel="BNT2">
+  <programme start="20261226212500 +0000" stop="20261226214500 +0000" channel="bTV.bg">
     <title>Регионални новини</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261226214500 +0000" stop="20261226230000 +0000" channel="BNT2">
+  <programme start="20261226214500 +0000" stop="20261226230000 +0000" channel="bTV.bg">
     <title>Пристигането</title>
     <desc>игрален филм /Испания, 2022 г./, режисьори: Алехандро Рохас и Хуан Себастиан Васкес/, в ролите: Алберто Аман, Бруна Круси, Бен Темпле, Лаура Гомес, Колин Морган, Лаура Бернис и др. (12).</desc>
     </programme>
-  <programme start="20261226230000 +0000" stop="20261226235000 +0000" channel="BNT2">
+  <programme start="20261226230000 +0000" stop="20261226235000 +0000" channel="bTV.bg">
     <title>С БНТ завинаги</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261226235000 +0000" stop="20261227001500 +0000" channel="BNT2">
+  <programme start="20261226235000 +0000" stop="20261227001500 +0000" channel="bTV.bg">
     <title>По света и у нас</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261227001500 +0000" stop="20261227003000 +0000" channel="BNT2">
+  <programme start="20261227001500 +0000" stop="20261227003000 +0000" channel="bTV.bg">
     <title>Регионални новини</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261227003000 +0000" stop="20261227013000 +0000" channel="BNT2">
+  <programme start="20261227003000 +0000" stop="20261227013000 +0000" channel="bTV.bg">
     <title>Религията днес</title>
     </programme>
-  <programme start="20261227013000 +0000" stop="20261227020000 +0000" channel="BNT2">
+  <programme start="20261227013000 +0000" stop="20261227020000 +0000" channel="bTV.bg">
     <title>Време за губене</title>
     <desc>/БНТ Пловдив/п/.</desc>
     </programme>
-  <programme start="20261227020000 +0000" stop="20261227031500 +0000" channel="BNT2">
+  <programme start="20261227020000 +0000" stop="20261227031500 +0000" channel="bTV.bg">
     <title>Пристигането</title>
     <desc>игрален филм /п/ (12).</desc>
     </programme>
-  <programme start="20261227031500 +0000" stop="20261227033000 +0000" channel="BNT2">
+  <programme start="20261227031500 +0000" stop="20261227033000 +0000" channel="bTV.bg">
     <title>Край селската печка</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261227033000 +0000" stop="20261227040000 +0000" channel="BNT2">
+  <programme start="20261227033000 +0000" stop="20261227040000 +0000" channel="bTV.bg">
     <title>Опитай света... с Ханес</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261227040000 +0000" stop="20261227041500 +0000" channel="BNT2">
+  <programme start="20261227040000 +0000" stop="20261227041500 +0000" channel="bTV.bg">
     <title>Светът на жестовете</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261227041500 +0000" stop="20261227044500 +0000" channel="BNT2">
+  <programme start="20261227041500 +0000" stop="20261227044500 +0000" channel="bTV.bg">
     <title>Натисни F1</title>
     <desc>образователна поредица за дигитална култура с водещ Никола Димитров – Nikicha1 /п/.</desc>
     </programme>
-  <programme start="20261227044500 +0000" stop="20261227050000 +0000" channel="BNT2">
+  <programme start="20261227044500 +0000" stop="20261227050000 +0000" channel="bTV.bg">
     <title>Арт детектив</title>
     <desc>рубрика за лайфстайл и изкуство /п/.</desc>
     </programme>
-  <programme start="20261227050000 +0000" stop="20261227053000 +0000" channel="BNT2">
+  <programme start="20261227050000 +0000" stop="20261227053000 +0000" channel="bTV.bg">
     <title>Време за губене</title>
     <desc>/БНТ Пловдив/п/.</desc>
     </programme>
-  <programme start="20261227053000 +0000" stop="20261227054500 +0000" channel="BNT2">
+  <programme start="20261227053000 +0000" stop="20261227054500 +0000" channel="bTV.bg">
     <title>Олтарите на България</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261227054500 +0000" stop="20261227060000 +0000" channel="BNT2">
+  <programme start="20261227054500 +0000" stop="20261227060000 +0000" channel="bTV.bg">
     <title>Защо България?</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261227060000 +0000" stop="20261227070000 +0000" channel="BNT2">
+  <programme start="20261227060000 +0000" stop="20261227070000 +0000" channel="bTV.bg">
     <title>Религията днес</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261227070000 +0000" stop="20261227083000 +0000" channel="BNT2">
+  <programme start="20261227070000 +0000" stop="20261227083000 +0000" channel="bTV.bg">
     <title>Неделна литургия</title>
     <desc>пряко предаване от Варна.</desc>
     </programme>
-  <programme start="20261227083000 +0000" stop="20261227093000 +0000" channel="BNT2">
+  <programme start="20261227083000 +0000" stop="20261227093000 +0000" channel="bTV.bg">
     <title>Това го знам</title>
     <desc>детско куиз шоу /п/.</desc>
     </programme>
-  <programme start="20261227093000 +0000" stop="20261227100000 +0000" channel="BNT2">
+  <programme start="20261227093000 +0000" stop="20261227100000 +0000" channel="bTV.bg">
     <title>№1</title>
     <desc>Туризмът. /БНТ Варна/.</desc>
     </programme>
-  <programme start="20261227100000 +0000" stop="20261227103000 +0000" channel="BNT2">
+  <programme start="20261227100000 +0000" stop="20261227103000 +0000" channel="bTV.bg">
     <title>По света и у нас</title>
     </programme>
-  <programme start="20261227103000 +0000" stop="20261227104500 +0000" channel="BNT2">
+  <programme start="20261227103000 +0000" stop="20261227104500 +0000" channel="bTV.bg">
     <title>Регионални новини</title>
     </programme>
-  <programme start="20261227104500 +0000" stop="20261227110000 +0000" channel="BNT2">
+  <programme start="20261227104500 +0000" stop="20261227110000 +0000" channel="bTV.bg">
     <title>Край селската печка</title>
     </programme>
-  <programme start="20261227110000 +0000" stop="20261227123000 +0000" channel="BNT2">
+  <programme start="20261227110000 +0000" stop="20261227123000 +0000" channel="bTV.bg">
     <title>80 години Ансамбъл "Гоце Делчев"</title>
     <desc>концерт-спектакъл.</desc>
     </programme>
-  <programme start="20261227123000 +0000" stop="20261227124500 +0000" channel="BNT2">
+  <programme start="20261227123000 +0000" stop="20261227124500 +0000" channel="bTV.bg">
     <title>Олтарите на България</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261227124500 +0000" stop="20261227131500 +0000" channel="BNT2">
+  <programme start="20261227124500 +0000" stop="20261227131500 +0000" channel="bTV.bg">
     <title>Арт стрийм</title>
     <desc>/БНТ Пловдив/.</desc>
     </programme>
-  <programme start="20261227131500 +0000" stop="20261227140000 +0000" channel="BNT2">
+  <programme start="20261227131500 +0000" stop="20261227140000 +0000" channel="bTV.bg">
     <title>Танцът</title>
     <desc>концерт-спектакъл /БНТ Варна/2 част/.</desc>
     </programme>
-  <programme start="20261227140000 +0000" stop="20261227141500 +0000" channel="BNT2">
+  <programme start="20261227140000 +0000" stop="20261227141500 +0000" channel="bTV.bg">
     <title>Малки истории</title>
     </programme>
-  <programme start="20261227141500 +0000" stop="20261227154500 +0000" channel="BNT2">
+  <programme start="20261227141500 +0000" stop="20261227154500 +0000" channel="bTV.bg">
     <title>Любимец №13</title>
     <desc>игрален филм /1958 г./, режисьор Владимир Янчев, в ролите: Апостол Карамитев, Гинка Станчева, Елена Хранова, Пенчо Петров, Георги Раданов и др.</desc>
     </programme>
-  <programme start="20261227154500 +0000" stop="20261227164500 +0000" channel="BNT2">
+  <programme start="20261227154500 +0000" stop="20261227164500 +0000" channel="bTV.bg">
     <title>Когато си в Рим. Гласове от театро "Бранкачо"</title>
     <desc>документален филм /БНТ Пловдив, 2026 г./, режисьор Диана Добрева.</desc>
     </programme>
-  <programme start="20261227164500 +0000" stop="20261227175000 +0000" channel="BNT2">
+  <programme start="20261227164500 +0000" stop="20261227175000 +0000" channel="bTV.bg">
     <title>Иде нашенската музика</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261227175000 +0000" stop="20261227180000 +0000" channel="BNT2">
+  <programme start="20261227175000 +0000" stop="20261227180000 +0000" channel="bTV.bg">
     <title>Лека нощ, деца!</title>
     <desc>Блуи /сериен анимационен филм/.</desc>
     </programme>
-  <programme start="20261227180000 +0000" stop="20261227193000 +0000" channel="BNT2">
+  <programme start="20261227180000 +0000" stop="20261227193000 +0000" channel="bTV.bg">
     <title>Добри обноски</title>
     <desc>игрален филм /Испания, 2023 г./, режисьор Марта Диас де Лопе Диас, в ролите: Елена Ирурета, Глория Муньос, Пепа Аниорте и др.</desc>
     </programme>
-  <programme start="20261227193000 +0000" stop="20261227200000 +0000" channel="BNT2">
+  <programme start="20261227193000 +0000" stop="20261227200000 +0000" channel="bTV.bg">
     <title>В ритъма на града</title>
     </programme>
-  <programme start="20261227200000 +0000" stop="20261227210000 +0000" channel="BNT2">
+  <programme start="20261227200000 +0000" stop="20261227210000 +0000" channel="bTV.bg">
     <title>Ново 10 + 2</title>
     <desc>музикална класация.</desc>
     </programme>
-  <programme start="20261227210000 +0000" stop="20261227213000 +0000" channel="BNT2">
+  <programme start="20261227210000 +0000" stop="20261227213000 +0000" channel="bTV.bg">
     <title>По света и у нас</title>
     <desc>/п/.</desc>
     </programme>
-  <programme start="20261227213000 +0000" stop="20261227214500 +0000" channel="BNT2">
+  <programme start="20261227213000 +0000" stop="20261227214500 +0000" channel="bTV.bg">
     <title>Регионални новини</title>
     <desc>/п/.</desc>
     </programme>
@@ -34780,251 +34778,251 @@
   <programme start="20261223073000 +0000" stop="20261223103000 +0000" channel="FightKlub">
     <title>BKB - Los Angeles</title>
     </programme>
-  <programme start="20261220183500 +0000" stop="20261220200000 +0000" channel="FilmBoXtraHD">
+  <programme start="20261220183500 +0000" stop="20261220200000 +0000" channel="FilmBoxExtra.bg">
     <title>Коледно изпитание</title>
     <desc>Романтична комедия / US / 2022. Водещата на подкаста Лора Рос и нейният дългогодишен приятел и продуцент Пол са предизвикани да преосмислят личните и професионалните си отношения, когато слушател изпраща ежедневното "Коледно...</desc>
     </programme>
-  <programme start="20261220200000 +0000" stop="20261220214000 +0000" channel="FilmBoXtraHD">
+  <programme start="20261220200000 +0000" stop="20261220214000 +0000" channel="FilmBoxExtra.bg">
     <title>Хората, Които Ненавиждаме на Сватбата</title>
     <desc>Комедия / US / 2022. Членовете на семейство, изпълнено с разногласия, се събират с нежелание за семейна сватба.</desc>
     </programme>
-  <programme start="20261220214000 +0000" stop="20261220223000 +0000" channel="FilmBoXtraHD">
+  <programme start="20261220214000 +0000" stop="20261220223000 +0000" channel="FilmBoxExtra.bg">
     <title>Отдел Издирване</title>
     <desc>Криминален / BG / 2021. Полицаите от специалния отряд са напът да направят нови разкрития, докато мистерията около загадъчните убийства се заплита все повече.</desc>
     </programme>
-  <programme start="20261220223000 +0000" stop="20261221000000 +0000" channel="FilmBoXtraHD">
+  <programme start="20261220223000 +0000" stop="20261221000000 +0000" channel="FilmBoxExtra.bg">
     <title>Възможни познати</title>
     <desc>Романтична комедия / US / 2017. Джед е 30-ина годишен интроверт, който успява да се въздържи от използване на социални мрежи – досега.</desc>
     </programme>
-  <programme start="20261221000000 +0000" stop="20261221013500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261221000000 +0000" stop="20261221013500 +0000" channel="FilmBoxExtra.bg">
     <title>Истината за мъжете</title>
     <desc>Драма / DK / 2010. Мадс (Туре Линдхарт) се нанася в къща с красивата си приятелка Мари (Тува Новотни), когато внезапно го завладява съмнение. Това ли е смисълът на живота?</desc>
     </programme>
-  <programme start="20261221013500 +0000" stop="20261221031500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261221013500 +0000" stop="20261221031500 +0000" channel="FilmBoxExtra.bg">
     <title>Адам</title>
     <desc>Драма / US / 2020. Продавач е парализиран след катастрофа.</desc>
     </programme>
-  <programme start="20261221031500 +0000" stop="20261221045000 +0000" channel="FilmBoXtraHD">
+  <programme start="20261221031500 +0000" stop="20261221045000 +0000" channel="FilmBoxExtra.bg">
     <title>Наградата</title>
     <desc>Уестърн / US / 2009. Нейт, който е ловец на хора, продължава да търси пари, за да върне дълг. Той открива, че има престъпник, а наградата му е достатъчна, за да избегне обесването си.</desc>
     </programme>
-  <programme start="20261221045000 +0000" stop="20261221045500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261221045000 +0000" stop="20261221045500 +0000" channel="FilmBoxExtra.bg">
     <title>Pause</title>
     </programme>
-  <programme start="20261221045500 +0000" stop="20261221062500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261221045500 +0000" stop="20261221062500 +0000" channel="FilmBoxExtra.bg">
     <title>Волна птица</title>
     <desc>Комедия / US / 2021. Джей е неамбициозен шофьор на средна възраст, който е разпределен да превози палавия старец Хари до новия му дом.</desc>
     </programme>
-  <programme start="20261221062500 +0000" stop="20261221080500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261221062500 +0000" stop="20261221080500 +0000" channel="FilmBoxExtra.bg">
     <title>СЯНКАТА НА ПЕНИ</title>
     <desc>Приключенски / NL / 2011. По време на лятна ваканция на остров Амеланд, младо момиче среща един опасен кон, който не се доверява на хората.</desc>
     </programme>
-  <programme start="20261221080500 +0000" stop="20261221094000 +0000" channel="FilmBoXtraHD">
+  <programme start="20261221080500 +0000" stop="20261221094000 +0000" channel="FilmBoxExtra.bg">
     <title>Изгубен в планината</title>
     <desc>Приключенски / US / 2024. Когато дванадесетгодишният Дон Фендлър се уморява да чака баща си и братята си да се присъединят към него на върха на най-високата планина в Мейн, той решава сам да намери пътя обратно към лагера.</desc>
     </programme>
-  <programme start="20261221094000 +0000" stop="20261221110500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261221094000 +0000" stop="20261221110500 +0000" channel="FilmBoxExtra.bg">
     <title>Писмописецът</title>
     <desc>Филм / US / 2011. Когато Маги Фулър, непокорна и проблемна тийнейджърка, получава по пощата старомодно писмо от неизвестен източник, тя не може да си представи кой може да каже толкова много прекрасни неща за нея.</desc>
     </programme>
-  <programme start="20261221110500 +0000" stop="20261221123500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261221110500 +0000" stop="20261221123500 +0000" channel="FilmBoxExtra.bg">
     <title>Ще Си Го Върна за Коледа</title>
     <desc>Романтична комедия / US / 2024. Завръщайки се у дома за празниците, амбициозната певица и авторка на песни Бела Харлан потърсва помощ от бившия си училищен партньор Джак.</desc>
     </programme>
-  <programme start="20261221123500 +0000" stop="20261221140000 +0000" channel="FilmBoXtraHD">
+  <programme start="20261221123500 +0000" stop="20261221140000 +0000" channel="FilmBoxExtra.bg">
     <title>Разбита любов</title>
     <desc>Романтична комедия / US / 2005. Джени Тейлър е намерила идеалния мъж, за когото е сигурна, че ще подкоси краката ѝ. Единственият проблем е, че той е Джейсън Мастърс – световноизвестната рокзвезда.</desc>
     </programme>
-  <programme start="20261221140000 +0000" stop="20261221152500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261221140000 +0000" stop="20261221152500 +0000" channel="FilmBoxExtra.bg">
     <title>Моят Коледен Герой</title>
     <desc>Романтичен / US / 2023. Д-р Никол Рамзи е посветила живота си на подкрепата за военнослужещите и техните семейства във военната база в Лейси, Вашингтон.</desc>
     </programme>
-  <programme start="20261221152500 +0000" stop="20261221165500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261221152500 +0000" stop="20261221165500 +0000" channel="FilmBoxExtra.bg">
     <title>ОБРАТНИЯТ ПЪТ КЪМ ДОМА</title>
     <desc>Драма / US / 2006. Нюйоркският адвокат Спенсър Крейн се завръща в града, където е израснал, след като научава, че баба му е получила инсулт.</desc>
     </programme>
-  <programme start="20261221165500 +0000" stop="20261221183000 +0000" channel="FilmBoXtraHD">
+  <programme start="20261221165500 +0000" stop="20261221183000 +0000" channel="FilmBoxExtra.bg">
     <title>Сватбата на Джени</title>
     <desc>Романтична комедия / US / 2015. В малкия град, където е родена, никой не може да разбере защо Джени, най-красивата и най-популярната местна момиче, е последната, която се омъжва.</desc>
     </programme>
-  <programme start="20261221183000 +0000" stop="20261221200000 +0000" channel="FilmBoXtraHD">
+  <programme start="20261221183000 +0000" stop="20261221200000 +0000" channel="FilmBoxExtra.bg">
     <title>Изумителна благодат</title>
     <desc>Документален / US / 2018. Документален филм за Арета Франклин, заснет с хора на баптистка църква Ню Бетел в Уатс, Лос Анжелис през януари 1972 г.</desc>
     </programme>
-  <programme start="20261221200000 +0000" stop="20261221214000 +0000" channel="FilmBoXtraHD">
+  <programme start="20261221200000 +0000" stop="20261221214000 +0000" channel="FilmBoxExtra.bg">
     <title>Дивата котка</title>
     <desc>Трилър / GB / 2025. Бивш екип от тайни операции се събира отново, за да осъществи отчаян обир и да спаси живота на осемгодишната дъщеря на своя лидер.</desc>
     </programme>
-  <programme start="20261221214000 +0000" stop="20261221223000 +0000" channel="FilmBoXtraHD">
+  <programme start="20261221214000 +0000" stop="20261221223000 +0000" channel="FilmBoxExtra.bg">
     <title>Дяволското гърло</title>
     <desc>Криминален / BG / 2019. В разгара на бежанската криза в България способна служителка на ДАНС и амбициозен местен следовател разследват убийството на пенсиониран полицай в крайграничния планински град Смолян.</desc>
     </programme>
-  <programme start="20261221223000 +0000" stop="20261222001500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261221223000 +0000" stop="20261222001500 +0000" channel="FilmBoxExtra.bg">
     <title>Стражът</title>
     <desc>Трилър / US / 2006. Пийт Гарисън е агент в тайните служби на САЩ, спасил живота на президента, поемайки море от куршуми преди около двадесет години.</desc>
     </programme>
-  <programme start="20261222001500 +0000" stop="20261222015500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261222001500 +0000" stop="20261222015500 +0000" channel="FilmBoxExtra.bg">
     <title>Натрапникът</title>
     <desc>Ужаси / US / 2019. Млада двойка си купува красива къща на няколко декара земя, но скоро разбира, че мъжът, от когото са я купили, не желае да се откаже от собствеността си.</desc>
     </programme>
-  <programme start="20261222015500 +0000" stop="20261222031500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261222015500 +0000" stop="20261222031500 +0000" channel="FilmBoxExtra.bg">
     <title>Тази нощ няма да спиш</title>
     <desc>Ужаси / NZ / 2024. Момче е тормозено от кошмари за чудовище, което се крие в килера. За негово облекчение, баща му идва посред нощ и му помага да преодолее страховете си.</desc>
     </programme>
-  <programme start="20261222031500 +0000" stop="20261222044500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261222031500 +0000" stop="20261222044500 +0000" channel="FilmBoxExtra.bg">
     <title>11:11:11</title>
     <desc>Ужаси / IT / 2011. След трагичната смърт на съпругата си и детето си, знаменитият американски писател Джоузеф Кроун пътува от САЩ до Барселона, Испания, за да се срещне със своя отдалечен брат Самуел и умиращия си...</desc>
     </programme>
-  <programme start="20261222044500 +0000" stop="20261222055000 +0000" channel="FilmBoXtraHD">
+  <programme start="20261222044500 +0000" stop="20261222055000 +0000" channel="FilmBoxExtra.bg">
     <title>Pause</title>
     </programme>
-  <programme start="20261222055000 +0000" stop="20261222071000 +0000" channel="FilmBoXtraHD">
+  <programme start="20261222055000 +0000" stop="20261222071000 +0000" channel="FilmBoxExtra.bg">
     <title>Олимпийски мечти</title>
     <desc>Романтична комедия / US / 2019. В Олимпийското селце млада скиорка се сприятелява с доброволец зъболекар след края на участието й в надпреварата.</desc>
     </programme>
-  <programme start="20261222071000 +0000" stop="20261222084500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261222071000 +0000" stop="20261222084500 +0000" channel="FilmBoxExtra.bg">
     <title>ИЗГУБЕНОТО СЪКРОВИЩЕ НА ДЖЕСИ ДЖЕЙМС</title>
     <desc>Екшън / US / 2020. Група от деца от Мисури, които живеят в пустинята, се бързат да разрешат 100-годишна загадка и да спасят своите приятели в този семеен приятелски екшън приключенски филм.</desc>
     </programme>
-  <programme start="20261222084500 +0000" stop="20261222102000 +0000" channel="FilmBoXtraHD">
+  <programme start="20261222084500 +0000" stop="20261222102000 +0000" channel="FilmBoxExtra.bg">
     <title>Първото куче</title>
     <desc>Филм / US / 2010. Сираче се сприятелява с изгубено куче, което се оказва, че принадлежи на президента на САЩ. Момчето решава да избяга от приюта, за да върне кучето в Белия дом, защото това е правилната постъпка!</desc>
     </programme>
-  <programme start="20261222102000 +0000" stop="20261222115500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261222102000 +0000" stop="20261222115500 +0000" channel="FilmBoxExtra.bg">
     <title>Овчарка: Историята на едно куче-герой</title>
     <desc>Филм / US / 2019. Обичаната немска овчарка Кейлъб е разделена от еврейското си семейство след като влизат в сила Нюрнбергските закони.</desc>
     </programme>
-  <programme start="20261222115500 +0000" stop="20261222131500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261222115500 +0000" stop="20261222131500 +0000" channel="FilmBoxExtra.bg">
     <title>Тратория</title>
     <desc>Комедия / US / 2012. Тази забавна и стопляща сърцето драма, чието действие се развива на вълнуващата кулинарна сцена в Сан Франциско, разказва за Сал Сартини, готвач-работохолик, който трябва да се научи да разпалва...</desc>
     </programme>
-  <programme start="20261222131500 +0000" stop="20261222144500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261222131500 +0000" stop="20261222144500 +0000" channel="FilmBoxExtra.bg">
     <title>Пази се</title>
     <desc>Драма / US / 2014. Когато Франи е блъсната от кола и остава временно неподвижна, тя се оказва съвсем сама.</desc>
     </programme>
-  <programme start="20261222144500 +0000" stop="20261222163000 +0000" channel="FilmBoXtraHD">
+  <programme start="20261222144500 +0000" stop="20261222163000 +0000" channel="FilmBoxExtra.bg">
     <title>Хамил – чука</title>
     <desc>Биографичен / US / 2010. "Чукът" е спортна драма, представяща трудностите и успехите на Мат Хамил по пътя му към шампионската титла.</desc>
     </programme>
-  <programme start="20261222163000 +0000" stop="20261222181500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261222163000 +0000" stop="20261222181500 +0000" channel="FilmBoxExtra.bg">
     <title>Тежък преход</title>
     <desc>Драма / US / 2023. Волеви социален работник в затвор за малолетни събира отбор от колоездачи и ги повежда на пътуване, което ще промени живота им.</desc>
     </programme>
-  <programme start="20261222181500 +0000" stop="20261222200000 +0000" channel="FilmBoXtraHD">
+  <programme start="20261222181500 +0000" stop="20261222200000 +0000" channel="FilmBoxExtra.bg">
     <title>Мистър Олимпия</title>
     <desc>Биографичен / US / 2018. Вдъхновяваща история за бащите на съвременния фитнес Джо и Бен Уидър. Преодолявайки антисемитизъм и ужасна бедност, братята изграждат империя, която вдъхновява бъдещите поколения.</desc>
     </programme>
-  <programme start="20261222200000 +0000" stop="20261222214500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261222200000 +0000" stop="20261222214500 +0000" channel="FilmBoxExtra.bg">
     <title>Хубав ден в квартала</title>
     <desc>Биографичен / CN / 2019. Награждаваният циничен журналист Лойд Вогъл неохотно приема да напише профил на обичаната телевизионна икона Фред Роджърс. След срещата си с Роджърс, вижданията на Вогъл за живота се променят.</desc>
     </programme>
-  <programme start="20261222214500 +0000" stop="20261222231500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261222214500 +0000" stop="20261222231500 +0000" channel="FilmBoxExtra.bg">
     <title>Благодетелят</title>
     <desc>Комедия / US / 2015. Един филантроп се намесва в животите на възновобрачени двойки в опит да преживее миналото си.</desc>
     </programme>
-  <programme start="20261222231500 +0000" stop="20261223005500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261222231500 +0000" stop="20261223005500 +0000" channel="FilmBoxExtra.bg">
     <title>Убиец на шанса</title>
     <desc>Романтичен / US / 2003. В класическо казино в Лас Вегас, най-големият карък сред комарджиите счупва проклятието си, когато се влюбва – за огромен ужас на шефа си.</desc>
     </programme>
-  <programme start="20261223005500 +0000" stop="20261223023000 +0000" channel="FilmBoXtraHD">
+  <programme start="20261223005500 +0000" stop="20261223023000 +0000" channel="FilmBoxExtra.bg">
     <title>Смъртоносна игра в асансьора</title>
     <desc>Ужаси / US / 2023. Филм на ужасите, базиран на едноименния интернет феномен, за ритуал, който се провежда в асансьор – играчите се опитват да отидат в друго измерение, използвайки правила, открити онлайн.</desc>
     </programme>
-  <programme start="20261223023000 +0000" stop="20261223040500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261223023000 +0000" stop="20261223040500 +0000" channel="FilmBoxExtra.bg">
     <title>Торпедо</title>
     <desc>Исторически / BE / 2019. Бойци от Съпротивата, водени от командира Стан, трябва да транспортират открадната германска подводница с уран до Америка по време на Втората световна война, избягвайки германските сили, твърдо...</desc>
     </programme>
-  <programme start="20261223040500 +0000" stop="20261223042500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261223040500 +0000" stop="20261223042500 +0000" channel="FilmBoxExtra.bg">
     <title>Pause</title>
     </programme>
-  <programme start="20261223042500 +0000" stop="20261223060000 +0000" channel="FilmBoXtraHD">
+  <programme start="20261223042500 +0000" stop="20261223060000 +0000" channel="FilmBoxExtra.bg">
     <title>ГОРСКИ ПОЖАР</title>
     <desc>Приключенски / US / 2005. Излязъл извън контрол див огън става най-големия пожар за сезона, застрашаващ хиляди хектари земя.</desc>
     </programme>
-  <programme start="20261223060000 +0000" stop="20261223072000 +0000" channel="FilmBoXtraHD">
+  <programme start="20261223060000 +0000" stop="20261223072000 +0000" channel="FilmBoxExtra.bg">
     <title>Трошичко: Надпреварата за златната мина</title>
     <desc>Филм / NL / 2020. Възможно ли е да се справиш с новия си луксозен начин на живот, когато си бил родителският ребец и изведнъж си връщан в обичайния си живот?</desc>
     </programme>
-  <programme start="20261223072000 +0000" stop="20261223090500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261223072000 +0000" stop="20261223090500 +0000" channel="FilmBoxExtra.bg">
     <title>На поправителен изпит</title>
     <desc>Романтична комедия / US / 2014. Сценарист, носител на Оскар, изпада в дупка и напуска Холивуд, за да преподава писане в колеж на Източния бряг, където се влюбва в самотна майка, която учи там.</desc>
     </programme>
-  <programme start="20261223090500 +0000" stop="20261223105500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261223090500 +0000" stop="20261223105500 +0000" channel="FilmBoxExtra.bg">
     <title>Готвач на колела</title>
     <desc>Комедия / US / 2014. Главен готвач напуска работата си в ресторант и купува камион за храна.</desc>
     </programme>
-  <programme start="20261223105500 +0000" stop="20261223123500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261223105500 +0000" stop="20261223123500 +0000" channel="FilmBoxExtra.bg">
     <title>Кой покани Чарли? - Комедия / US / 2022 - Когато пандемията от COVID-19 удря Ню Йорк, егоцентричният мениджър на хедж фонд Фил Шрайбър бяга със семейството си в Хамптънс.</title>
     </programme>
-  <programme start="20261223123500 +0000" stop="20261223140000 +0000" channel="FilmBoXtraHD">
+  <programme start="20261223123500 +0000" stop="20261223140000 +0000" channel="FilmBoxExtra.bg">
     <title>Забавна история - Комедия / US / 2018 - Комедия-драма за баща с добри намерения, който случайно съсипва живота на отчуждената си дъщеря, когато тя го кани за сватбата си сред природата.</title>
     </programme>
-  <programme start="20261223140000 +0000" stop="20261223153500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261223140000 +0000" stop="20261223153500 +0000" channel="FilmBoxExtra.bg">
     <title>Победителката от Дифайънс, Охайо - Биографичен / US / 2005 - Охайо, 50-те години на миналия век. Майка на 10 деца участва в конкурси с награди, за да издържа семейството си, докато съпругът алкохолик почти не се задържа на работа.</title>
     </programme>
-  <programme start="20261223153500 +0000" stop="20261223165500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261223153500 +0000" stop="20261223165500 +0000" channel="FilmBoxExtra.bg">
     <title>Посланикът в Берн - Драма / HU / 2014 - Фиктивен разказ за нападението срещу унгарското посолство в Берн през 1958 г. По действителни събития, развили се след Унгарската революция от 1956 г.</title>
     </programme>
-  <programme start="20261223165500 +0000" stop="20261223182000 +0000" channel="FilmBoXtraHD">
+  <programme start="20261223165500 +0000" stop="20261223182000 +0000" channel="FilmBoxExtra.bg">
     <title>Ще си го върна за коледа - Романтична комедия / US / 2023 - Подтикнати от внучката си, четири поколения честват семейството и Коледа, както се е празнувало през 40-те, 60-те, 90-те и в наши дни.</title>
     </programme>
-  <programme start="20261223182000 +0000" stop="20261223200000 +0000" channel="FilmBoXtraHD">
+  <programme start="20261223182000 +0000" stop="20261223200000 +0000" channel="FilmBoxExtra.bg">
     <title>Изгубената Коледа</title>
     <desc>е съвременна приказка за изкупление и втори шансове, представена на фона на Коледа в Англия.</desc>
     </programme>
-  <programme start="20261223200000 +0000" stop="20261223214000 +0000" channel="FilmBoXtraHD">
+  <programme start="20261223200000 +0000" stop="20261223214000 +0000" channel="FilmBoxExtra.bg">
     <title>Съпругата - Драма / SE / 2017 - Една жена разсъждава върху живота си, докато пътува към Стокхолм, където съпруга й трябва да получи Нобелова награда за литература.</title>
     </programme>
-  <programme start="20261223230500 +0000" stop="20261224003500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261223230500 +0000" stop="20261224003500 +0000" channel="FilmBoxExtra.bg">
     <title>Горната земя - Драма / US / 2020 - В каналите на Ню Йорк една жена и невръстната й дъщеричка живеят в изоставените тунели на метрото заедно с още хора. Полицейска акция ги изважда на повърхността.</title>
     </programme>
-  <programme start="20261224003500 +0000" stop="20261224021000 +0000" channel="FilmBoXtraHD">
+  <programme start="20261224003500 +0000" stop="20261224021000 +0000" channel="FilmBoxExtra.bg">
     <title>Трима в нощта</title>
     <desc>проследява един ден от живота на Джон и двете му красиви спътнички, докато те живеят на ръба, потънали в секс, наркотици и нерешителност.</desc>
     </programme>
-  <programme start="20261224021000 +0000" stop="20261224034000 +0000" channel="FilmBoXtraHD">
+  <programme start="20261224021000 +0000" stop="20261224034000 +0000" channel="FilmBoxExtra.bg">
     <title>Всичко лошо се връща - Криминален / US / 2002 - Докато прави услуга на приятелка и издирва изчезнала тийнейджърка, полицай се натъква на странна група престъпници, които се готвят за банков обир.</title>
     </programme>
-  <programme start="20261224034000 +0000" stop="20261224043500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261224034000 +0000" stop="20261224043500 +0000" channel="FilmBoxExtra.bg">
     <title>Pause</title>
     </programme>
-  <programme start="20261224043500 +0000" stop="20261224060500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261224043500 +0000" stop="20261224060500 +0000" channel="FilmBoxExtra.bg">
     <title>Тад Джоунс и изгубеният град - Забавление / FR / 2012 - Обикновен човек с необикновени мечти, се озовава в центъра на интрига, която може да промени живота му завинаги.</title>
     </programme>
-  <programme start="20261224060500 +0000" stop="20261224073500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261224060500 +0000" stop="20261224073500 +0000" channel="FilmBoxExtra.bg">
     <title>Ще Си Го Върна за Коледа - Романтична комедия / US / 2024 - Завръщайки се у дома за празниците, амбициозната певица и авторка на песни Бела Харлан потърсва помощ от бившия си училищен партньор Джак.</title>
     </programme>
-  <programme start="20261224073500 +0000" stop="20261224090500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261224073500 +0000" stop="20261224090500 +0000" channel="FilmBoxExtra.bg">
     <title>Коледно желание - Романтичен / US / 2024 - Кметът Брайън Ортега е обичан в идиличното градче Лонг Гроув.</title>
     </programme>
-  <programme start="20261224103000 +0000" stop="20261224121000 +0000" channel="FilmBoXtraHD">
+  <programme start="20261224103000 +0000" stop="20261224121000 +0000" channel="FilmBoxExtra.bg">
     <title>Истинска история - Биографичен / US / 2015 - Драмата с Джеймс Франко и Джона Хил разказва за връзката между журналиста Майкъл Финкел и убиеца Крисчън Лонго, който месеци наред се е представял за него.</title>
     </programme>
-  <programme start="20261224121000 +0000" stop="20261224133500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261224121000 +0000" stop="20261224133500 +0000" channel="FilmBoxExtra.bg">
     <title>Слонът и пеперудата - Драма / US / 2017 - Когато детегледачката не идва, самотна майка е принудена да остави преждевременно развитата си дъщеря при момичето на отчужден баща за един много дълъг уикенд.</title>
     </programme>
-  <programme start="20261224133500 +0000" stop="20261224152000 +0000" channel="FilmBoXtraHD">
+  <programme start="20261224133500 +0000" stop="20261224152000 +0000" channel="FilmBoxExtra.bg">
     <title>Първа класа - Романтичен / US / 2024 - Ана, амбициозна стажантка в аукционна къща в Ню Йорк, се представя за директор на красив богат мъж.</title>
     </programme>
-  <programme start="20261224152000 +0000" stop="20261224165500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261224152000 +0000" stop="20261224165500 +0000" channel="FilmBoxExtra.bg">
     <title>Моли Муун и невероятната книга за хипноза - Приключенски / GB / 2015 - Жена, която практикува хипноза, се изправя срещу банков обирджия, който иска нейната книга за изкуството.</title>
     </programme>
-  <programme start="20261224165500 +0000" stop="20261224182000 +0000" channel="FilmBoXtraHD">
+  <programme start="20261224165500 +0000" stop="20261224182000 +0000" channel="FilmBoxExtra.bg">
     <title>Моят Коледен Герой - Романтичен / US / 2023 - Д-р Никол Рамзи е посветила живота си на подкрепата за военнослужещите и техните семейства във военната база в Лейси, Вашингтон.</title>
     </programme>
-  <programme start="20261224182000 +0000" stop="20261224200000 +0000" channel="FilmBoXtraHD">
+  <programme start="20261224182000 +0000" stop="20261224200000 +0000" channel="FilmBoxExtra.bg">
     <title>Кървяща любов - Драма / US / 2023 - В опит да се събере отново с дъщеря си след период на отсъствие, бащата я отвежда на пътуване до Санта Фе, Ню Мексико. По пътя срещат интересни герои и препятствия, докато оправят отношенията си.</title>
     </programme>
-  <programme start="20261224200000 +0000" stop="20261224204500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261224200000 +0000" stop="20261224204500 +0000" channel="FilmBoxExtra.bg">
     <title>Отдел Издирване - Криминален / BG / 2021 - Камен се изправя пред сериозни обвинения, които застрашават поста му, а разследването на тайнствените убийства взема неочакван обрат.</title>
     </programme>
-  <programme start="20261224225000 +0000" stop="20261225003500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261224225000 +0000" stop="20261225003500 +0000" channel="FilmBoxExtra.bg">
     <title>Хубав ден в квартала - Биографичен / CN / 2019 - Награждаваният циничен журналист Лойд Вогъл неохотно приема да напише профил на обичаната телевизионна икона Фред Роджърс. След срещата си с Роджърс, вижданията на Вогъл за живота се променят.</title>
     </programme>
-  <programme start="20261225003500 +0000" stop="20261225020500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261225003500 +0000" stop="20261225020500 +0000" channel="FilmBoxExtra.bg">
     <title>Черният лотос - Трилър / NL / 2023 - Бивш войник от специалните сили води война по улиците на Амстердам, за да спаси дъщерята на свой приятел от лапите на местния престъпен синдикат.</title>
     </programme>
-  <programme start="20261225020500 +0000" stop="20261225032500 +0000" channel="FilmBoXtraHD">
+  <programme start="20261225020500 +0000" stop="20261225032500 +0000" channel="FilmBoxExtra.bg">
     <title>Великата битка за бара! - Комедия / US / 2022 - Нина и Алън си поделят всичко в живота си след като скъсват. Двамата участват в най-нелепата битка за скъпоценния им бар – ще се чертаят граници, ще се избират страни и ще се изпият много бири.</title>
     </programme>
   <programme start="20261220164500 +0000" stop="20261220194500 +0000" channel="FilmBoxStars">
@@ -54134,5 +54132,5 @@
     <title>Австралийска златна треска</title>
     <desc>Гордън разтопява събраното си злато в лагера и празнува първия си голям успех. Междувременно още един дефект на оборудването напълно спира собственика на мина Джеймс. Себастиан помага на Стенли.</desc>
     </programme>
-  <!--Generated by EPG-Remap on 2026-12-21 15:12:56-->
+  <!--Generated by EPG-Remap on 2026-12-21 15:17:15-->
   </tv>
